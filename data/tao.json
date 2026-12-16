@@ -4,8 +4,8 @@
     "nameKr": "피치",
     "nameEn": "Tao",
     "titleKr": "桃 (복숭아)",
-    "role": "고연사·다탄환 시너지 · 비검 난사 · 꽃 날리기 표식 연쇄",
-    "unlockReq": "영혼 정수 400 (또는 DLC)",
+    "role": "초고연사·다탄환 · 꽃 날리기 표식 폭발 · 비검 폭격",
+    "unlockReq": "영혼 정수 400 (모바일 DLC)",
     "baseStats": {
       "health": "50 ~ 75",
       "shields": "80 ~ 105",
@@ -17,12 +17,12 @@
       "primary": {
         "nameEn": "Swords Out",
         "nameKr": "검 날리기",
-        "role": "검의 마음 스택당 3개 비검 사출 (스택 2~6, 탄약 15발당 +1)"
+        "role": "노딜레이 사출 · 검의 마음 스택당 비검 3발 (탄약 15발 소모당 +1스택, 2~6스택)"
       },
       "secondary": {
         "nameEn": "Fatal Bloom",
         "nameKr": "꽃 날리기",
-        "role": "6m 폭발 + 6초 표식 부여 · 12회 피격 시 추가 폭발 (기본 3개)"
+        "role": "6m 즉발 폭발 + 6초 표식 · 표식 적 12회 피격 시 추가 폭발 (기본 3개)"
       }
     }
   },
@@ -32,8 +32,8 @@
         "nameEn": "Glowing Bloom",
         "nameKr": "눈부신 꽃",
         "maxLv": 3,
-        "summaryKr": "꽃 날리기 기초딜 +100/200/300% · 3렙 추가딜 요구 타격 -2회",
-        "descKr": "꽃 날리기의 기초 대미지가 100/200/300% 증가합니다. 3레벨 추가 효과: 꽃 날리기의 추가 피해 발동에 필요한 공격 회수가 2회 감소합니다.",
+        "summaryKr": "꽃 날리기 기초딜 +100/200/300% · 3렙 추가딜 요구 타수 -2회",
+        "descKr": "꽃 날리기의 기초 대미지가 100/200/300% 증가합니다. 3레벨 추가 효과: 추가 피해 발동에 필요한 피격 횟수가 2회 감소합니다(만천 날린 꽃과 합치면 4타마다 폭발).",
         "descEn": "+100% .. +200% .. +300% Fatal Bloom base DMG. -2 hits required to trigger Fatal Bloom additional DMG."
       },
       {
@@ -48,33 +48,33 @@
         "nameEn": "Flower Chain",
         "nameKr": "만개한 꽃",
         "maxLv": 3,
-        "summaryKr": "표식 적 타격 시 15m 내 2/4/5명 동일 피해+표식 · 2회 타격 0/50/100%",
-        "descKr": "꽃 날리기 표식이 붙은 적 공격 시 대상 반경 15m 내 2/4/5명의 적에게 동일한 피해를 주고 표식을 붙입니다. 0/50/100% 확률로 2회 피해를 줍니다.",
+        "summaryKr": "표식 적 타격 시 15m 내 2/3/4명 전이+표식 · 2회 타격 0/30/100%",
+        "descKr": "표식이 붙은 적을 무기로 공격 시 반경 15m 내 2/3/4명(나무위키 2/4/5명)에게 무기 기초 피해를 전이하고 표식을 붙입니다. 0/30/100% 확률로 2회 피해를 줍니다.",
         "descEn": "Hitting a marked enemy deals 100% Base Weapon DMG to up to 2 .. 3 .. 4 other enemies within 15m, with 0% .. 30% .. 100% chance to hit twice, and marks them."
       },
       {
         "nameEn": "No Escape",
         "nameKr": "검과 아침 꽃",
         "maxLv": 1,
-        "summaryKr": "표식 적 받는 피해 +20% · 비검이 표식 적 자동 추적",
-        "descKr": "꽃 날리기 표식이 붙은 적에게 주는 피해량이 20% 증가하고, 검 날리기로 발사하는 비검이 표식이 붙은 적에게 날아갑니다. (최대 1레벨)",
+        "summaryKr": "표식 적 받는 피해 +20% · 비검이 표식 적 자동 유도",
+        "descKr": "꽃 날리기 표식이 붙은 적이 받는 피해가 20% 증가하고, 검 날리기로 발사한 비검이 표식이 붙은 적에게 자동 유도됩니다. (최대 1레벨)",
         "descEn": "Enemies marked by Fatal Bloom take +20% DMG, and flying swords summoned by Swords Out home in on marked enemies."
       },
       {
         "nameEn": "Mark Chaser",
         "nameKr": "흩날리는 꽃",
         "maxLv": 3,
-        "summaryKr": "미표식 적 표식 부여 시 8/8/10초간 무·스킬딜 +10/20/30% (최대 40/80/150%)",
-        "descKr": "꽃 날리기 표식이 없던 적에게 표식을 적용할 때마다 8/8/10초간 무기 및 스킬 대미지가 10/20/30%씩, 최대 40/80/150%까지 증가합니다.",
+        "summaryKr": "미표식 적 표식 시 8/8/10초간 무·스킬딜 +10/20/30% (최대 40/80/150%)",
+        "descKr": "표식이 없던 적에게 꽃 날리기 표식을 붙일 때마다 8/8/10초간 무기 및 스킬 대미지가 10/20/30%씩, 최대 40/80/150%까지 증가합니다.",
         "descEn": "Each time Fatal Bloom marks an unmarked enemy, increase weapon DMG and skill DMG by +10% .. +20% .. +30% for 8s .. 8s .. 10s, up to +40% .. +80% .. +150%."
       },
       {
         "nameEn": "Blade of Bloom",
         "nameKr": "꽃을 뒤따르는 검",
         "maxLv": 3,
-        "summaryKr": "표식 부여 시 검의 마음 스택 비례 1/2/2.5배 비검 소환",
-        "descKr": "적에게 꽃 날리기 표식을 붙이면 현재/현재/최대 검의 마음 스택 기준 비검 수의 1/2/2.5배만큼 비검을 생성해 표식 적에게 피해를 줍니다.",
-        "descEn": "After casting Fatal Bloom on an enemy, summon flying swords equal to 100% .. 200% .. 250% of current/current/maximum Blade Heart stacks."
+        "summaryKr": "표식 부여 시 검의 마음 현재/현재/최대 스택의 1/2/2.5배 비검 자동 소환",
+        "descKr": "적에게 꽃 날리기 표식을 붙이면 현재/현재/최대 검의 마음 스택 기준 비검 수의 1/2/2.5배만큼 비검을 자동 소환해 표식 적을 타격합니다. 3렙 시 E를 써도 소환량이 줄지 않습니다.",
+        "descEn": "After casting Fatal Bloom on an enemy, summon flying swords equal to 100% .. 200% .. 250% of current .. current .. maximum Blade Heart stacks."
       }
     ],
     "검의 단련": [
@@ -82,24 +82,24 @@
         "nameEn": "Empathy with Sword",
         "nameKr": "인검합일",
         "maxLv": 3,
-        "summaryKr": "피격 시 10% 확률 비검 1자루 발사 · 비검딜 +0/50/100% (3렙 전공격)",
-        "descKr": "무기 공격으로 피해를 줄 때마다 10% 확률로 비검을 1자루 발사하며 비검 피해가 0/50/100% 증가합니다. 3레벨 추가 효과: 무기 공격을 포함한 모든 공격에도 발동합니다.",
+        "summaryKr": "피격 시 10% 확률 비검 1발 자동 사출 · 비검딜 +0/50/100% (3렙 전공격)",
+        "descKr": "무기 피해를 줄 때마다 10% 확률로 비검 1자루를 발사하며 해당 비검 피해가 0/50/100% 증가합니다. 3레벨 추가 효과: 모든 피해(스킬·도트·포자 포함)에서도 발동합니다.",
         "descEn": "When dealing weapon/any DMG, 10% chance to summon a flying sword with +0% .. +50% .. +100% skill DMG."
       },
       {
         "nameEn": "Sword Enthusiast",
         "nameKr": "검의 활력",
         "maxLv": 3,
-        "summaryKr": "비검 생성당 8/8/10초간 무·스킬딜 +1.5/2.5/4% (3렙 럭키샷 +2%)",
-        "descKr": "비검이 생성될 때마다 8/8/10초간 무기 및 스킬 대미지가 1.5/2.5/4%씩 증가합니다. 3레벨 추가 효과: 생성당 럭키샷 확률도 2%씩 증가합니다.",
+        "summaryKr": "비검 소환당 8/8/10초간 무·스킬딜 +1.5/2.5/4% · 3렙 럭키샷 +2%",
+        "descKr": "비검이 1자루 생성될 때마다 8/8/10초간 무기 및 스킬 대미지가 1.5/2.5/4%씩 누적 증가합니다. 3레벨 추가 효과: 생성당 럭키샷 확률도 2%씩 증가합니다(후반 고점의 핵심).",
         "descEn": "For every flying sword summoned, increase weapon DMG and skill DMG by +1.5% .. +2.5% .. +4% and lucky shot chance by +2%."
       },
       {
         "nameEn": "Warlike Blade",
         "nameKr": "무기의 의지",
         "maxLv": 3,
-        "summaryKr": "탄약 10발당 3초간 공속·정확도 +10/15/20% (최대 3/3/5중첩) · 탄약 반환",
-        "descKr": "탄약을 10발 소모할 때마다 3초간 사격 속도와 정확도가 10/15/20%씩(최대 3/3/5중첩) 증가하고, 5/10/15% 확률로 소모 탄약을 반환합니다.",
+        "summaryKr": "탄약 10발당 3초간 공속·정확도 +10/15/20%(최대 3/3/5중첩) · 탄약 반환",
+        "descKr": "탄약을 10발 소모할 때마다 3초간 사격 속도와 정확도가 10/15/20%씩(최대 30/45/100%) 증가하고, 5/10/15% 확률로 소모 탄약을 반환합니다.",
         "descEn": "For every 10 ammo consumed, for 3s, +10% .. +15% .. +20% RoF and accuracy, and 5% .. 10% .. 15% chance to recover ammo (up to 3 .. 3 .. 5 stacks)."
       },
       {
@@ -107,7 +107,7 @@
         "nameKr": "검의 신",
         "maxLv": 1,
         "summaryKr": "보유 검의 마음 1스택당 무기 및 스킬 대미지 +8%",
-        "descKr": "현재 보유 중인 검의 마음 스택 수당 무기 및 스킬 대미지가 8%씩 증가합니다. (최대 1레벨)",
+        "descKr": "현재 보유 중인 검의 마음 스택 수당 무기 및 스킬 대미지가 8%씩 증가합니다. (최대 1레벨, 밝은 검의 마음과 합치면 최대 +72%)",
         "descEn": "For every stack of Blade Heart you own, increase weapon DMG and skill DMG by +8%."
       },
       {
@@ -115,15 +115,15 @@
         "nameKr": "굳건한 검",
         "maxLv": 3,
         "summaryKr": "비검 생성당 실드 +2/3/4 회복 & 최대실드 +2/3/4 · 20중첩 시 회복속도 +50%",
-        "descKr": "비검이 생성될 때마다 실드를 2/3/4 회복하고 6/7/8초간 최대 실드가 2/3/4 증가합니다. 20회 이상 중첩 시 실드 회복 속도가 50% 증가합니다.",
+        "descKr": "비검이 생성될 때마다 실드를 2/3/4 회복하고 6/7/8초간 최대 실드가 2/3/4 증가합니다(상한 없음). 20중첩 이상 시 실드 회복속도 +50% 및 탱크 마법사 스크롤과 극상 시너지.",
         "descEn": "For every flying sword summoned, recover 2 .. 3 .. 4 shield and +2 .. 3 .. 4 max shield for 6s .. 7s .. 8s; +50% recharge speed above 20 stacks."
       },
       {
         "nameEn": "Ammo Extractor",
         "nameKr": "이화접목",
         "maxLv": 3,
-        "summaryKr": "처치 시 탄창 50/75/100% 회복 · 회복탄 사용 중 무기딜 +40/50/100%",
-        "descKr": "적을 처치하면 현재 무기의 탄창 탄약을 50/75/100% 즉시 회복하고, 회복된 탄약을 사용하는 동안 무기 대미지가 40/50/100% 증가합니다.",
+        "summaryKr": "처치 시 탄창 50/75/100% 즉시 회복 · 회복탄 사용 중 무기딜 +40/50/100%",
+        "descKr": "적을 처치하면 현재 무기의 탄창 탄약을 50/75/100% 즉시 회복하고, 회복된 탄약(초과분 포함)을 사용하는 동안 무기 대미지가 40/50/100% 증가합니다.",
         "descEn": "Killing an enemy instantly recovers 50% .. 75% .. 100% ammo to magazine and increases subsequent weapon DMG by +40% .. +50% .. +100%."
       }
     ],
@@ -132,8 +132,8 @@
         "nameEn": "Sword Shadow",
         "nameKr": "검의 그림자",
         "maxLv": 3,
-        "summaryKr": "검 날리기 비검 수 스택당 +1/2/3개 추가 (3렙 시 2배)",
-        "descKr": "검 날리기로 발사하는 비검의 개수가 검의 마음 스택 하나당 1/2/3개씩 증가합니다.",
+        "summaryKr": "검 날리기 비검 수 스택당 +1/2/3발 추가 (3렙 시 발사량 2배)",
+        "descKr": "검 날리기로 발사하는 비검의 개수가 검의 마음 스택 1개당 1/2/3발씩 증가합니다. 3레벨 시 스택당 6발이 발사되어 검의 활력·굳건한 검 중첩이 2배 빨라집니다.",
         "descEn": "Each stack of Blade Heart summons 1 .. 2 .. 3 additional flying swords with Swords Out."
       },
       {
@@ -141,7 +141,7 @@
         "nameKr": "어둠 속의 검",
         "maxLv": 3,
         "summaryKr": "비검 기초 대미지 +100/200/300%",
-        "descKr": "비검의 기초 대미지가 100/200/300% 증가합니다.",
+        "descKr": "비검의 기초 대미지가 100/200/300% 증가합니다. 일반~악몽에서 체감이 크며 윤회에서도 비검 깡딜을 올려줍니다.",
         "descEn": "+100% .. +200% .. +300% Flying Sword base DMG."
       },
       {
@@ -149,15 +149,15 @@
         "nameKr": "쪼개지는 검",
         "maxLv": 3,
         "summaryKr": "1/1/1.5초 내 연속 비검 피격당 해당 적 비검딜 +4/7/10% 누적",
-        "descKr": "비검 피해를 받은 적이 1/1/1.5초 내에 다음 비검 피해를 받을 때마다 해당 적에게 가하는 비검 피해가 4/7/10%씩 누적 증가합니다(해당 시전 종료 시 초기화).",
+        "descKr": "비검에 피격된 적이 1/1/1.5초 내에 다음 비검에 맞을 때마다 해당 적에게 가하는 비검 피해가 4/7/10%씩 무한 누적됩니다(보스 단일 폭딜 핵심).",
         "descEn": "After hitting an enemy with a flying sword, enemy takes +4% .. +7% .. +10% DMG from flying swords within 1s .. 1s .. 1.5s (stacked)."
       },
       {
         "nameEn": "Sword Defense",
         "nameKr": "대지의 검",
         "maxLv": 3,
-        "summaryKr": "비검 발사 중 받피감 30/50/70% · 3렙 발사 중 체력 1 미만 불사",
-        "descKr": "검 날리기로 비검을 발사하는 동안 받는 대미지가 30/50/70% 감소합니다. 3레벨 추가 효과: 발사 중 체력이 1 미만으로 떨어지지 않습니다.",
+        "summaryKr": "검 날리기 시전 중 받피감 +15/20/25%(나무위키 30/50/70%) · 3렙 불사",
+        "descKr": "검 날리기로 비검을 발사하는 동안 받는 대미지가 감소합니다. 3레벨 추가 효과: 비검을 발사하는 동안 체력이 1 미만으로 떨어지지 않습니다(불사).",
         "descEn": "+15% .. +20% .. +25% DMG Resistance and HP will not drop below 1 while casting Swords Out."
       },
       {
@@ -165,15 +165,15 @@
         "nameKr": "빛의 검",
         "maxLv": 1,
         "summaryKr": "비검 40% 확률 2배딜 · 표식 적 추가 20% 확률 3배딜",
-        "descKr": "비검이 40% 확률로 2배 피해를 주고, 꽃 날리기 표식이 붙은 적에게는 추가로 20% 확률로 3배 피해를 줍니다. (최대 1레벨)",
+        "descKr": "비검이 40% 확률로 2배 피해를 주고, 꽃 날리기 표식이 붙은 적에게는 추가로 20% 확률로 3배 피해를 줍니다. (최대 1레벨, 비검 빌드 필수)",
         "descEn": "Flying sword has 40% chance to deal double DMG, and additional 20% chance to deal 3x DMG when hitting marked enemies."
       },
       {
         "nameEn": "Luminous Heart",
         "nameKr": "밝은 검의 마음",
         "maxLv": 3,
-        "summaryKr": "검의 마음 최소/최대 스택 +1/2/3 · 3렙 획득 요구 탄약 -5",
-        "descKr": "검의 마음의 최소, 최대 스택이 1/2/3씩 증가합니다. 3레벨 추가 효과: 스택 획득에 필요한 탄약 소모량이 5 감소합니다.",
+        "summaryKr": "검의 마음 최소/최대 스택 +1/2/3 · 3렙 스택 요구 탄약 -5발",
+        "descKr": "검의 마음 최소·최대 스택이 1/2/3씩 증가합니다(최대 9스택). 3레벨 추가 효과: 스택 획득 요구 탄약이 15발에서 10발로 줄어듭니다.",
         "descEn": "Blade Heart base stack +1 .. +2 .. +3, max stack +1 .. +2 .. +3. Ammo consumption required -5 at Lv.3."
       }
     ]
@@ -183,54 +183,170 @@
       "nameEn": "Blossom Enthusiast",
       "nameKr": "만천 날린 꽃",
       "cost": 150,
-      "summaryKr": "미표식 적 사격 시 표식 부여 · 추가딜 요구 타격 -6회",
-      "descKr": "꽃 날리기 표식이 없는 적에게 사격 시 대상에게 표식을 생성하고, 꽃 날리기 추가 피해 발동에 필요한 공격 회수가 6회 감소합니다. (눈부신 꽃 3렙과 합치면 4타마다 추가 폭발)",
+      "summaryKr": "미표식 적 사격 시 표식 자동 부여 · 추가딜 요구 타수 -6회",
+      "descKr": "표식이 없는 적에게 사격 시 꽃 날리기 표식을 자동 부여하고, 추가 폭발 요구 타격 횟수가 12회에서 6회로 감소합니다(눈부신 꽃 3렙과 합치면 단 4타마다 폭발).",
       "descEn": "Hitting an unmarked enemy will mark them with Fatal Bloom. -6 hits required to trigger Fatal Bloom additional DMG."
-    },
-    {
-      "nameEn": "Ice Blade",
-      "nameKr": "골극비검",
-      "cost": 150,
-      "summaryKr": "비검당 엘리트/보스 고정딜(인원×5000) · 일반몹 현재체력 10%",
-      "descKr": "비검이 엘리트·보스에게 (참여 인원 × 5000) 고정 추가 피해를 주고, 일반 몬스터에게는 현재 체력의 10% 추가 피해를 줍니다. 1~2막에서 압도적이며 후반·다인팟에서는 효율이 낮아집니다.",
-      "descEn": "Flying Swords deal an additional 10% of current HP as True DMG; Elites/Bosses up to (5000 * squad size) True DMG."
-    },
-    {
-      "nameEn": "SwordMastery",
-      "nameKr": "검술 전공",
-      "cost": 90,
-      "summaryKr": "비검 발사 중 공속 +50% · 스택 2개당 최대 3스택 추가 축적",
-      "descKr": "검 날리기로 비검을 발사하는 동안 무기 공격속도가 50% 증가하고, 스택 2개 쌓일 때마다 재시전 전까지 최대 3스택을 추가로 쌓을 수 있습니다(쿨타임 중에도 스택 충전).",
-      "descEn": "+50% RoF while using Swords Out, +1 extra stack of Blade Heart (up to 3) for next Swords Out; gain stacks even on CD."
     },
     {
       "nameEn": "ThornyBloom",
       "nameKr": "비꽃의 가시",
       "cost": 120,
-      "summaryKr": "꽃 날리기 사용당 기초딜 +160% (최대 10스택) · 표식 만료/갱신 시 2회 추가타",
-      "descKr": "30초간 꽃 날리기 사용마다 기초 피해량이 160% 증가(최대 10스택). 표식이 사라지거나 갱신될 때 표식 기간 중 비검 피격 횟수 배율로 꽃 날리기 피해를 2회 추가로 입힙니다.",
-      "descEn": "+160% base DMG of Fatal Bloom per use for 30s (up to 10 stacks); strikes twice on mark end/refresh scaled by sword hits."
+      "summaryKr": "Q 사용당 기초딜 +160%(최대 10스택) · 표식 만료/갱신 시 비검 타수 비례 2회 폭딜",
+      "descKr": "30초간 꽃 날리기 사용마다 기초 피해량 +160%(최대 10스택, 총 2000). 표식이 사라지거나 갱신될 때 표식 기간 중 비검 피격 횟수 배율로 2회 추가 피해를 줍니다.",
+      "descEn": "+160 base DMG of Fatal Bloom per use for 30s (up to 10 stacks); strikes twice on mark end/refresh scaled by flying sword hits."
+    },
+    {
+      "nameEn": "SwordMastery",
+      "nameKr": "검술 전공",
+      "cost": 90,
+      "summaryKr": "검 날리기 중 공속 +50% · 쿨타임 중에도 스택 충전 & 최대 +3 추가 스택",
+      "descKr": "검 날리기 시전 중 무기 공속 +50%. 쿨타임·시전 중에도 검의 마음 스택을 쌓을 수 있으며 2스택마다 다음 검 날리기용 추가 스택을 최대 3개까지 적립합니다.",
+      "descEn": "+50% RoF while using Swords Out, +1 extra stack of Blade Heart (up to 3) for next Swords Out; gain stacks even on CD."
+    },
+    {
+      "nameEn": "Ice Blade",
+      "nameKr": "골극비검",
+      "cost": 150,
+      "summaryKr": "비검당 일반몹 현재체력 10% · 엘리트/보스 고정딜(인원×5000)",
+      "descKr": "비검이 일반 적에게 현재 체력의 10%, 엘리트·보스에게 (인원수×5000) 고정 추가 피해를 줍니다. 1~2막 초반 캐리력이 압도적이나 윤회 고층 후반·다인팟은 효율이 하락합니다.",
+      "descEn": "Flying Swords deal an additional 10% of current HP as True DMG; Elites/Bosses up to (5000 * squad size) True DMG."
     }
   ],
   "builds": [
     {
-      "id": "swords-out",
-      "name": "1. 검 날리기 · 비검 빌드",
-      "tagline": "초고연사 무기로 검의 마음 스택을 채워 비검 폭격을 퍼붓고 검의 활력 스택을 쌓는 주력 빌드",
+      "id": "fatal-bloom",
+      "name": "1. 만천 날린 꽃 · 표식 폭발 (1티어 주력)",
+      "tagline": "사격만으로 표식 자동 부여 → 다탄환·연사 4타마다 꽃 폭발 + 만개한 꽃 광역 전이로 방 전체를 삭제하는 빌드",
       "blessingsPriority": [
-        { "rank": 1, "nameEn": "Ice Blade", "reason": "1~2막 초반 구간을 비검 고정딜로 손쉽게 돌파(후반·다인팟은 효율 하락 주의)" },
-        { "rank": 2, "nameEn": "SwordMastery", "reason": "비검 발사 중 공속 +50% · 쿨타임 중에도 스택 적립 및 최대 +3 추가 스택" },
-        { "rank": 3, "nameEn": "Blossom Enthusiast", "reason": "표식 적 추가딜(+20%) 및 비검 표식 추적·다수 적 폭딜 보조" }
+        { "rank": 1, "nameEn": "Blossom Enthusiast", "reason": "사격 자동 표식 + 추가딜 요구 타수 -6회 (눈부신 꽃 3렙과 합쳐 4타마다 폭발 · Q 안 눌러도 됨)" },
+        { "rank": 2, "nameEn": "ThornyBloom", "reason": "표식 갱신/만료 시 비검 피격 횟수 배율로 2회 추가 폭딜 · 보스전 딜 고점 보완" },
+        { "rank": 3, "nameEn": "SwordMastery", "reason": "검 날리기 중 공속 +50%로 4타 폭발 회전율과 보스전 화력을 동시 강화" }
       ],
       "ascensionPriority": [
-        { "rank": 1, "nameEn": "Luminous Heart", "target": "3렙 필수", "reason": "검의 마음 최소·최대 스택 +3 및 3렙 스택 요구 탄약 -5로 비검 수 폭증" },
-        { "rank": 1, "nameEn": "Sword Shadow", "target": "3렙 필수", "reason": "스택당 비검 +3개(3렙 시 발사량 2배) · 검의 활력 중첩 속도 극대화" },
-        { "rank": 1, "nameEn": "Sword Enthusiast", "target": "3렙 핵심", "reason": "생성된 비검 수당 무·스킬딜 +4%(3렙 럭키샷 +2%) 곱연산/중첩 딜 핵심" },
-        { "rank": 2, "nameEn": "Warlike Blade", "target": "3렙 시너지", "reason": "탄약 10발 소모당 공속·정확도 +20%(최대 5중첩) 및 탄약 반환으로 스택 수급 가속" },
-        { "rank": 2, "nameEn": "Swordsman", "target": "1렙 핵심", "reason": "검의 마음 스택당 무·스킬딜 +8% (최대 1레벨 고효율)" },
-        { "rank": 2, "nameEn": "No Escape", "target": "1렙 핵심", "reason": "표식 적 받는 피해 +20% 및 비검 표식 유도" },
-        { "rank": 3, "nameEn": "Sword Guard", "target": "생존/탱크마법사", "reason": "비검 수만큼 실드 회복·최대실드 증가로 물몸 생존 보완" },
-        { "rank": 3, "nameEn": "Ammo Extractor", "target": "탄약 유지", "reason": "처치 시 탄창 회복 + 회복탄 무기딜 증가" }
+        { "rank": 1, "nameEn": "Glowing Bloom", "target": "3렙 필수", "reason": "꽃 날리기 기초딜 +300% & 3렙 요구 타수 -2회(만천과 합쳐 4타마다 추가 폭발)" },
+        { "rank": 1, "nameEn": "Flower Chain", "target": "3렙 핵심", "reason": "표식 적 타격 시 15m 내 4명 전이+표식 · 3렙 시 100% 2회 타격(잡몹방 1초 정리)" },
+        { "rank": 1, "nameEn": "No Escape", "target": "1렙 필수", "reason": "표식 적 받는 피해 +20% 곱연산 증폭 + 비검 자동 유도" },
+        { "rank": 2, "nameEn": "Mark Chaser", "target": "1~3렙", "reason": "미표식 적에게 표식 부여 시 무·스킬딜 최대 +150% 증가" },
+        { "rank": 2, "nameEn": "Warlike Blade", "target": "3렙 시너지", "reason": "공속·정확도 최대 +100%로 4타 폭발 빈도 극대화 + 탄약 반환" },
+        { "rank": 2, "nameEn": "Swordsman", "target": "1렙 고효율", "reason": "보유 검의 마음 스택당 무·스킬딜 +8% 상시 증폭" },
+        { "rank": 3, "nameEn": "Empathy with Sword", "target": "1~3렙", "reason": "타격마다 10% 비검 자동 사출 → 4타 카운트 가속 + 비꽃의 가시 배율 누적" },
+        { "rank": 3, "nameEn": "Sword Guard", "target": "생존 핵심", "reason": "비검 소환마다 실드 즉시 회복·최대 실드 증가로 물몸 보완" }
+      ],
+      "weaponLoadouts": [
+        {
+          "tier": "S",
+          "gemini": "포자",
+          "mainWeapons": ["일루전", "헤지호그", "썬더 건틀릿", "레인보우"],
+          "subWeapons": ["청란", "지옥", "와일드 헌터", "헤지호그"],
+          "why": "산탄 펠릿 1발·포자 30스택 추가타까지 모두 4타 폭발 횟수로 카운트되어 1초에 수차례 꽃 폭발이 터짐"
+        },
+        {
+          "tier": "A",
+          "gemini": "속성 공유",
+          "mainWeapons": ["헤지호그", "썬더 건틀릿", "일루전"],
+          "subWeapons": ["플로잉 라이트", "무너지는 신선", "짐새의 망령"],
+          "why": "헤지호그(산성)+전기 속성 공유로 독기(체력 비례)를 걸면 도트딜 틱까지 표식 타수로 인정됨"
+        },
+        {
+          "tier": "B",
+          "gemini": "치명타 배율 공유",
+          "mainWeapons": ["메스", "엔젤릭 아우라"],
+          "subWeapons": ["스트라이크 윙", "뇌찰"],
+          "why": "메스 쌍발 모드 + 탄도 +1 전용 각인 시 보스 단일 타격 횟수와 치명타 딜을 동시에 챙김"
+        }
+      ],
+      "weaponTiers": {
+        "S": ["일루전", "헤지호그", "썬더 건틀릿", "레인보우", "청란"],
+        "A": ["엔젤릭 아우라", "메스", "지옥", "와일드 헌터", "레이저 건틀릿"],
+        "B": ["데몬 로어", "플로잉 라이트", "무너지는 신선", "짐새의 망령", "스트라이크 윙"]
+      },
+      "scrollTiers": {
+        "S": ["어장과 웅장", "거인 학살자", "폭발성 탄환", "영혼 성서", "아홉 고양이", "불굴의 육체", "서프라이즈 보너스", "신성한 에너지"],
+        "A": ["고급 탄약고", "마법 탄창", "총알 은행", "제네시스", "두배의 환희", "역량고갈", "탱크 마법사", "기습 공격", "추진장치", "신의 걸음"],
+        "B": ["정령의 힘", "제비 뽑기", "저장 짚신", "티끌 모아 태산", "실버 메달", "고급 런닝화"]
+      },
+      "steps": [
+        "1. 4타 폭발 세팅: 1막 만천 날린 꽃 + 눈부신 꽃 3렙을 맞추면 사격 4타마다 꽃 폭발이 터집니다(Q 안 눌러도 됨).",
+        "2. 다탄환·광역 사격: 일루전·헤지호그(좌우클 교대)·썬더 건틀릿으로 쏘면 만개한 꽃이 15m 주변을 연쇄 삭제합니다.",
+        "3. 타수 증폭 스크롤: 어장과 웅장(타수 2배)·거인 학살자·폭발성 탄환의 추가타도 전부 표식 타수에 합산됩니다."
+      ]
+    },
+    {
+      "id": "blade-of-bloom",
+      "name": "2. 꽃뒤검 · 비검 폭격 (Q 스킬 극딜)",
+      "tagline": "꽃 날리기 표식마다 최대 스택 2.5배 비검을 자동 소환 → 검의 활력·비꽃의 가시로 윤회 고층 보스까지 원샷",
+      "blessingsPriority": [
+        { "rank": 1, "nameEn": "ThornyBloom", "reason": "표식 중 쏟아진 비검 피격 횟수만큼 배율이 곱해져 갱신/만료 시 2회 초극딜(후반 고점 1위)" },
+        { "rank": 2, "nameEn": "Ice Blade", "reason": "꽃뒤검으로 쏟아지는 수십 자루 비검에 고정·비례딜 탑재(1~2막 솔플 캐리 최강, 고층 다인팟 효율↓)" },
+        { "rank": 3, "nameEn": "Blossom Enthusiast", "reason": "표식 부여 편의성 + 요구 타수 -6회 보조" }
+      ],
+      "ascensionPriority": [
+        { "rank": 1, "nameEn": "Blade of Bloom", "target": "3렙 필수", "reason": "Q 표식마다 최대 스택 기준 2.5배 비검 소환(빌드 핵심 · 3렙 전엔 E 봉인, 3렙 후 자유 사용)" },
+        { "rank": 1, "nameEn": "Luminous Heart", "target": "3렙 필수", "reason": "최대 스택 6→9로 확장해 꽃뒤검 소환 비검 기본량 대폭 증가" },
+        { "rank": 1, "nameEn": "Sword Enthusiast", "target": "3렙 필수", "reason": "비검 1자루당 무·스킬딜 +4% · 럭키샷 +2% 누적(후반 딜 인플레 핵심)" },
+        { "rank": 2, "nameEn": "No Escape", "target": "1렙 필수", "reason": "표식 적 받는 피해 +20% + 비검 표식 집중 타격" },
+        { "rank": 2, "nameEn": "Sword Guard", "target": "1~3렙 핵심", "reason": "비검 소환량만큼 최대 실드가 무한 증폭 → 생존 + 탱크 마법사 스킬딜 폭증" },
+        { "rank": 2, "nameEn": "Furious Wave", "target": "1렙 핵심", "reason": "비검 40% 2배딜 + 표식 적 추가 20% 3배딜" },
+        { "rank": 3, "nameEn": "Glowing Bloom", "target": "비꽃 시너지", "reason": "비꽃의 가시 사용 시 꽃 날리기 기초딜 +300% 동시 증폭" },
+        { "rank": 3, "nameEn": "Epic Swordcraft", "target": "비검 깡딜", "reason": "비검 기초 대미지 +300% 증가" }
+      ],
+      "weaponLoadouts": [
+        {
+          "tier": "S",
+          "gemini": "무기 스킬 자원 공유",
+          "mainWeapons": ["봉황 울음소리", "혼천의", "두루미 주문"],
+          "subWeapons": ["청란", "플로잉 라이트"],
+          "why": "Q·비검 스킬 딜 비중이 90% 이상이므로 스킬 피해로 자동 충전되는 지팡이 + 각인 칸이 많은 무기로 '신성한 에너지' 극대화"
+        },
+        {
+          "tier": "A",
+          "gemini": "포자",
+          "mainWeapons": ["일루전", "헤지호그", "썬더 건틀릿"],
+          "subWeapons": ["청란", "지옥"],
+          "why": "초반 스택 수급 + 꽃뒤검 쿨/Q 잔량 보완용 다탄환 보조 화력"
+        },
+        {
+          "tier": "B",
+          "gemini": "속성 공유",
+          "mainWeapons": ["썬더 건틀릿", "헤지호그"],
+          "subWeapons": ["무너지는 신선", "플로잉 라이트"],
+          "why": "보스전 독기(부식+전기)·폭발 융합 보조 세팅"
+        }
+      ],
+      "weaponTiers": {
+        "S": ["봉황 울음소리", "혼천의", "일루전", "헤지호그", "썬더 건틀릿"],
+        "A": ["두루미 주문", "엔젤릭 아우라", "청란", "플로잉 라이트", "무너지는 신선"],
+        "B": ["지옥", "레인보우", "데몬 로어", "메스"]
+      },
+      "scrollTiers": {
+        "S": ["역량고갈", "두배의 환희", "제비 뽑기", "영혼 성서", "탱크 마법사", "아홉 고양이", "서프라이즈 보너스", "신성한 에너지"],
+        "A": ["불굴의 육체", "기습 공격", "효율적 사격", "넘쳐나는 물", "마법차단 총알", "거인 학살자", "추진장치", "신의 걸음"],
+        "B": ["서프라이즈", "합리적인 소비", "저장 짚신", "티끌 모아 태산", "실버 메달", "골드 메달"]
+      },
+      "steps": [
+        "1. 스택 유지 & Q 폭격: 꽃뒤검 1~2렙 구간엔 검의 마음 최대 스택을 유지한 채 E를 아끼고 Q만 연타합니다(3렙 달성 시 E 사용 가능).",
+        "2. Q 무한 수급 핵심: 역량고갈(0개여도 사용) + 강화 두배의 환희/제비뽑기(50% 미소모)를 챙기면 Q만 난사해도 스테이지가 정리됩니다.",
+        "3. 보스 단일 집중: 표식 대상이 1명(보스)뿐이면 소환된 모든 비검이 보스 혼자 다 맞아 비꽃의 가시 배율이 폭증합니다."
+      ]
+    },
+    {
+      "id": "swords-out",
+      "name": "3. 검 날리기 · 초고연사 하이브리드 (E + 무기)",
+      "tagline": "초고연사 사격으로 검의 마음을 초고속 충전 → 비검 2배 난사 + 검의 활력·무기의 의지로 총기·비검 동시 폭딜",
+      "blessingsPriority": [
+        { "rank": 1, "nameEn": "SwordMastery", "reason": "검 날리기 중 공속 +50% · 쿨타임 중에도 스택 충전 + 최대 3스택 추가 적립(빌드 핵심)" },
+        { "rank": 2, "nameEn": "Ice Blade", "reason": "초반 1~2막 화력 공백 해결 + 대량 비검에 고정·체력비례 추가 피해" },
+        { "rank": 3, "nameEn": "Blossom Enthusiast", "reason": "Q 모션으로 사격 끊기지 않게 사격만으로 표식 받피증 +20% 및 비검 추적 상시 유지" }
+      ],
+      "ascensionPriority": [
+        { "rank": 1, "nameEn": "Luminous Heart", "target": "3렙 필수", "reason": "최대 스택 +3 & 3렙 요구 탄약 15→10발로 감소(스택 수급 속도 1.5배)" },
+        { "rank": 1, "nameEn": "Sword Shadow", "target": "3렙 필수", "reason": "스택당 비검 +3발(발사량 2배) → 검의 활력·굳건한 검·쪼개지는 검 전부 2배 증폭" },
+        { "rank": 1, "nameEn": "Sword Enthusiast", "target": "3렙 필수", "reason": "비검 생성당 무·스킬딜 +4% · 럭키샷 +2%로 무기+비검 화력 동시 폭증" },
+        { "rank": 2, "nameEn": "Warlike Blade", "target": "3렙 필수", "reason": "공속·정확도 +100% + 탄약 반환으로 검의 마음 스택 초고속 충전" },
+        { "rank": 2, "nameEn": "No Escape", "target": "1렙 필수", "reason": "표식 적 받피증 +20% 및 비검 표식 자동 추적(딜 누수 제거)" },
+        { "rank": 2, "nameEn": "Ammo Extractor", "target": "1~3렙", "reason": "처치 시 탄창 100% 회복 + 회복탄 무기딜 +100%로 연사무기 탄 부족 해결" },
+        { "rank": 3, "nameEn": "Sword Defense", "target": "3렙 불사", "reason": "검 날리기 시전 중 받피감 + 3렙 시 체력 1 미만 불사(생존기)" },
+        { "rank": 3, "nameEn": "Amplified Sword", "target": "1~3렙 보스", "reason": "연속 비검 피격마다 비검 피해 +10% 무한 누적(단일 보스 극딜)" }
       ],
       "weaponLoadouts": [
         {
@@ -238,146 +354,37 @@
           "gemini": "포자",
           "mainWeapons": ["엔젤릭 아우라", "레인보우", "레이저 건틀릿"],
           "subWeapons": ["청란", "지옥", "와일드 헌터", "헤지호그"],
-          "why": "초고연사 무기로 검의 마음 스택과 포자 30스택 추가타를 동시에 쌓아 잡몹·보스 모두 녹이는 조합"
+          "why": "전 무기 최고 연사(엔젤릭 아우라) 또는 자동 조준(레인보우)으로 검의 마음 스택과 포자 30스택 추가타를 동시에 폭격"
         },
         {
           "tier": "A",
-          "gemini": "치명타 배율 공유",
-          "mainWeapons": ["데몬 로어", "메스", "엔젤릭 아우라"],
-          "subWeapons": ["스트라이크 윙", "뇌찰"],
-          "why": "높은 연사·치명타 효율의 SMG에 고배율 저격 치명타를 더해 단일 보스 화력을 끌어올림"
+          "gemini": "탄창 공유",
+          "mainWeapons": ["데몬 로어", "하마왕"],
+          "subWeapons": ["하마왕", "엔젤릭 아우라"],
+          "why": "데몬 로어 + 고급 탄약고(또는 스케이트 보더)로 재장전 없이 스택을 유지하며 보스 단일 화력 극대화"
         },
         {
           "tier": "B",
-          "gemini": "탄창 공유",
-          "mainWeapons": ["데몬 로어", "하마왕"],
-          "subWeapons": ["엔젤릭 아우라"],
-          "why": "대용량 탄창과 데몬 로어 스택으로 사격 유지력을 늘리는 세팅"
+          "gemini": "치명타 배율 공유",
+          "mainWeapons": ["메스", "데몬 로어", "엔젤릭 아우라"],
+          "subWeapons": ["스트라이크 윙", "뇌찰"],
+          "why": "약점 사격 시 검의 활력 럭키샷 + 고배율 치명타로 보스전 총기 폭딜"
         }
       ],
       "weaponTiers": {
         "S": ["엔젤릭 아우라", "레인보우", "레이저 건틀릿", "데몬 로어", "메스"],
         "A": ["청란", "지옥", "일루전", "와일드 헌터", "하마왕"],
-        "B": ["헤지호그", "썬더 건틀릿", "스트라이크 윙", "뇌찰"]
+        "B": ["썬더 건틀릿", "헤지호그", "스트라이크 윙", "뇌찰", "스타 이터"]
       },
       "scrollTiers": {
-        "S": ["아홉 고양이", "불굴의 육체", "강인한 육체", "거인 학살자", "폭발성 탄환", "흐르는 시간", "교차화력"],
-        "A": ["제네시스", "총알 은행", "마법 탄창", "순리 역행", "개량 탄창", "추진장치", "고급 런닝화", "실버 메달"],
-        "B": ["난폭한 장갑", "퍼스트 샷", "허세쟁이", "방사능 건틀릿"]
+        "S": ["고급 탄약고", "아홉 고양이", "불굴의 육체", "어장과 웅장", "흐르는 시간", "마법 시계", "무자비한 콤보", "양날의 검"],
+        "A": ["제네시스", "총알 은행", "마법 탄창", "순리 역행", "개량 탄창", "해묵은 모래시계", "교차화력", "에너지 저장", "거인 학살자", "추진장치"],
+        "B": ["스케이트 보더", "신속 장전", "탄창 벨트", "총알 회수", "실버 메달", "골드 메달", "신의 걸음"]
       },
       "steps": [
-        "1. 표식 & 스택 축적: 꽃 날리기(Q)를 묻힌 뒤 고연사 무기로 사격해 검의 마음 스택을 채웁니다(사격만 해도 스택 충전).",
-        "2. 비검(E) 사출: 스택이 충분히 쌓였을 때 검 날리기(E)를 써 다수의 비검을 날리고 검의 활력 스택을 누적합니다.",
-        "3. 탄약·생존 주의: 탄 소모가 매우 빠르므로 이화접목·탄 효율 스크롤과 실드/생존 옵션을 챙기세요(탄 무효화 스크롤은 스택 수급 감소)."
-      ]
-    },
-    {
-      "id": "fatal-bloom",
-      "name": "2. 꽃 날리기 · 표식 폭발 빌드",
-      "tagline": "다탄환·연사 타격 횟수로 꽃 날리기 표식의 12회 추가 폭발을 빠르게 터뜨리는 Q 스킬 빌드",
-      "blessingsPriority": [
-        { "rank": 1, "nameEn": "Blossom Enthusiast", "reason": "사격만으로 미표식 적 표식 부여 + 추가딜 요구 타격 -6회 (눈부신 꽃 3렙 시 4타마다 폭발)" },
-        { "rank": 2, "nameEn": "ThornyBloom", "reason": "꽃 날리기 사용당 기초딜 +160% (최대 10스택) 및 표식 만료/갱신 시 2회 추가타" },
-        { "rank": 3, "nameEn": "Ice Blade", "reason": "비검 연계 시 엘리트·보스 고정딜 및 일반몹 10% 추가 피해 보조" }
-      ],
-      "ascensionPriority": [
-        { "rank": 1, "nameEn": "Glowing Bloom", "target": "3렙 필수", "reason": "꽃 날리기 기초딜 +300% 및 3렙 시 추가 피해 요구 타격 -2회" },
-        { "rank": 1, "nameEn": "No Escape", "target": "1렙 핵심", "reason": "표식 적 받는 피해 +20% 및 비검 표식 추적" },
-        { "rank": 1, "nameEn": "Mark Chaser", "target": "3렙 주력", "reason": "미표식 적 표식 부여 시 무·스킬딜 최대 +150% (다수 몹 구간 고효율)" },
-        { "rank": 2, "nameEn": "Flower Chain", "target": "3렙 광역", "reason": "표식 적 타격 시 주변 5명에게 동일 피해+표식 전파 및 2회 타격 확률" },
-        { "rank": 2, "nameEn": "Swordsman", "target": "1렙 딜", "reason": "검의 마음 스택당 무·스킬딜 +8% 증가" },
-        { "rank": 2, "nameEn": "Sword Enthusiast", "target": "시너지", "reason": "비검 소환 시 무·스킬딜 추가 증가" },
-        { "rank": 3, "nameEn": "Cursed Mark", "target": "생존/CC", "reason": "표식 적 이속 -70% · 공격력 -60% 감속·공깎" },
-        { "rank": 3, "nameEn": "Sword Guard", "target": "생존", "reason": "비검 생성 시 실드 수급 및 최대 실드 증가" }
-      ],
-      "weaponLoadouts": [
-        {
-          "tier": "S",
-          "gemini": "포자",
-          "mainWeapons": ["일루전", "헤지호그", "썬더 건틀릿"],
-          "subWeapons": ["청란", "지옥", "와일드 헌터"],
-          "why": "산탄 펠릿과 다중 타격으로 12회(만천 날린 꽃+눈부신 꽃 3렙 시 4회) 추가 폭발을 빠르게 터뜨리는 조합"
-        },
-        {
-          "tier": "A",
-          "gemini": "속성 공유",
-          "mainWeapons": ["썬더 건틀릿", "일루전"],
-          "subWeapons": ["짐새의 망령", "무너지는 신선"],
-          "why": "헤지호그(산성) 등 속성 연계와 썬더 건틀릿의 다수 적 동시 타격으로 표식을 한 번에 터뜨림"
-        },
-        {
-          "tier": "B",
-          "gemini": "치명타 배율 공유",
-          "mainWeapons": ["메스", "엔젤릭 아우라"],
-          "subWeapons": ["스트라이크 윙", "뇌찰"],
-          "why": "단일 보스 집중 타격 시 표식 추가 폭발과 치명타 딜을 함께 노리는 보조 세팅"
-        }
-      ],
-      "weaponTiers": {
-        "S": ["일루전", "헤지호그", "썬더 건틀릿", "청란"],
-        "A": ["지옥", "와일드 헌터", "엔젤릭 아우라", "메스"],
-        "B": ["짐새의 망령", "무너지는 신선", "스트라이크 윙"]
-      },
-      "scrollTiers": {
-        "S": ["아홉 고양이", "불굴의 육체", "강인한 육체", "거인 학살자", "폭발성 탄환", "역량고갈", "두배의 환희"],
-        "A": ["제네시스", "총알 은행", "마법 탄창", "흐르는 시간", "교차화력", "추진장치", "고급 런닝화"],
-        "B": ["난폭한 장갑", "퍼스트 샷", "허세쟁이", "실버 메달"]
-      },
-      "steps": [
-        "1. 표식 부착: 꽃 날리기(Q) 또는 만천 날린 꽃(사격 표식)으로 적에게 표식을 묻힙니다.",
-        "2. 다단히트 폭파: 펠릿 수가 많은 샷건이나 연사 무기로 표식 적을 빠르게 때려 추가 폭발을 연쇄 발동합니다.",
-        "3. 스택 유지: 비꽃의 가시 채용 시 30초 내 꽃 날리기 사용으로 스택을 유지하며 표식 갱신 추가타를 활용하세요."
-      ]
-    },
-    {
-      "id": "blade-of-bloom",
-      "name": "3. 꽃을 뒤따르는 검 · 표식 비검 빌드",
-      "tagline": "꽃 날리기 표식 부여 시 검의 마음 스택 비례 비검을 자동 소환해 몰아치는 특화 빌드",
-      "blessingsPriority": [
-        { "rank": 1, "nameEn": "Ice Blade", "reason": "꽃을 뒤따르는 검으로 소환되는 다량의 비검에 고정/비례 추가 피해 탑재" },
-        { "rank": 2, "nameEn": "ThornyBloom", "reason": "꽃 날리기 사용 스택 및 표식 갱신 시 추가 폭발로 시너지 강화" },
-        { "rank": 3, "nameEn": "Blossom Enthusiast", "reason": "표식 부여 편의성 및 추가 폭발 타격 횟수 절감 보조" }
-      ],
-      "ascensionPriority": [
-        { "rank": 1, "nameEn": "Blade of Bloom", "target": "2~3렙 필수", "reason": "표식 부여 시 검의 마음 스택 기준 최대 2.5배 비검 소환(빌드 핵심 축)" },
-        { "rank": 1, "nameEn": "Luminous Heart", "target": "3렙 필수", "reason": "검의 마음 최소·최대 스택 +3으로 소환 비검 기본량 대폭 확대" },
-        { "rank": 1, "nameEn": "Sword Enthusiast", "target": "3렙 핵심", "reason": "소환되는 비검 수에 비례해 무·스킬딜 및 럭키샷 상승" },
-        { "rank": 2, "nameEn": "Glowing Bloom", "target": "3렙 시너지", "reason": "꽃 날리기 기초딜 +300% 및 추가 피해 요구 타격 -2회" },
-        { "rank": 2, "nameEn": "Swordsman", "target": "1렙 딜", "reason": "검의 마음 스택당 무·스킬딜 +8% 증가" },
-        { "rank": 2, "nameEn": "No Escape", "target": "1렙 핵심", "reason": "표식 적 받는 피해 +20% 증가" },
-        { "rank": 3, "nameEn": "Sword Guard", "target": "생존", "reason": "비검 소환 수만큼 실드 회복·최대실드 증가" },
-        { "rank": 3, "nameEn": "Warlike Blade", "target": "연사/탄약", "reason": "탄약 소모당 공속·정확도 및 탄약 반환 보조" }
-      ],
-      "weaponLoadouts": [
-        {
-          "tier": "S",
-          "gemini": "포자",
-          "mainWeapons": ["일루전", "헤지호그", "썬더 건틀릿"],
-          "subWeapons": ["청란", "지옥"],
-          "why": "표식 소환 비검 + 다단히트 추가 폭발을 함께 굴리기 좋은 산탄·연사 조합"
-        },
-        {
-          "tier": "A",
-          "gemini": "치명타 배율 공유",
-          "mainWeapons": ["데몬 로어", "엔젤릭 아우라"],
-          "subWeapons": ["스트라이크 윙", "뇌찰"],
-          "why": "스택 수급과 보스 집중 화력을 보완하는 서브 세팅"
-        }
-      ],
-      "weaponTiers": {
-        "S": ["일루전", "헤지호그", "썬더 건틀릿", "청란"],
-        "A": ["지옥", "엔젤릭 아우라", "데몬 로어", "메스"],
-        "B": ["와일드 헌터", "스트라이크 윙"]
-      },
-      "scrollTiers": {
-        "S": ["역량고갈", "두배의 환희", "아홉 고양이", "불굴의 육체", "거인 학살자", "폭발성 탄환"],
-        "A": ["강인한 육체", "제네시스", "총알 은행", "마법 탄창", "추진장치", "고급 런닝화"],
-        "B": ["흐르는 시간", "교차화력", "난폭한 장갑", "실버 메달"]
-      },
-      "steps": [
-        "1. 스택 확보 후 표식 난사: 검의 마음 스택을 채운 뒤 꽃 날리기(Q)로 표식을 걸어 소환 비검을 쏟아냅니다.",
-        "2. 보조 스킬 수급 관리: 꽃 날리기 소모가 크므로 보조 스킬 충전·탄 효율 스크롤과 역량고갈(강화 두배의 환희/제비뽑기)을 챙기세요.",
-        "3. 단일 vs 다수 타격: 표식 대상이 적을수록 소환된 비검이 한 곳에 집중되어 단일 화력이 강해집니다."
+        "1. 루틴 고정: 꽃 날리기(Q)로 표식(만천 있으면 생략) → 쉬지 않고 초고연사 사격 → 스택 풀충전 시 검 날리기(E) 노딜레이 발사.",
+        "2. 탄약 소모 주의: '날쌘 손놀림'·'블러디 불렛'처럼 탄 소모 자체를 없애는 스크롤은 검의 마음 스택이 안 차니 피하세요('고급 탄약고'는 정상 충전).",
+        "3. 생존 보완: 피치는 기본 체력+실드가 180으로 낮으므로 굳건한 검·대지의 검 3렙·아홉 고양이·불굴의 육체 중 1~2개는 꼭 챙기세요."
       ]
     }
   ]
