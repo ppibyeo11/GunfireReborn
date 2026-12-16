@@ -150,7 +150,6 @@
       padding: 0 20px;
     }
 
-    /* 컴팩트 상단 헤더 */
     .compact-hero {
       background: linear-gradient(135deg, #131c2e 0%, #0d1322 70%, #181524 100%);
       border: 1px solid var(--border);
@@ -163,12 +162,7 @@
       gap: 16px;
     }
 
-    .compact-hero h1 {
-      font-size: 1.45rem;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-    }
-
+    .compact-hero h1 { font-size: 1.45rem; font-weight: 800; letter-spacing: -0.02em; }
     .compact-hero h1 span { color: var(--accent); }
     .compact-hero p { font-size: 0.86rem; color: var(--text-secondary); margin-top: 3px; }
 
@@ -224,7 +218,6 @@
 
     .divider-v { width: 1px; height: 18px; background: var(--border); margin: 0 2px; }
 
-    /* 영웅 로스터 */
     .hero-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(245px, 1fr));
@@ -329,9 +322,6 @@
     }
     .btn-card.ready:hover { background: var(--green); color: #090d16; }
 
-    /* =========================================================
-       영웅 상세 패널: 좌·중·우 3열 각성 + 요약/자세히 + 축복 시야 확보
-       ========================================================= */
     .detail-panel {
       display: none;
       margin-top: 20px;
@@ -353,15 +343,6 @@
       margin-bottom: 14px;
     }
 
-    .detail-bar-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 14px;
-    }
-
     .skills-strip {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -380,8 +361,8 @@
     }
 
     .skill-icon {
-      width: 36px; height: 36px;
-      border-radius: 8px;
+      width: 38px; height: 38px;
+      border-radius: 9px;
       background: #111827;
       border: 1px solid var(--border);
       overflow: hidden;
@@ -398,7 +379,6 @@
     }
     .sub-heading-row h3 { font-size: 1.05rem; font-weight: 800; }
 
-    /* 좌·중·우 3열 각성 보드 */
     .asc-tri-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -422,12 +402,7 @@
       border-bottom: 1px solid rgba(148, 163, 184, 0.14);
     }
 
-    .asc-col-title {
-      font-size: 0.96rem;
-      font-weight: 800;
-      color: var(--accent);
-    }
-
+    .asc-col-title { font-size: 0.96rem; font-weight: 800; color: var(--accent); }
     .asc-col-count {
       font-size: 0.72rem;
       color: var(--text-muted);
@@ -436,13 +411,8 @@
       border-radius: 999px;
     }
 
-    .asc-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
+    .asc-stack { display: flex; flex-direction: column; gap: 8px; }
 
-    /* 각성 아이템 (요약 우선, 클릭 시 자세히 펼침) */
     .asc-node {
       background: var(--bg-surface);
       border: 1px solid var(--border);
@@ -457,22 +427,17 @@
       border-color: rgba(148, 163, 184, 0.35);
     }
 
-    /* 나중에 빌드 프리셋 버튼 누를 때 불 켜지는 스타일 */
     .asc-node.is-lit, .blessing-compact.is-lit {
       border-color: #fbbf24;
       background: rgba(245, 158, 11, 0.14);
       box-shadow: 0 0 0 1px rgba(251, 191, 36, 0.45), 0 0 18px rgba(245, 158, 11, 0.25);
     }
 
-    .node-top {
-      display: flex;
-      align-items: center;
-      gap: 9px;
-    }
+    .node-top { display: flex; align-items: center; gap: 10px; }
 
     .node-icon {
-      width: 34px; height: 34px;
-      border-radius: 8px;
+      width: 38px; height: 38px;
+      border-radius: 9px;
       background: #090d16;
       border: 1px solid var(--border);
       overflow: hidden;
@@ -516,7 +481,6 @@
     .asc-node.expanded .node-summary { white-space: normal; }
     .asc-node.expanded .node-full-desc { display: block; }
 
-    /* 영혼의 축복: 시야 덜 가리는 컴팩트 그리드 + 접기 */
     .blessings-wrap.collapsed .blessings-grid { display: none; }
 
     .blessings-grid {
@@ -564,7 +528,6 @@
       border-radius: 6px;
     }
 
-    /* 원소 융합 */
     .fusion-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -603,7 +566,6 @@
       border-radius: 0 6px 6px 0;
     }
 
-    /* 모달 */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -728,7 +690,6 @@
 
     <div class="hero-grid" id="heroGrid"></div>
 
-    <!-- 영웅 상세 패널 -->
     <section class="detail-panel" id="detailPanel" aria-live="polite">
       <div class="detail-top">
         <div>
@@ -744,14 +705,12 @@
       <div id="dStats" class="build-list" style="margin-bottom:12px;"></div>
       <div id="dSkills" class="skills-strip"></div>
 
-      <!-- 좌·중·우 3열 각성 트리 -->
       <div class="sub-heading-row">
         <h3>✨ 각성 트리 (좌·중·우 3분할 · 요약 보기)</h3>
         <span style="font-size:0.76rem; color:var(--text-muted);">카드를 누르면 원문 상세가 열립니다</span>
       </div>
       <div class="asc-tri-grid" id="dAscTriGrid"></div>
 
-      <!-- 고유 영혼의 축복 (컴팩트 & 접기 가능) -->
       <div class="blessings-wrap collapsed" id="blessingsWrap">
         <div class="sub-heading-row">
           <h3>🔮 고유 영혼의 축복 (Spiritual Blessings)</h3>
@@ -846,27 +805,69 @@
 
   <script>
     const HEROES_DATA = [
-      { id: "crown-prince", nameKr: "태자", nameEn: "Crown Prince", wikiSlug: "Crown_Prince", imgFile: "Crown_Prince_Icon_Square.png", imgAltFile: "Crown_Prince_Icon.png", type: "base", role: "스킬", roleLabel: "원소 융합 · CC", color: "#4ade80", builds: ["원소 융합", "연기 수류탄", "에너지 오브"], summary: "부식 수류탄과 속박 오브로 원소 융합(독기·폭발)을 쉽게 터뜨리는 올라운더.", tip: "화염 또는 전격 연사 무기로 초반부터 융합 딜을 뽑으세요.", hasJson: true },
-      { id: "ao-bai", nameKr: "오백", nameEn: "Ao Bai", wikiSlug: "Ao_Bai", imgFile: "Ao_Bai_Icon_Square.png", imgAltFile: "Ao_Bai_Icon.png", type: "base", role: "무기", roleLabel: "쌍수 화력 · 폭발", color: "#f97316", builds: ["쌍수 폭발", "무한 탄창", "수류탄 폭격"], summary: "양손 무기 난사와 폭발·수류탄 화력에 특화된 딜러.", tip: "쌍수 유지와 폭발 범위·피해 각성을 우선 챙기세요.", hasJson: false },
-      { id: "qing-yan", nameKr: "청연", nameEn: "Qing Yan", wikiSlug: "Qing_Yan", imgFile: "Qing_Yan_Icon_Square.png", imgAltFile: "Qing_Yan_square.png", type: "base", role: "근접", roleLabel: "도약 강타 · 갑옷 회복", color: "#cbd5e1", builds: ["도약 강타", "참격 극딜", "근접 샷건"], summary: "도약으로 진입해 갑옷을 회복하며 찍어 누르는 근접 돌진형.", tip: "도약 쿨감과 갑옷 수급 각성이 생존의 핵심입니다.", hasJson: false },
-      { id: "lei-luo", nameKr: "뇌락", nameEn: "Lei Luo", wikiSlug: "Lei_Luo", imgFile: "Lei_Luo_Icon_Square.png", imgAltFile: "Lei_Luo_Icon.png", type: "base", role: "무기", roleLabel: "저격 치명타 · 전격", color: "#38bdf8", builds: ["저격 한방", "연쇄 번개", "천둥 소환"], summary: "치명타 배율 저격과 번개 스킬 누킹을 모두 활용하는 딜러.", tip: "저격은 치명타 배율, 스킬은 천둥·번개 각성에 집중하세요.", hasJson: false },
-      { id: "tao", nameKr: "도", nameEn: "Tao", wikiSlug: "Tao", imgFile: "Tao_Icon_Square.png", imgAltFile: "Tao_Icon.png", type: "base", role: "무기", roleLabel: "고속 연사 · 비검", color: "#f472b6", builds: ["비검 난무", "만개 폭발", "연사 기관단총"], summary: "빠른 연사로 비검 스택을 쌓고 만개를 터뜨리는 연사 딜러.", tip: "연사 무기 및 탄약 수급 스크롤과 궁합이 좋습니다.", hasJson: false },
-      { id: "qian-sui", nameKr: "천세", nameEn: "Qian Sui", wikiSlug: "Qian_Sui", imgFile: "Qian_Sui_Icon_Square.png", imgAltFile: "Qian_Sui_Icon.png", type: "base", role: "근접", roleLabel: "조수 방패 · 펀치", color: "#2dd4bf", builds: ["펀치 극딜", "질주 박치기", "조수의 방패"], summary: "전면 방패 방어와 높은 이속·펀치 화력으로 싸우는 브루저.", tip: "이동 속도가 공격력에 기여하므로 이속 스크롤이 핵심입니다.", hasJson: false },
-      { id: "xing-zhe", nameKr: "행자", nameEn: "Xing Zhe", wikiSlug: "Xing_Zhe", imgFile: "Xing_Zhe_Icon_Square.png", imgAltFile: "Xing_Zhe_Icon.png", type: "dlc", role: "스킬", roleLabel: "무기 스냅샷 · 분신", color: "#f59e0b", builds: ["영혼 일격", "무기 레벨업", "분신 휩쓸기"], summary: "무기 공격력을 반영한 영혼 일격과 분신 타격 중심 딜러.", tip: "깡공이 높은 무기와 스킬 피해 증폭을 조합하세요.", hasJson: false },
-      { id: "li", nameKr: "리", nameEn: "Li", wikiSlug: "Li", imgFile: "Li_Icon_Square.png", imgAltFile: "Li_Icon.png", type: "dlc", role: "스킬", roleLabel: "화염 광역 누커", color: "#ef4444", builds: ["화염 운석", "영혼 불꽃", "광역 소각"], summary: "화염 운석과 불꽃 스킬로 광역 소각 폭딜을 넣는 영웅.", tip: "에너지 수급과 화염 운석 강화 각성을 먼저 집으세요.", hasJson: false },
-      { id: "zi-xiao", nameKr: "자소", nameEn: "Zi Xiao", wikiSlug: "Zi_Xiao", imgFile: "Zi_Xiao_Icon_Square.png", imgAltFile: "Zi_Xiao_Icon.png", type: "dlc", role: "소환", roleLabel: "스크롤 시너지 · 점성술", color: "#a855f7", builds: ["점성술 카드", "스크롤 극대화", "별빛 폭발"], summary: "오컬트 스크롤 개수·등급에 비례해 강해지는 점성술사.", tip: "스크롤 리롤·등급 상승 기믹을 적극 활용하세요.", hasJson: false },
-      { id: "nona", nameKr: "노나", nameEn: "Nona", wikiSlug: "Nona", imgFile: "Nona_Icon_Square.png", imgAltFile: "Nona_Icon.png", type: "dlc", role: "소환", roleLabel: "철익 메카 · 자가부활", color: "#fb923c", builds: ["철익 메카", "미사일 폭격", "권총 연사"], summary: "로봇 동료 '철익'과 함께 싸우며 자가 부활이 가능한 영웅.", tip: "미사일 화력 또는 근접 방어+권총 빌드를 선택하세요.", hasJson: false },
-      { id: "lyn", nameKr: "린", nameEn: "Lyn", wikiSlug: "Lyn", imgFile: "Lyn_Icon_Square.png", imgAltFile: "Lyn_Icon.png", type: "dlc", role: "무기", roleLabel: "약점 노출 · 서리 처형", color: "#67e8f9", builds: ["서리 처형", "약점 간파", "빙결 폭발"], summary: "약점 노출과 서리 표식으로 치명타·처형을 노리는 기동 딜러.", tip: "처형 조건 강화와 약점 적중 서리 폭발을 노리세요.", hasJson: false },
-      { id: "momo", nameKr: "모모", nameEn: "Momo", wikiSlug: "Momo", imgFile: "Momo_Icon_Square.png", imgAltFile: "Momo_Icon.png", type: "dlc", role: "스킬", roleLabel: "수묵 영역 · 장판", color: "#94a3b8", builds: ["수묵 영역", "영혼 잉크", "도트 장판"], summary: "수묵 영역 장판과 잉크 스택으로 광역 지속 딜을 넣습니다.", tip: "영역 유지시간과 잉크 수급 속도를 챙기면 편합니다.", hasJson: false },
-      { id: "cang-jue", nameKr: "창결", nameEn: "Cang Jue", wikiSlug: "Cang_Jue", imgFile: "Cang_Jue_Icon_Square.png", imgAltFile: "Cang_Jue_Icon.png", type: "dlc", role: "근접", roleLabel: "변신 격투 · 폭딜", color: "#eab308", builds: ["변신 격투", "기운 방출", "근접 폭딜"], summary: "게이지를 모아 변신한 뒤 근접 콤보와 기운 폭발로 제압합니다.", tip: "변신 유지와 콤보 연계 각성을 중심으로 맞추세요.", hasJson: false },
-      { id: "yoyo", nameKr: "요요", nameEn: "Yoyo", wikiSlug: "Yoyo", imgFile: "Yoyo_Icon_Square.png", imgAltFile: "Yoyo_Icon.png", type: "dlc", role: "소환", roleLabel: "자연 소환 · 원소 순환", color: "#86efac", builds: ["자연 소환", "원소 순환", "지팡이 마법"], summary: "자연 정령과 지팡이 마법으로 원소·소환 시너지를 냅니다.", tip: "지팡이 무기군 및 소환수 강화 각성을 조합해 보세요.", hasJson: false }
+      { id: "crown-prince", nameKr: "태자", nameEn: "Crown Prince", wikiSlug: "Crown_Prince", type: "base", role: "스킬", roleLabel: "원소 융합 · CC", color: "#4ade80", builds: ["원소 융합", "연기 수류탄", "에너지 오브"], summary: "부식 수류탄과 속박 오브로 원소 융합(독기·폭발)을 쉽게 터뜨리는 올라운더.", tip: "화염 또는 전격 연사 무기로 초반부터 융합 딜을 뽑으세요.", hasJson: true },
+      { id: "ao-bai", nameKr: "오백", nameEn: "Ao Bai", wikiSlug: "Ao_Bai", type: "base", role: "무기", roleLabel: "쌍수 화력 · 폭발", color: "#f97316", builds: ["쌍수 폭발", "무한 탄창", "수류탄 폭격"], summary: "양손 무기 난사와 폭발·수류탄 화력에 특화된 딜러.", tip: "쌍수 유지와 폭발 범위·피해 각성을 우선 챙기세요.", hasJson: false },
+      { id: "qing-yan", nameKr: "청연", nameEn: "Qing Yan", wikiSlug: "Qing_Yan", type: "base", role: "근접", roleLabel: "도약 강타 · 갑옷 회복", color: "#cbd5e1", builds: ["도약 강타", "참격 극딜", "근접 샷건"], summary: "도약으로 진입해 갑옷을 회복하며 찍어 누르는 근접 돌진형.", tip: "도약 쿨감과 갑옷 수급 각성이 생존의 핵심입니다.", hasJson: false },
+      { id: "lei-luo", nameKr: "뇌락", nameEn: "Lei Luo", wikiSlug: "Lei_Luo", type: "base", role: "무기", roleLabel: "저격 치명타 · 전격", color: "#38bdf8", builds: ["저격 한방", "연쇄 번개", "천둥 소환"], summary: "치명타 배율 저격과 번개 스킬 누킹을 모두 활용하는 딜러.", tip: "저격은 치명타 배율, 스킬은 천둥·번개 각성에 집중하세요.", hasJson: false },
+      { id: "tao", nameKr: "도", nameEn: "Tao", wikiSlug: "Tao", type: "base", role: "무기", roleLabel: "고속 연사 · 비검", color: "#f472b6", builds: ["비검 난무", "만개 폭발", "연사 기관단총"], summary: "빠른 연사로 비검 스택을 쌓고 만개를 터뜨리는 연사 딜러.", tip: "연사 무기 및 탄약 수급 스크롤과 궁합이 좋습니다.", hasJson: false },
+      { id: "qian-sui", nameKr: "천세", nameEn: "Qian Sui", wikiSlug: "Qian_Sui", type: "base", role: "근접", roleLabel: "조수 방패 · 펀치", color: "#2dd4bf", builds: ["펀치 극딜", "질주 박치기", "조수의 방패"], summary: "전면 방패 방어와 높은 이속·펀치 화력으로 싸우는 브루저.", tip: "이동 속도가 공격력에 기여하므로 이속 스크롤이 핵심입니다.", hasJson: false },
+      { id: "xing-zhe", nameKr: "행자", nameEn: "Xing Zhe", wikiSlug: "Xing_Zhe", type: "dlc", role: "스킬", roleLabel: "무기 스냅샷 · 분신", color: "#f59e0b", builds: ["영혼 일격", "무기 레벨업", "분신 휩쓸기"], summary: "무기 공격력을 반영한 영혼 일격과 분신 타격 중심 딜러.", tip: "깡공이 높은 무기와 스킬 피해 증폭을 조합하세요.", hasJson: false },
+      { id: "li", nameKr: "리", nameEn: "Li", wikiSlug: "Li", type: "dlc", role: "스킬", roleLabel: "화염 광역 누커", color: "#ef4444", builds: ["화염 운석", "영혼 불꽃", "광역 소각"], summary: "화염 운석과 불꽃 스킬로 광역 소각 폭딜을 넣는 영웅.", tip: "에너지 수급과 화염 운석 강화 각성을 먼저 집으세요.", hasJson: false },
+      { id: "zi-xiao", nameKr: "자소", nameEn: "Zi Xiao", wikiSlug: "Zi_Xiao", type: "dlc", role: "소환", roleLabel: "스크롤 시너지 · 점성술", color: "#a855f7", builds: ["점성술 카드", "스크롤 극대화", "별빛 폭발"], summary: "오컬트 스크롤 개수·등급에 비례해 강해지는 점성술사.", tip: "스크롤 리롤·등급 상승 기믹을 적극 활용하세요.", hasJson: false },
+      { id: "nona", nameKr: "노나", nameEn: "Nona", wikiSlug: "Nona", type: "dlc", role: "소환", roleLabel: "철익 메카 · 자가부활", color: "#fb923c", builds: ["철익 메카", "미사일 폭격", "권총 연사"], summary: "로봇 동료 '철익'과 함께 싸우며 자가 부활이 가능한 영웅.", tip: "미사일 화력 또는 근접 방어+권총 빌드를 선택하세요.", hasJson: false },
+      { id: "lyn", nameKr: "린", nameEn: "Lyn", wikiSlug: "Lyn", type: "dlc", role: "무기", roleLabel: "약점 노출 · 서리 처형", color: "#67e8f9", builds: ["서리 처형", "약점 간파", "빙결 폭발"], summary: "약점 노출과 서리 표식으로 치명타·처형을 노리는 기동 딜러.", tip: "처형 조건 강화와 약점 적중 서리 폭발을 노리세요.", hasJson: false },
+      { id: "momo", nameKr: "모모", nameEn: "Momo", wikiSlug: "Momo", type: "dlc", role: "스킬", roleLabel: "수묵 영역 · 장판", color: "#94a3b8", builds: ["수묵 영역", "영혼 잉크", "도트 장판"], summary: "수묵 영역 장판과 잉크 스택으로 광역 지속 딜을 넣습니다.", tip: "영역 유지시간과 잉크 수급 속도를 챙기면 편합니다.", hasJson: false },
+      { id: "cang-jue", nameKr: "창결", nameEn: "Cang Jue", wikiSlug: "Cang_Jue", type: "dlc", role: "근접", roleLabel: "변신 격투 · 폭딜", color: "#eab308", builds: ["변신 격투", "기운 방출", "근접 폭딜"], summary: "게이지를 모아 변신한 뒤 근접 콤보와 기운 폭발로 제압합니다.", tip: "변신 유지와 콤보 연계 각성을 중심으로 맞추세요.", hasJson: false },
+      { id: "yoyo", nameKr: "요요", nameEn: "Yoyo", wikiSlug: "Yoyo", type: "dlc", role: "소환", roleLabel: "자연 소환 · 원소 순환", color: "#86efac", builds: ["자연 소환", "원소 순환", "지팡이 마법"], summary: "자연 정령과 지팡이 마법으로 원소·소환 시너지를 냅니다.", tip: "지팡이 무기군 및 소환수 강화 각성을 조합해 보세요.", hasJson: false }
     ];
 
-    // 각성 설명을 한눈에 들어오게 줄이는 핵심 요약 규칙
+    // 외부 위키 차단과 무관하게 항상 선명한 그래픽을 내는 전용 SVG 아이콘 생성기
+    function buildArtworkSvg(label, category = "", accent = "#f59e0b") {
+      const text = (label || "").toLowerCase();
+      const cat = (category || "").toLowerCase();
+
+      let color = accent;
+      let glyph = `<circle cx='24' cy='24' r='9' fill='none' stroke='${color}' stroke-width='2.6'/><circle cx='24' cy='24' r='3.5' fill='${color}'/>`;
+
+      if (text.includes("pyro") || text.includes("fire") || text.includes("wildfire") || text.includes("blaze")) {
+        color = "#f97316";
+        glyph = `<path d='M25 11c2 5 7 7 7 14a8 8 0 1 1-16 0c0-4 2.5-7.5 5-9.5-.3 2.5.8 4 2.2 4.5-.4-2.5.4-5.5 1.8-9z' fill='${color}'/>`;
+      } else if (text.includes("electro") || text.includes("lightning") || text.includes("bolt") || text.includes("orb")) {
+        color = "#38bdf8";
+        glyph = `<path d='M27 11L15 26h9l-2 11 12-15h-9l2-11z' fill='${color}'/>`;
+      } else if (text.includes("acid") || text.includes("smoke") || text.includes("toxic") || text.includes("hex") || text.includes("backpack")) {
+        color = "#4ade80";
+        glyph = `<path d='M16 29a6.5 6.5 0 0 1 1.2-12.8A8.5 8.5 0 0 1 33.8 18 6 6 0 0 1 33 30H16z' fill='none' stroke='${color}' stroke-width='2.5'/><circle cx='21' cy='24' r='1.7' fill='${color}'/><circle cx='28' cy='24' r='1.7' fill='${color}'/>`;
+      } else if (text.includes("shield") || text.includes("guard") || text.includes("plan")) {
+        color = "#60a5fa";
+        glyph = `<path d='M24 12l10 4.5v8c0 6.5-4.3 11.4-10 13.5-5.7-2.1-10-7-10-13.5v-8L24 12z' fill='none' stroke='${color}' stroke-width='2.5'/>`;
+      } else if (text.includes("blade") || text.includes("echo") || text.includes("rage")) {
+        color = "#f59e0b";
+        glyph = `<path d='M14 34L33 15l3 3-19 19-5 2 2-5z' fill='${color}'/><path d='M31 13l4 4' stroke='#fde68a' stroke-width='2.5'/>`;
+      } else if (cat.includes("blessing") || text.includes("maestro") || text.includes("splinter") || text.includes("smogbound")) {
+        color = "#c084fc";
+        glyph = `<path d='M24 12l3.4 7.5L35 23l-7.6 3.5L24 34l-3.4-7.5L13 23l7.6-3.5L24 12z' fill='${color}'/>`;
+      }
+
+      const bgTint = encodeURIComponent(color);
+      return `data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'><rect width='48' height='48' rx='11' fill='%230b1120'/><rect x='1' y='1' width='46' height='46' rx='10' fill='none' stroke='${bgTint}' stroke-opacity='0.32'/><circle cx='24' cy='24' r='15' fill='${bgTint}' fill-opacity='0.12'/>${encodeURIComponent(glyph)}</svg>`;
+    }
+
+    function attachSafeImg(imgEl, customUrl, fallbackSvg) {
+      imgEl.referrerPolicy = "no-referrer";
+      imgEl.loading = "lazy";
+      if (customUrl && customUrl.trim()) {
+        imgEl.src = customUrl.trim();
+        imgEl.addEventListener("error", () => {
+          if (imgEl.src !== fallbackSvg) imgEl.src = fallbackSvg;
+        }, { once: true });
+      } else {
+        imgEl.src = fallbackSvg;
+      }
+    }
+
     function summarizeAscension(item) {
       const name = (item.nameEn || "").toLowerCase();
-      const desc = (item.descEn || "").toLowerCase();
-
       if (name.includes("wildfire")) return "원소 상태이상 적 타격/처치 시 연사력 +40~60%";
       if (name.includes("elemental rage")) return "원소 상태이상 적 대상 피해 +30~120%";
       if (name.includes("energy echo")) return "에너지 오브 명중 시 무기 원소 100% 부여";
@@ -888,8 +889,6 @@
       if (name.includes("energy blade")) return "오브 사용 후 다음 무기 타격 +300~500% 및 광역";
       if (name.includes("advanced shield")) return "오브 사용 시 보호막 회복속도 +60% · 지연 -60%";
 
-      if (desc.includes("cooldown")) return "쿨타임 감소 및 회전율 강화";
-      if (desc.includes("shield")) return "보호막 생존력 및 회복 강화";
       return (item.descEn || "").split(".")[0].slice(0, 48);
     }
 
@@ -933,28 +932,6 @@
     const readyCount = HEROES_DATA.filter(h => h.hasJson).length;
     statDataReady.textContent = `${readyCount} / ${HEROES_DATA.length}`;
 
-    function makeFallbackSvg(label, color = "#f59e0b") {
-      const text = encodeURIComponent((label || "?").slice(0, 2).toUpperCase());
-      const c = encodeURIComponent(color);
-      return `data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64'><rect width='100%' height='100%' fill='%23090d16'/><circle cx='32' cy='32' r='26' fill='${c}' fill-opacity='0.18'/><text x='50%' y='54%' font-size='20' font-family='sans-serif' font-weight='800' fill='${c}' text-anchor='middle' dominant-baseline='middle'>${text}</text></svg>`;
-    }
-
-    function attachSafeImg(imgEl, primarySrc, altSrc, fallbackSrc) {
-      imgEl.src = primarySrc;
-      imgEl.referrerPolicy = "no-referrer";
-      imgEl.loading = "lazy";
-      let triedAlt = false;
-      imgEl.addEventListener("error", () => {
-        if (!triedAlt && altSrc) {
-          triedAlt = true;
-          imgEl.src = altSrc;
-        } else if (imgEl.src !== fallbackSrc) {
-          imgEl.src = fallbackSrc;
-        }
-      });
-    }
-
-    // 추후 공략 프리셋에서 특정 각성/축복 ID 배열을 넘기면 불을 켜는 헬퍼
     window.GFR_HIGHLIGHT_BUILDS = function(litIds = []) {
       const set = new Set(litIds);
       document.querySelectorAll("[data-build-id]").forEach(el => {
@@ -984,7 +961,6 @@
           `이속 ${stats.movementSpeed ?? "-"}`
         ].map(t => `<span class="build-pill">${t}</span>`).join("");
 
-        // 스킬 요약 스트립
         dSkills.innerHTML = "";
         [
           { label: "주 스킬", info: h.skills?.primary },
@@ -999,12 +975,10 @@
               <div style="font-size:0.78rem; color:var(--text-secondary);">${info.role || ""}</div>
             </div>
           `;
-          const iconSrc = info.imgUrl || (info.imgFile ? `https://gunfirereborn.fandom.com/wiki/Special:FilePath/${encodeURIComponent(info.imgFile)}` : "");
-          attachSafeImg(el.querySelector("img"), iconSrc, "", makeFallbackSvg(info.nameEn, hero.color));
+          attachSafeImg(el.querySelector("img"), info.imgUrl, buildArtworkSvg(info.nameEn, "skill", hero.color));
           dSkills.appendChild(el);
         });
 
-        // 좌·중·우 3열 각성 배치
         const ascMap = json.ascensions || {};
         const groupKeys = Object.keys(ascMap);
         dAscTriGrid.innerHTML = "";
@@ -1041,8 +1015,7 @@
               <div class="node-full-desc">${a.descEn || ""}</div>
             `;
 
-            const iconSrc = a.imgUrl || (a.imgFile ? `https://gunfirereborn.fandom.com/wiki/Special:FilePath/${encodeURIComponent(a.imgFile)}` : "");
-            attachSafeImg(node.querySelector("img"), iconSrc, "", makeFallbackSvg(a.nameEn, "#f59e0b"));
+            attachSafeImg(node.querySelector("img"), a.imgUrl, buildArtworkSvg(a.nameEn, groupName, "#f59e0b"));
 
             node.addEventListener("click", () => {
               const expanded = node.classList.toggle("expanded");
@@ -1055,7 +1028,6 @@
           dAscTriGrid.appendChild(col);
         });
 
-        // 영혼의 축복 (컴팩트 요약 + 클릭 시 원문 상세)
         dBlessings.innerHTML = "";
         (json.spiritualBlessings || []).forEach((b, idx) => {
           const card = document.createElement("div");
@@ -1077,8 +1049,7 @@
             </div>
           `;
 
-          const iconSrc = b.imgUrl || (b.imgFile ? `https://gunfirereborn.fandom.com/wiki/Special:FilePath/${encodeURIComponent(b.imgFile)}` : "");
-          attachSafeImg(card.querySelector("img"), iconSrc, "", makeFallbackSvg(b.nameEn, "#a855f7"));
+          attachSafeImg(card.querySelector("img"), b.imgUrl, buildArtworkSvg(b.nameEn, "blessing", "#c084fc"));
 
           card.addEventListener("click", () => {
             card.classList.toggle("expanded");
@@ -1152,10 +1123,6 @@
         card.className = "hero-card";
         card.style.setProperty("--hero-color", hero.color);
 
-        const primaryImg = `https://gunfirereborn.fandom.com/wiki/Special:FilePath/${hero.imgFile}`;
-        const altImg = hero.imgAltFile ? `https://gunfirereborn.fandom.com/wiki/Special:FilePath/${hero.imgAltFile}` : "";
-        const fallbackSvg = makeFallbackSvg(hero.nameEn, hero.color);
-
         card.innerHTML = `
           <div class="card-header">
             <div class="avatar-wrap"><img alt="${hero.nameKr}" /></div>
@@ -1179,7 +1146,7 @@
           </div>
         `;
 
-        attachSafeImg(card.querySelector("img"), primaryImg, altImg, fallbackSvg);
+        attachSafeImg(card.querySelector("img"), hero.imgUrl, buildArtworkSvg(hero.nameEn, "hero", hero.color));
         card.querySelector(".js-summary").addEventListener("click", () => openModal(hero));
         card.querySelector(".js-data").addEventListener("click", () => {
           if (hero.hasJson) loadHeroJson(hero);
