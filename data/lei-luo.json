@@ -1,0 +1,391 @@
+{
+  "hero": {
+    "id": "lei-luo",
+    "nameKr": "레이 루오",
+    "nameEn": "Lei Luo",
+    "titleKr": "雷落",
+    "role": "원샷 저격 · 확정 감전 원소 · 자동 낙뢰 & 체인 라이트닝",
+    "unlockReq": "특성 레벨 55 달성 (모바일 DLC)",
+    "baseStats": {
+      "health": "50 ~ 75",
+      "shields": "60 ~ 85",
+      "shieldRate": "12%/s",
+      "shieldDelay": "3.5 s",
+      "movementSpeed": 6.0
+    },
+    "skills": {
+      "primary": {
+        "nameEn": "Fatal Current",
+        "nameKr": "크리티컬 커런트",
+        "role": "6초간 이속 +30% · 스킬딜 +50% · 지속 중 첫 무기 공격 시 종료되며 무기딜 +100%(썬더 스트라이크) + 800 낙뢰(썬더 볼트) 발동 (쿨 16초)"
+      },
+      "secondary": {
+        "nameEn": "Chain Lightning",
+        "nameKr": "체인 라이트닝",
+        "role": "600 전기 피해 + 최대 2회 연쇄 · 기본 감전 확률 15% (기본 3개 · 실드 파괴 시 재능으로 50% 회복)"
+      }
+    }
+  },
+  "ascensions": {
+    "웨폰 부스트": [
+      {
+        "nameEn": "Magical Supply",
+        "nameKr": "매지컬 서플라이",
+        "maxLv": 1,
+        "summaryKr": "크리티컬 커런트 초탄(낙뢰 포함) 처치 시 탄약 반환 & 지속 -30% 자동 재시전",
+        "descKr": "크리티컬 커런트 중 첫 사격(썬더 스트라이크 또는 썬더 볼트)으로 적을 처치하면 소모한 탄약을 돌려받고 지속시간이 30% 감소한 채 크리티컬 커런트를 자동 재시전합니다. (최대 1레벨, 저격 잡몹 정리 핵심)",
+        "descEn": "If the first shot that hits an enemy during Fatal Current kills the target, the ammo consumed will be recovered and Fatal Current will be relaunched with -30% duration."
+      },
+      {
+        "nameEn": "Thunder Turbo",
+        "nameKr": "썬더 터보",
+        "maxLv": 3,
+        "summaryKr": "치명 처치 +1 / 크커 처치 +2스택(최대 8) · 스택당 무·스킬 +5/10/15% · 3렙 치명최종 +5%(실드파괴 절반유지)",
+        "descKr": "치명타 처치 시 1스택, 크리티컬 커런트(썬더 스트라이크·볼트) 처치 시 2스택 획득(최대 8). 스택당 무·스킬딜 +5/10/15%. 3레벨 추가 효과: 스택당 치명타 최종 대미지 +5%(최대 +40% 곱연산) 및 실드 파괴 시 절반만 소실(강인한 육체 시 소실 없음).",
+        "descEn": "Gain 1 stack on Crit kill or 2 on Fatal Current kill (max 8): +5/10/15% weapon & skill DMG, +5% Total Crit DMG per stack at Lv.3; lose all/all/50% stacks on shield break."
+      },
+      {
+        "nameEn": "Storm Blast",
+        "nameKr": "썬더 블라스트",
+        "maxLv": 3,
+        "summaryKr": "크리티컬 커런트 초탄(썬더 스트라이크) 추가 피해 +150/225/300%",
+        "descKr": "크리티컬 커런트 중 첫 사격(썬더 스트라이크)의 추가 피해량이 150/225/300% 증가합니다. 3레벨 기준 기본 +100%와 합쳐 초탄 무기 피해가 5배로 증폭되는 저격 빌드 핵심 각성입니다.",
+        "descEn": "+150% .. +225% .. +300% extra DMG for the first shot that hits an enemy during Fatal Current."
+      },
+      {
+        "nameEn": "Shadow Knight",
+        "nameKr": "섀도우 나이트",
+        "maxLv": 3,
+        "summaryKr": "반경 10/10/5m 내에 적이 없을 때 무기 및 스킬 대미지 +30/60/100%",
+        "descKr": "반경 10/10/5m 내에 적이 없으면 무기 및 스킬 대미지가 30/60/100% 증가합니다. 3레벨 기준 5m만 떨어져도 상시 발동하므로 저격·속성·스킬 전 빌드 공통 고효율 각성입니다.",
+        "descEn": "+30% .. +60% .. +100% weapon DMG and skill DMG if there is no enemy within 10m .. 10m .. 5m."
+      },
+      {
+        "nameEn": "Voltage Surge",
+        "nameKr": "영혼의 일격",
+        "maxLv": 3,
+        "summaryKr": "치명타 적중 시 3/4/5초간 치명타 최종 피해 +10/15/40% (치명 4배 이상 20/30/40%)",
+        "descKr": "치명타 적중 시 해당 적이 3/4/5초간 받는 치명타 최종 피해가 10/15/40% 증가합니다(치명타 배율 4배 이상 무기 사용 시 20/30/40%). 무기딜과 곱연산으로 적용되어 저격·속성 빌드 모두 효율이 높습니다.",
+        "descEn": "Crit Hit makes enemy take +10% .. +15% .. +40% Total Crit DMG for 3s .. 4s .. 5s (+20% .. +30% .. +40% if weapon CritX > 4x)."
+      },
+      {
+        "nameEn": "Eye of the Storm",
+        "nameKr": "둠",
+        "maxLv": 3,
+        "summaryKr": "저격총 동일 대상 연속 명중당 최종 무기딜 +15/25/50% (최대 +60/100/150%)",
+        "descKr": "저격총 계열 무기로 같은 적을 연속 타격할 때마다 저격총 최종 무기 대미지가 15/25/50%씩 최대 60/100/150%까지 증가합니다. 잡몹보다는 다탄·보스전에서 위력을 발휘합니다.",
+        "descEn": "Hitting the same enemy with a sniper increases follow-up Total Weapon DMG by +15% .. +25% .. +50% (up to +60% .. +100% .. +150%)."
+      }
+    ],
+    "썬더 스파이크": [
+      {
+        "nameEn": "Fulminous Zap",
+        "nameKr": "썬더 스파이크",
+        "maxLv": 3,
+        "summaryKr": "썬더 볼트 대미지 +200/300/400% · 이속 -80%(0.4/0.6/1초) · 3렙 감전 적 최종딜 +50%",
+        "descKr": "모든 썬더 볼트(네메시스·볼트 커런트 포함)의 대미지가 200/300/400% 증가하고 피격 적을 0.4/0.6/1초간 80% 감속시킵니다. 3레벨 추가 효과: 감전 상태 적에게 최종 피해 +50%(번개의 빛과 곱연산).",
+        "descEn": "+200% .. +300% .. +400% thunderbolt DMG, -80% enemy move speed for 0.4s .. 0.6s .. 1s, and +50% Total DMG to Shocked enemies at Lv.3."
+      },
+      {
+        "nameEn": "Thunder Nemesis",
+        "nameKr": "썬더 네메시스",
+        "maxLv": 3,
+        "summaryKr": "크커 시전·종료 시 20/25/25m 내 3/5/7명 썬더 볼트 · 3렙 1.5초마다 1명 자동 낙뢰",
+        "descKr": "크리티컬 커런트 시전 시와 종료 시 반경 20/25/25m 내 무작위 적 3/5/7명에게 썬더 볼트를 떨어뜨립니다. 3레벨 추가 효과: 크커 여부와 무관하게 1.5초마다 25m 내 적 1명에게 자동 낙뢰.",
+        "descEn": "On casting or ending Fatal Current, strike 3 .. 5 .. 7 random enemies within 20m .. 25m .. 25m with thunderbolts. At Lv.3, strike 1 random enemy within 25m every 1.5s."
+      },
+      {
+        "nameEn": "Voltaic Aegis",
+        "nameKr": "볼타 이지스",
+        "maxLv": 3,
+        "summaryKr": "4/3/3초(크커 중 1/1/0.6초)마다 최대실드 +5/10/20 · 받피감 +10/15/20% (최대 3/3/5스택)",
+        "descKr": "4/3/3초마다(크커 지속 중 1/1/0.6초마다) 스택 획득(최대 3/3/5). 스택당 최대 실드 +5/10/20, 받는 피해 -10/15/20%(피격 시 1스택 소실). 체력이 160으로 최저 수준인 레이 루오 전 빌드 최우선 생존 각성입니다.",
+        "descEn": "Gain 1 stack every 4/3/3s (1/1/0.6s during Fatal Current), max 3/3/5: +5/10/20 Max Shield and +10/15/20% DMG Resistance per stack (lose 1 stack when hit)."
+      },
+      {
+        "nameEn": "Heart of Battle",
+        "nameKr": "하트 오브 배틀",
+        "maxLv": 3,
+        "summaryKr": "적 처치당 크커 남은 쿨타임 -0.5/1/1.5초 · 3렙 크커 지속 중에도 쿨감 적용",
+        "descKr": "적을 처치할 때마다 크리티컬 커런트의 남은 쿨타임이 0.5/1/1.5초씩 감소합니다. 3레벨 추가 효과: 크리티컬 커런트가 켜져 있는 동안에도 처치 쿨타임 감소가 적용됩니다.",
+        "descEn": "-0.5s .. -1s .. -1.5s Fatal Current cooldown per kill (including while Fatal Current is active at Lv.3)."
+      },
+      {
+        "nameEn": "Lightning Governor",
+        "nameKr": "라이트닝 가버너",
+        "maxLv": 3,
+        "summaryKr": "크커 중 1/0.85/0.7초마다 20m 내 적 자동 체라(연쇄 -2/-1/0) · 3렙 처치당 지속 +1초",
+        "descKr": "크리티컬 커런트 지속 중 1/0.85/0.7초마다 20m 내 가장 가까운 적에게 체인 라이트닝을 자동 시전합니다(연쇄 횟수 -2/-1/0). 3레벨 추가 효과: 크커 중 처치마다 지속시간이 1초씩 연장됩니다.",
+        "descEn": "During Fatal Current, auto-cast Chain Lightning (-2/-1/0 bounces) every 1/0.85/0.7s within 20m. At Lv.3, +1s Fatal Current duration per kill."
+      },
+      {
+        "nameEn": "Bolt From the Blue",
+        "nameKr": "볼트 커런트",
+        "maxLv": 1,
+        "summaryKr": "크커 지속 +3초 · 스킬딜 +50% 추가 · 크커 중 감전 유발 시마다 썬더 볼트 낙뢰",
+        "descKr": "크리티컬 커런트 지속시간 +3초, 스킬 대미지 +50% 추가(총 +100%). 크커 지속 중 수단과 무관하게(무기·체라·코일 등) 감전 상태이상을 유발할 때마다 해당 적에게 썬더 볼트가 떨어집니다. (최대 1레벨)",
+        "descEn": "+3s Fatal Current duration and +50% extra skill DMG. While active, triggering Shock on an enemy strikes them with a thunderbolt."
+      }
+    ],
+    "라이트닝 스트라이크": [
+      {
+        "nameEn": "Lightning From Void",
+        "nameKr": "허공의 라이트닝",
+        "maxLv": 1,
+        "summaryKr": "치명타 시 치명타 배율 비례 확률로 체인 라이트닝 무소모 자동 발동 (쿨 1초)",
+        "descKr": "치명타 피해를 입힐 때마다 현재 무기의 치명타 배율에 비례한 확률로 비용 없이 체인 라이트닝을 자동 시전합니다(쿨타임 1초). 체라·속성 빌드에서 무료 연쇄 및 썬더볼트 컨버터 예열용으로 좋습니다. (최대 1레벨)",
+        "descEn": "Every Crit has a chance (scales with CritX) to trigger a free Chain Lightning (CD: 1s)."
+      },
+      {
+        "nameEn": "Hyper Current",
+        "nameKr": "하이퍼 커런트",
+        "maxLv": 3,
+        "summaryKr": "체라 기초딜 +100/200/300% · 3렙 종료 시 첫 대상에게 연쇄 수×20% 추가 피해",
+        "descKr": "체인 라이트닝 기초 대미지가 100/200/300% 증가합니다. 3레벨 추가 효과: 체인 라이트닝 연쇄가 끝나면 최초 적중 대상에게 (연쇄 횟수 × 20%)만큼 추가 피해를 입힙니다.",
+        "descEn": "+100% .. +200% .. +300% Chain Lightning base DMG. At Lv.3, deals an extra 20% DMG per enemy hit to the initial target after bouncing ends."
+      },
+      {
+        "nameEn": "Electric Circuit",
+        "nameKr": "일렉트릭 서킷",
+        "maxLv": 3,
+        "summaryKr": "체라 피격 적 피해 공유 연결(다음 공격 피해 40/70/100% 전이) · 3렙 재사용 유지",
+        "descKr": "체인 라이트닝에 맞은 적들을 회로로 연결해 다음 공격 피해의 40/70/100%를 연결된 모든 적에게 공유합니다. 3레벨부터 체인 라이트닝을 다시 써도 기존 연결이 끊어지지 않습니다.",
+        "descEn": "Chain Lightning links hit enemies; next hit transfers 40% .. 70% .. 100% DMG to all linked enemies (persists across casts at Lv.3)."
+      },
+      {
+        "nameEn": "Thunderbolt Converter",
+        "nameKr": "썬더볼트 컨버터",
+        "maxLv": 3,
+        "summaryKr": "체라 적중당 다음 1회 무기/스킬 최종 피해 +20/30/40% (최대 +60/90/200%)",
+        "descKr": "체인 라이트닝으로 적에게 피해를 입힐 때마다 다음 1회의 무기 또는 스킬 공격 최종 피해가 20/30/40%씩 최대 60/90/200%까지 증가합니다. 보스전 죽창 한 방 뻥튀기 및 스킬 딜 증폭에 쓰입니다.",
+        "descEn": "+20% .. +30% .. +40% Total DMG on next shot or skill per Chain Lightning hit (up to +60% .. +90% .. +200%)."
+      },
+      {
+        "nameEn": "Tesla Coil",
+        "nameKr": "라이트닝 스트라이크",
+        "maxLv": 3,
+        "summaryKr": "체라 연쇄 +2/3/4회 · 소지량 +2/4/6 · 3렙 체라 감전 유발 시 1개 즉시 회복",
+        "descKr": "체인 라이트닝의 연쇄 횟수가 2/3/4회, 최대 소지량이 2/4/6개 증가합니다. 3레벨 추가 효과: 체인 라이트닝으로 적을 감전시키면 체인 라이트닝 1개를 즉시 회복합니다(전기 불꽃 축복과 합쳐 기초딜 +1350%).",
+        "descEn": "+2 .. +3 .. +4 bounces and +2 .. +4 .. +6 max capacity for Chain Lightning. At Lv.3, triggering Shock with Chain Lightning restores 1 use immediately."
+      },
+      {
+        "nameEn": "Super Charge",
+        "nameKr": "전기 충격",
+        "maxLv": 3,
+        "summaryKr": "체라 적중 시 5/6/8초간 최대 실드 +20/30/40 · 적중당 실드 +6/8/10 회복",
+        "descKr": "체인 라이트닝이 적에게 명중하면 5/6/8초간 최대 실드가 20/30/40 증가하고, 체인 라이트닝이 튕겨 적중할 때마다 실드를 6/8/10씩 즉시 회복합니다.",
+        "descEn": "+20 .. +30 .. +40 Max Shield for 5s .. 6s .. 8s on Chain Lightning hit, and restore 6 .. 8 .. 10 Shield per hit."
+      }
+    ]
+  },
+  "spiritualBlessings": [
+    {
+      "nameEn": "Gradual Improvement",
+      "nameKr": "점입가경",
+      "cost": 150,
+      "summaryKr": "치명타당 +1스택 / 비치명타 -1스택(최대 30) · 스택당 치명타 배율 +0.3x (최대 +9.0x)",
+      "descKr": "치명타 적중 시 1스택 획득, 비치명타 적중 시 1스택 감소(허공 사격은 미감소, 지속시간 무제한). 최대 30스택 시 치명타 배율이 +9.0x 증가해 전 영웅 최강의 저격 원샷 화력을 만들어냅니다.",
+      "descEn": "Gain 1 stack on Crit Hit, lose 1 on Non-Crit Hit (up to 30 stacks). Each stack grants +0.3x CritX (up to +9.0x)."
+    },
+    {
+      "nameEn": "Lightning Messenger",
+      "nameKr": "라이트닝 사자",
+      "cost": 150,
+      "summaryKr": "약점 치명타 시 대상·3m 내 확정 감전 · 감전 적 대상 무기·스킬 대미지 +200%",
+      "descKr": "약점 치명타 적중 시 대상과 반경 3m 내 모든 적을 확정 감전시키고, 감전 상태의 적에게 가하는 무기 및 스킬 대미지가 200% 증가합니다. 부식·화염 무기와 결합하면 1타에 독기·조종·폭발 3융합이 동시에 터집니다.",
+      "descEn": "Weakspot Crit Hit inflicts Shock on target and all enemies within 3m; +200% Weapon and Skill DMG against Shocked enemies."
+    },
+    {
+      "nameEn": "Thunder & Glory",
+      "nameKr": "번개의 빛",
+      "cost": 120,
+      "summaryKr": "크커 쿨타임 -50% · 썬더 볼트 적중당 10초간 다음 썬더 볼트 기초딜 +40% (최대 +1200%)",
+      "descKr": "크리티컬 커런트 쿨타임이 50% 감소하고, 썬더 볼트가 적에게 적중할 때마다 10초간 다음 썬더 볼트 기초 대미지가 40%씩 최대 30스택(+1200%)까지 증가합니다(썬더 스파이크와 곱연산 적용).",
+      "descEn": "-50% Fatal Current cooldown. +40% base DMG to next thunderbolt for 10s per enemy hit (up to 30 stacks / +1200%, multiplicative with Fulminous Zap)."
+    },
+    {
+      "nameEn": "High-Powered Arc",
+      "nameKr": "전기 불꽃",
+      "cost": 90,
+      "summaryKr": "체라 연쇄 +3회 · 범위 +100% · 최대 연쇄 증가당 체라 기초딜 +150% (최대 +1350%)",
+      "descKr": "체인 라이트닝 최대 연쇄 횟수 +3회, 연쇄 범위 +100% 증가. 최대 연쇄 횟수 1 증가당 기초 대미지가 150%씩 증가해 기본 +750%, 라이트닝 스트라이크 3렙 달성 시 +1350%까지 폭증합니다.",
+      "descEn": "+3 Chain Lightning bounces, +100% bounce range, and +150% base DMG per increase to max bounces (up to +1350% with Tesla Coil Lv.3)."
+    }
+  ],
+  "builds": [
+    {
+      "id": "sniper",
+      "name": "1. 점입가경 · 원샷 저격 (극고점 1티어)",
+      "tagline": "점입가경(+9.0x 치명배율) + 치명배율 공유 + 썬더 블라스트(5배 초탄)로 보스까지 한두 발에 지우는 정통 원샷 저격 빌드",
+      "blessingsPriority": [
+        { "rank": 1, "nameEn": "Gradual Improvement", "reason": "최대 +9.0x 치명타 배율(시간 제한 없음) — 저격 한 방 6~7자리 대미지의 핵심" },
+        { "rank": 2, "nameEn": "Lightning Messenger", "reason": "약점 저격만으로 3m 확정 감전 + 감전 적 무기딜 +200%(초탄 외 평타 화력까지 급상승)" },
+        { "rank": 3, "nameEn": "Thunder & Glory", "reason": "크리티컬 커런트 쿨타임 -50%로 보스전 썬더 스트라이크 회전율 2배 확보" }
+      ],
+      "ascensionPriority": [
+        { "rank": 1, "nameEn": "Thunder Turbo", "target": "3렙 필수", "reason": "풀스택 시 무·스킬딜 +120% × 치명타 최종딜 +40% 곱연산(실질 +208%, 전 영웅 최상위 딜 각성)" },
+        { "rank": 1, "nameEn": "Storm Blast", "target": "3렙 필수", "reason": "크커 초탄 무기 피해 +300%(총 5배) — 보스 체력을 한 발에 뭉텅이로 삭제" },
+        { "rank": 1, "nameEn": "Voltage Surge", "target": "3렙 핵심", "reason": "치명타 최종 피해 +40% 곱연산 증폭(치명 4배 이상 저격총 사용 시 1~2렙도 고효율)" },
+        { "rank": 2, "nameEn": "Magical Supply", "target": "1렙 필수", "reason": "초탄 처치 시 탄약 반환 + 크커 자동 재시전으로 잡몹 웨이브를 1발씩 연속 저격 정리" },
+        { "rank": 2, "nameEn": "Shadow Knight", "target": "3렙 핵심", "reason": "5m 밖 원거리 교전 시 상시 무기·스킬딜 +100%" },
+        { "rank": 2, "nameEn": "Eye of the Storm", "target": "1~3렙 보스", "reason": "저격총 연속 명중 시 최종 무기딜 최대 +150%(보스전 장기전 보강)" },
+        { "rank": 3, "nameEn": "Voltaic Aegis", "target": "3렙 생존", "reason": "체력+실드 160 물몸 보호용 받피감 +100%(5스택) · 최대 실드 +100" },
+        { "rank": 3, "nameEn": "Thunderbolt Converter", "target": "보스 한방", "reason": "보스전 직전 체라로 예열 시 초탄 최종 피해 최대 +200% 추가 뻥튀기" }
+      ],
+      "weaponLoadouts": [
+        {
+          "tier": "S",
+          "gemini": "치명타 배율 공유",
+          "mainWeapons": ["고스호크", "거대 석궁", "솔라 피어서", "트윈 칼리버", "벽돌"],
+          "subWeapons": ["스트라이크 윙", "뇌찰"],
+          "why": "4배율 특수탄 저격총 + 스트라이크 윙(5.0x)/뇌찰(4.5x) 공유 시 기본 9~12배율 + 점입가경(+9x)으로 18~20배율 원샷 달성"
+        },
+        {
+          "tier": "A",
+          "gemini": "단발 탄창",
+          "mainWeapons": ["고스호크", "벽돌", "황금궁"],
+          "subWeapons": ["스트라이크 윙", "뇌찰"],
+          "why": "치명 배율 공유 전이나 점입가경이 이미 충분할 때 재장전당 +150%로 단발 죽창력을 극대화"
+        },
+        {
+          "tier": "B",
+          "gemini": "속성 공유",
+          "mainWeapons": ["솔라 피어서", "경칩", "우드 피커"],
+          "subWeapons": ["짐새의 망령", "플로잉 라이트"],
+          "why": "초반 1~2막 저격 옵션이 애매할 때 솔라 피어서(화염)+산성·전기로 속성 딜을 챙기는 과도기 세팅"
+        }
+      ],
+      "weaponTiers": {
+        "S": ["고스호크", "거대 석궁", "솔라 피어서", "스트라이크 윙", "뇌찰", "벽돌"],
+        "A": ["트윈 칼리버", "황금궁", "우드 피커", "경칩", "적경"],
+        "B": ["파편옥", "킹스네이크", "서리 창"]
+      },
+      "scrollTiers": {
+        "S": ["호크아이", "아홉 고양이", "무자비한 일격", "관통 탄환", "휘어진 방패", "불굴의 육체", "장거리 사격", "돌의 의지"],
+        "A": ["퍼스트 샷", "유리식 조준기", "외로운 늑대", "예비탄의 빛", "무적의 닌자", "코인 샷", "양날의 검", "치명적인 저주", "빛 없는 방패", "강인한 육체"],
+        "B": ["적기대기", "허세쟁이", "추진장치", "타조 기사", "실버 메달", "환영 갑옷"]
+      },
+      "steps": [
+        "1. 시작 천부적 재능 리롤: '체력 80% 이상 적 추가피해 +30%'(곱연산 0티어) 또는 '가보 저격총'이 뜰 때까지 무료 리롤하세요(솔플은 실드 파괴 2초 무적도 우수).",
+        "2. 0티어 무기 옵션: '치명타 적중/처치 시 주변 8m 피해 분산'과 '탄도 계수 +1'이 뜨면 잡몹 정리와 보스 원샷이 동시에 해결됩니다.",
+        "3. 엄폐 시전 & 보스 주의: 크커 시전 선딜 중 피격 위험이 크니 엄폐물 뒤에서 켜고 쏘세요. 육오·규룡 같은 근접 돌진 보스 전엔 '휘어진 방패'를 잠시 버리거나(강화는 2번 스왑) 빼두세요."
+      ]
+    },
+    {
+      "id": "elemental",
+      "name": "2. 라이트닝 사자 · 독기 속성 빌드 (안정성 1티어)",
+      "tagline": "약점 치명타만으로 3m 확정 감전 + 감전 적 딜 +200% — 산성·화염 무기만 들면 각성·스크롤이 꼬여도 윤회 9층을 미는 최고 안정성 빌드",
+      "blessingsPriority": [
+        { "rank": 1, "nameEn": "Lightning Messenger", "reason": "약점 치명타만으로 3m 확정 감전 + 감전 적 무·스킬딜 +200% — 프린스급 3융합(독기·폭발·조종)을 혼자 발동" },
+        { "rank": 2, "nameEn": "Gradual Improvement", "reason": "산탄·연사 치명타로 점입가경 30스택(+9.0x)이 순식간에 차올라 깡딜까지 최상위권" },
+        { "rank": 3, "nameEn": "Thunder & Glory", "reason": "볼트 커런트(감전 시 자동 낙뢰)와 결합해 사격만으로 낙뢰 폭격을 병행" }
+      ],
+      "ascensionPriority": [
+        { "rank": 1, "nameEn": "Thunder Turbo", "target": "3렙 필수", "reason": "무·스킬딜 +120% × 치명타 최종딜 +40% — 속성 무기 치명타 화력을 극대화" },
+        { "rank": 1, "nameEn": "Voltaic Aegis", "target": "3렙 필수", "reason": "헤지호그·베놈 아우라 중근거리 교전 시 160 물몸을 지켜주는 필수 생존기(받피감 +100%)" },
+        { "rank": 1, "nameEn": "Shadow Knight", "target": "3렙 핵심", "reason": "5m만 벌려도 상시 무·스킬딜 +100% (독기·폭발 딜과 무기 딜 동시 증폭)" },
+        { "rank": 2, "nameEn": "Voltage Surge", "target": "3렙 핵심", "reason": "치명타 최종 피해 +40% 곱연산(3렙 시 저배율 무기 제한 삭제)" },
+        { "rank": 2, "nameEn": "Bolt From the Blue", "target": "1렙 시너지", "reason": "크커 중 라이트닝 사자로 감전을 걸 때마다 해당 적에게 썬더 볼트 자동 낙뢰" },
+        { "rank": 2, "nameEn": "Lightning From Void", "target": "1렙 유틸", "reason": "치명타마다 1초 쿨 무료 체라 발동 → 전기 충격 실드 수급 및 광역 보조" },
+        { "rank": 3, "nameEn": "Super Charge", "target": "생존 보강", "reason": "체라 적중당 실드 회복으로 근중거리 실드 유지력 보완" },
+        { "rank": 3, "nameEn": "Heart of Battle", "target": "쿨감", "reason": "크커 쿨타임 단축으로 이속·생존·낙뢰 회전율 강화" }
+      ],
+      "weaponLoadouts": [
+        {
+          "tier": "S",
+          "gemini": "속성 공유",
+          "mainWeapons": ["헤지호그", "베놈 아우라", "쌍두사"],
+          "subWeapons": ["무너지는 신선", "짐새의 망령"],
+          "why": "산성 주무기(헤지호그 좌우클 캔슬 / 베놈 아우라) + 화염 근접(무너지는 신선) + 라이트닝 사자(확정 감전)로 1발에 독기·폭발·조종 3융합 동시 발동"
+        },
+        {
+          "tier": "A",
+          "gemini": "포자",
+          "mainWeapons": ["레인보우", "엔젤릭 아우라", "일루전", "방사능 건틀릿"],
+          "subWeapons": ["헤지호그", "청란", "지옥"],
+          "why": "에임 부담 없이 초고연사 치명타로 확정 감전(+200%)과 포자 30스택 추가타를 쏟아붓는 에임 프리 조합"
+        },
+        {
+          "tier": "B",
+          "gemini": "치명타 배율 공유",
+          "mainWeapons": ["베놈 아우라", "계시자", "우드 피커"],
+          "subWeapons": ["스트라이크 윙", "뇌찰"],
+          "why": "중원거리 안전 거리를 유지하며 베놈 아우라 우클릭 전탄 연사로 보스 약점을 녹이는 세팅"
+        }
+      ],
+      "weaponTiers": {
+        "S": ["헤지호그", "베놈 아우라", "무너지는 신선", "쌍두사", "방사능 건틀릿"],
+        "A": ["레인보우", "엔젤릭 아우라", "일루전", "짐새의 망령", "계시자"],
+        "B": ["우드 피커", "경칩", "청란", "스트라이크 윙", "율령"]
+      },
+      "scrollTiers": {
+        "S": ["정령의 힘", "원소 탄창", "아홉 고양이", "불굴의 육체", "고급 탄약고", "어장과 웅장", "정령의 구속", "양날의 검"],
+        "A": ["속성 집중", "정령의 성물", "정령의 번뇌", "정령의 큐브", "산성 영역", "화염 고리", "전기 코일", "무자비한 콤보", "강인한 육체", "추진장치"],
+        "B": ["화염 열광", "산성 열광", "전기 조각", "산성 조각", "빛 없는 방패", "신의 걸음", "타조 기사"]
+      },
+      "steps": [
+        "1. 3속성 동시 융합 공식: 산성 무기(헤지호그/베놈 아우라) + 화염 보조(무너지는 신선) 속성 공유를 맞추고 약점을 쏘면 라이트닝 사자가 감전까지 걸어 3융합이 1발에 터집니다.",
+        "2. 무기 선택 기준: 손가락이 편하고 안전 거리를 원하면 '베놈 아우라'(우클릭 전탄 연사), 극한의 근접 DPS를 원하면 '헤지호그'(좌+우클릭 교대 캔슬)를 드세요.",
+        "3. 스크롤 주의: 헤지호그(21펠릿)는 탄당 동전을 소모하는 '코인 샷'을 절대 집지 마세요. 대신 정령의 힘·원소 탄창·아홉 고양이가 최우선입니다."
+      ]
+    },
+    {
+      "id": "thunder-chain",
+      "name": "3. 번개의 빛 · 썬더볼트 & 체라 (자동 낙뢰 삭제)",
+      "tagline": "크리티컬 커런트만 켜고 뛰어다니면 25m 안의 모든 적에게 13배 썬더 볼트와 +1350% 체인 라이트닝이 쏟아지는 에임 프리 스킬 빌드",
+      "blessingsPriority": [
+        { "rank": 1, "nameEn": "Thunder & Glory", "reason": "크커 쿨 -50% + 낙뢰 적중당 기초딜 +40%(최대 30스택 +1200% · 썬더 스파이크와 곱연산)" },
+        { "rank": 2, "nameEn": "High-Powered Arc", "reason": "체라 연쇄 +3회 · 범위 +100% · 연쇄 증가당 기초딜 +150%(최대 +1350%) — 체라 주력 시 1순위" },
+        { "rank": 3, "nameEn": "Lightning Messenger", "reason": "감전 적 대상 스킬 대미지 +200% 추가 증폭(볼트 커런트 감전 낙뢰 트리거 겸용)" }
+      ],
+      "ascensionPriority": [
+        { "rank": 1, "nameEn": "Thunder Nemesis", "target": "3렙 필수", "reason": "크커 시전·종료 시 25m 내 7명 낙뢰 + 3렙 1.5초마다 자동 낙뢰(번개의 빛 스택 유지 핵심)" },
+        { "rank": 1, "nameEn": "Fulminous Zap", "target": "3렙 필수", "reason": "썬더 볼트 +400% & 3렙 감전 적 최종딜 +50%(번개의 빛과 곱연산) + 80% 감속 CC" },
+        { "rank": 1, "nameEn": "Bolt From the Blue", "target": "1렙 필수", "reason": "크커 지속 +3초 · 스킬딜 +50% · 크커 중 감전 유발 시마다 썬더 볼트 추가 낙뢰" },
+        { "rank": 2, "nameEn": "Lightning Governor", "target": "3렙 핵심", "reason": "크커 중 0.7초마다 자동 체라 발사 & 3렙 처치당 크커 지속 +1초 연장(무한 크커)" },
+        { "rank": 2, "nameEn": "Tesla Coil", "target": "3렙 체라필수", "reason": "연쇄 +4회(전기 불꽃 +1350% 완성) · 소지량 +6 · 3렙 감전 시 체라 1개 즉시 회복" },
+        { "rank": 2, "nameEn": "Hyper Current", "target": "3렙 체라핵심", "reason": "체라 기초딜 +300% & 3렙 종료 시 첫 대상에게 연쇄 수×20% 단일 추가 피해" },
+        { "rank": 3, "nameEn": "Heart of Battle", "target": "3렙 쿨감", "reason": "크커 지속 중에도 처치당 쿨 -1.5초 적용으로 크커 종료 즉시 재시전" },
+        { "rank": 3, "nameEn": "Voltaic Aegis", "target": "3렙 생존", "reason": "25m 안을 뛰어다니며 낙뢰를 떨굴 때 0.6초마다 쌓이는 받피감 +100% 보호막" }
+      ],
+      "weaponLoadouts": [
+        {
+          "tier": "S",
+          "gemini": "무기 스킬 자원 공유",
+          "mainWeapons": ["봉황 울음소리", "혼천의", "두루미 주문"],
+          "subWeapons": ["플로잉 라이트", "짐새의 망령"],
+          "why": "스킬 피해로 자동 충전되는 지팡이 + 각인 칸 풀세팅으로 '신성한 에너지' 스킬 딜 증폭, 근접 무기(+30% 이속)로 뛰어다니며 자동 섬멸"
+        },
+        {
+          "tier": "A",
+          "gemini": "속성 공유",
+          "mainWeapons": ["썬더 건틀릿", "뇌찰", "스트라이크 윙"],
+          "subWeapons": ["짐새의 망령", "무너지는 신선"],
+          "why": "전기 속성·높은 원소 확률로 감전을 꾸준히 걸어 볼트 커런트 낙뢰와 썬더 스파이크 3렙(+50%)을 상시 발동"
+        },
+        {
+          "tier": "B",
+          "gemini": "치명타 배율 공유",
+          "mainWeapons": ["스트라이크 윙", "황금궁", "고스호크"],
+          "subWeapons": ["뇌찰"],
+          "why": "썬더 네메시스가 뜨기 전 1~2막 초반과 매지컬 서플라이 연계·단일 보스 화력을 보완하는 중거리 활 세팅"
+        }
+      ],
+      "weaponTiers": {
+        "S": ["봉황 울음소리", "혼천의", "플로잉 라이트", "썬더 건틀릿", "두루미 주문"],
+        "A": ["스트라이크 윙", "뇌찰", "황금궁", "짐새의 망령", "무너지는 신선"],
+        "B": ["고스호크", "레인보우", "아크", "테슬라"]
+      },
+      "scrollTiers": {
+        "S": ["영혼 성서", "정령의 구속", "서프라이즈 보너스", "신성한 에너지", "마법 시계", "흐르는 시간", "해묵은 모래시계", "아홉 고양이"],
+        "A": ["전기 코일", "전기 열광", "전기 조각", "정령의 힘", "불굴의 육체", "두배의 환희", "역량고갈", "제비 뽑기", "에너지 저장", "기습 공격"],
+        "B": ["탱크 마법사", "저장 짚신", "교차화력", "광란의 시간", "골드 메달", "추진장치", "타조 기사"]
+      },
+      "steps": [
+        "1. 시작 천부적 재능 핵심: 스킬 탭에서 '체라 단일 적중 시 썬더 볼트 추가'(보스 단일딜 보완) 또는 '체라 감전 확률 50%'(볼트 커런트 연계) · '크커 중 체라 무소모'를 뽑고 시작하세요.",
+        "2. 사기 스크롤 '정령의 구속': 무기 교체 후 3초간 속성 확률 100% 효과가 체인 라이트닝에도 적용됩니다! 크커 켜고 무기 스왑 → Q 난사하면 적마다 감전+볼트 커런트 낙뢰가 비처럼 쏟아집니다.",
+        "3. 총 쏘지 말고 달리기: 크리티컬 커런트 중 총을 쏘면 스킬이 즉시 꺼지므로, 썬더 네메시스·라이트닝 가버너가 갖춰지면 총은 쏘지 말고 Q(체라)만 쓰면서 25m 안을 뛰어다니세요."
+      ]
+    }
+  ]
+}
