@@ -1,0 +1,384 @@
+{
+  "hero": {
+    "id": "qian-sui",
+    "nameKr": "천세",
+    "nameEn": "Qian Sui",
+    "titleKr": "千歲",
+    "role": "전면 투사체 완전 방어 · 초고속 기동 탱커 · 펀치·돌격·방패 충돌 폭딜",
+    "unlockReq": "영혼 정수 600 (모바일 DLC)",
+    "baseStats": {
+      "health": "60 ~ 85",
+      "shields": "90 ~ 135",
+      "shieldRate": "12%/s",
+      "shieldDelay": "2.8 s",
+      "movementSpeed": 5.2
+    },
+    "skills": {
+      "primary": {
+        "nameEn": "Tidal Aspis",
+        "nameKr": "조석의 방패",
+        "role": "5초간 전방 투사체 완전 차단 · 사격→펀치, 대쉬→돌격(거리 2배·700 피해) · 종료 시 방패 충돌(무기+펀치 1회, 쿨 14초·남은 1초당 쿨 -10%)"
+      },
+      "secondary": {
+        "nameEn": "Striking Punch",
+        "nameKr": "펀치",
+        "role": "전방 근접 700 피해 · 1m 이동당 2초간 [주먹의 의지] +1스택(스택당 펀치딜 +5%, 기본 3개)"
+      }
+    }
+  },
+  "ascensions": {
+    "웨이브 브레이킹": [
+      {
+        "nameEn": "Clenched Fist",
+        "nameKr": "주먹의 힘",
+        "maxLv": 3,
+        "summaryKr": "펀치 기초딜 +100/200/300% · 3렙 남은 생명치 75% 이상 적에게 50% 추가 피해",
+        "descKr": "펀치의 기초 대미지가 100/200/300% 증가합니다. 3레벨 추가 효과: 남은 총 생명치(체력+실드/갑옷)가 75% 이상인 적에게 50%의 추가 피해를 입힙니다.",
+        "descEn": "+100% .. +200% .. +300% Striking Punch Base DMG, and deal 50% extra Striking Punch DMG to enemies whose remaining HP and Shield/Armor combined are higher than 75%."
+      },
+      {
+        "nameEn": "Rogue Wave",
+        "nameKr": "사나운 바다",
+        "maxLv": 3,
+        "summaryKr": "주먹의 의지 스택당 펀치 대미지 증가율 5% → 10/15/25%로 증폭 (최대 5배)",
+        "descKr": "주먹의 의지 1스택당 펀치 대미지 증가율이 10/15/25%로 상승합니다. 펀치 빌드 1순위 필수 각성이며, '천칭자리 전사' 축복과 합치면 스택당 무기딜도 +31.25%씩 폭증합니다.",
+        "descEn": "Each stack of Fist Sensation increases Striking Punch DMG to +10% .. +15% .. +25%."
+      },
+      {
+        "nameEn": "Dominating Fist",
+        "nameKr": "횡포한 주먹",
+        "maxLv": 3,
+        "summaryKr": "주먹의 의지 스택이 5/10/25스택 미만으로 떨어지지 않음",
+        "descKr": "주먹의 의지 스택의 최솟값이 5/10/25스택으로 고정되어 멈춰 있거나 보스전 말뚝딜 중에도 스택이 0으로 떨어지지 않습니다.",
+        "descEn": "Fist Sensation will not fall below 5 .. 10 .. 25 stacks."
+      },
+      {
+        "nameEn": "Gradual Progression",
+        "nameKr": "점진적 진행",
+        "maxLv": 3,
+        "summaryKr": "대쉬·돌격 거리 +1/2/3m & 시전 시 의지 +4/6/8스택 · 3렙 스택 유지시간 3초",
+        "descKr": "대쉬 및 돌격 이동 거리가 1/2/3m 증가하고 시전 직후 주먹의 의지 4/6/8스택을 즉시 획득합니다. 3레벨 추가 효과: 주먹의 의지 지속시간이 2초에서 3초로 늘어납니다.",
+        "descEn": "+1m .. +2m .. +3m Dash distance. Gain 4 .. 6 .. 8 stacks of Fist Sensation immediately after Dashing. Increases stack duration of Fist Sensation to 3s."
+      },
+      {
+        "nameEn": "Wave-breaking Blow",
+        "nameKr": "부서진 파도",
+        "maxLv": 1,
+        "summaryKr": "펀치 시 주먹의 의지 8스택마다 50% 추가 피해 (최대 5중첩 = 40스택 시 +250% 곱연산)",
+        "descKr": "펀치를 사용할 때 주먹의 의지 8스택마다 50%의 추가 피해를 입힙니다(최대 5중첩, 40스택 달성 시 곱연산 +250%로 펀치 딜 3.5배). (최대 1레벨, 펀치 빌드 필수)",
+        "descEn": "When using Striking Punch, every 8 stacks of Fist Sensation will deal an extra 50% DMG (up to 5 stacks)."
+      },
+      {
+        "nameEn": "Dark Tide",
+        "nameKr": "용솟음",
+        "maxLv": 3,
+        "summaryKr": "펀치 소지량 +4/8/12 · 방패 중 펀치 시 30/50/70% 확률로 1개/50%/100% 회복",
+        "descKr": "펀치 최대 소지량이 4/8/12개 증가하고 조석의 방패 지속 중 펀치 사용 시 30/50/70% 확률로 1개 / 소모량의 50%(최소 1개) / 소모량의 100%를 반환합니다.",
+        "descEn": "+4 .. +8 .. +12 Striking Punch Capacity. 30% .. 50% .. 70% chance to recover 1 use .. 50% .. 100% consumed uses when holding the Aspis."
+      }
+    ],
+    "격렬한 폭풍우": [
+      {
+        "nameEn": "Concussive Current",
+        "nameKr": "충격의 해류",
+        "maxLv": 3,
+        "summaryKr": "방패 충돌 적중당 대상 방패충돌 받피증 +10/15/20%(최대 6스택) · 3렙 빗나감 시 1스택만 감소",
+        "descKr": "방패 충돌 적중 시 대상이 받는 방패 충돌 피해가 10/15/20%씩 최대 6중첩(+120% 곱연산) 증가합니다. 빗나가면 스택이 초기화되지만 3레벨 시 1스택만 감소합니다.",
+        "descEn": "Aspis Slam gains 1 stack per enemy hit (+10% .. +15% .. +20% Aspis Slam DMG, up to 6 stacks). Miss clears all .. clears all .. reduces by 1."
+      },
+      {
+        "nameEn": "Tidal Rhythm",
+        "nameKr": "조석의 리듬",
+        "maxLv": 3,
+        "summaryKr": "의지 10/10/8스택당 8/8/10초간 무기딜 +10/20/30% · 이속 +4/6/8%(최대 5중첩) · 3렙 명중 시 25% 획득",
+        "descKr": "주먹의 의지가 10/10/8스택 쌓일 때마다 8/8/10초간 무기 대미지 +10/20/30%, 이동속도 +4/6/8% 증가(최대 5중첩 = +150% / +40%). 3레벨 시 무기 명중마다 25% 확률로 1중첩을 얻어 유지가 매우 쉽습니다.",
+        "descEn": "+10% .. +20% .. +30% Weapon DMG and +4% .. +6% .. +8% Movement Speed for 8s .. 8s .. 10s (up to 5 stacks) per 10 .. 10 .. 8 Fist Sensation. 25% chance on weapon hit at Lv.3."
+      },
+      {
+        "nameEn": "Wave Rider",
+        "nameKr": "파도타기",
+        "maxLv": 3,
+        "summaryKr": "대쉬·돌격마다 6/8/10초간 무·스킬딜 +20/30/40% · 이속 +6/9/12% (최대 5중첩 = +200% / +60%)",
+        "descKr": "대쉬 및 돌격을 사용할 때마다 6/8/10초간 무기 및 스킬 대미지가 20/30/40%, 이동속도가 6/9/12%씩 최대 5중첩(+200% / +60%)까지 상승합니다. 전 빌드 최상위 공용 화력·기동 각성입니다.",
+        "descEn": "+20% .. +30% .. +40% Weapon and Skill DMG, and +6% .. +9% .. +12% Movement Speed for 6s .. 8s .. 10s per Dash (up to 5 stacks)."
+      },
+      {
+        "nameEn": "Ebb and Flow",
+        "nameKr": "번성하는 조수",
+        "maxLv": 1,
+        "summaryKr": "주먹의 의지 1스택당 최대 실드 +2% · 30스택 도달마다 실드 자연 회복 즉시 시작",
+        "descKr": "현재 주먹의 의지 스택 1당 최대 실드가 2%씩 증가하고 30스택을 쌓을 때마다 실드 자연 회복이 즉시 시작됩니다. 불굴의 육체·탱크 마법사·반격의 조석 3렙과 최고의 시너지를 냅니다. (최대 1레벨)",
+        "descEn": "+2% Max Shield for each stack of Fist Sensation. Your Shield will begin to recover at every 30 stacks of Fist Sensation."
+      },
+      {
+        "nameEn": "Battle Adrenaline",
+        "nameKr": "하이나 백천",
+        "maxLv": 3,
+        "summaryKr": "방패 충돌 무기딜 치명확률 10/20/30% + 의지 비례 추가 치명 · 3렙 치명배율 +0.5x",
+        "descKr": "원래 치명타가 안 터지는 방패 충돌의 무기 공격에 10/20/30% 기본 치명타 확률과 주먹의 의지 비례(위키 10스택당 +4/6/8% 및 +0.5x CritX / 나무위키 스택당 4/6/8%) 치명타 보너스를 부여합니다.",
+        "descEn": "Weapon DMG from Aspis Slam has 10% .. 20% .. 30% crit chance; every 10 Fist Sensation grants +4% .. +6% .. +8% crit chance and +0.5x CritX."
+      },
+      {
+        "nameEn": "Restless Torrent",
+        "nameKr": "요동치는 급류",
+        "maxLv": 3,
+        "summaryKr": "사격당 +1 / 대쉬·돌격당 +1/2/3스택(최대 6/8/10) · 스택당 무기딜 +20/30/40% (풀스택 사격 시 예비탄 5발 소모)",
+        "descKr": "무기 공격 시 1스택, 대쉬·돌격 시 1/2/3스택 획득(최대 6/8/10스택)하며 스택당 무기딜 +20/30/40%(최대 +400%) 증가. 풀스택 사격 시 예비탄 5발을 소모하고 초기화됩니다(근접 무기는 탄약 페널티 없음).",
+        "descEn": "Gain 1 stack per shot and 1 .. 2 .. 3 per Dash (+20% .. +30% .. +40% Weapon DMG per stack, up to 6 .. 8 .. 10). Shooting at full stacks consumes 5 reserve ammo and clears stacks."
+      }
+    ],
+    "진해": [
+      {
+        "nameEn": "Mighty Stream",
+        "nameKr": "강의 힘",
+        "maxLv": 3,
+        "summaryKr": "방패 지속 +2/4/6초 · 돌격(3렙 방어 포함)당 지속 +0.5/1/1초(무제한) · 최대지속 1초당 돌격/충격파 +10/15/20%",
+        "descKr": "조석의 방패 지속시간 +2/4/6초, 돌격(3레벨은 적 공격 방어 포함)마다 남은 지속시간 +0.5/1/1초 회복(상한 3초/6초/무제한). 방패 최대 지속 1초당 돌격·충격파 피해가 10/15/20%씩 증가합니다.",
+        "descEn": "+2s .. +4s .. +6s Tidal Aspis duration. Fierce Charge (or blocked attack at Lv.3) recovers 0.5s .. 1s .. 1s (up to 3s/6s/no limit). +10% .. +15% .. +20% Fierce Charge & Shockwave DMG per 1s max duration."
+      },
+      {
+        "nameEn": "Backfire",
+        "nameKr": "반격의 조석",
+        "maxLv": 3,
+        "summaryKr": "방패 중 1.2/1/0.8초마다 7m 돌격 동일 충격파 · 방어 시 50/75/100% 충격파 · 3렙 최대실드 1당 +1%",
+        "descKr": "조석의 방패 유지 중 1.2/1/0.8초마다 7m 내 적에게 돌격과 동일한 피해의 충격파를 방출하고, 방패로 공격을 막을 때마다 50/75/100% 확률로 충격파가 터집니다. 3레벨 추가 효과: 최대 실드 1당 돌격·충격파 피해 +1%.",
+        "descEn": "While shielding, emit a 7m Shockwave (=Fierce Charge DMG) every 1.2s .. 1s .. 0.8s and 50% .. 75% .. 100% chance on block. +1% Fierce Charge & Shockwave DMG per 1 Max Shield at Lv.3."
+      },
+      {
+        "nameEn": "Unfathomable Ocean",
+        "nameKr": "무량한 바다",
+        "maxLv": 3,
+        "summaryKr": "돌격 기초딜 +150/300/450% · 돌격 이동 1m당 기초딜 +20% (최소 보정 30/50/70%)",
+        "descKr": "돌격의 기초 대미지가 150/300/450% 증가하고 돌격 이동 거리 1m당 기초 대미지가 20%씩 추가 상승합니다(최소 보정치: 최대 돌격 거리의 30/50/70%).",
+        "descEn": "+150% .. +300% .. +450% Fierce Charge Base DMG. +20% Base DMG per 1m displaced (minimum 30% .. 50% .. 70% of max Dash distance)."
+      },
+      {
+        "nameEn": "Unbearable Hurtle",
+        "nameKr": "거만스러운 기세",
+        "maxLv": 3,
+        "summaryKr": "돌격 피격 적 5초간 공깎 -20/40/60% · 받피증 +25/50/75% (돌격·충격파는 +50/100/150%)",
+        "descKr": "돌격에 맞은 적은 5초간 공격력이 20/40/60% 감소하고 모든 받는 피해가 25/50/75%(돌격·충격파 피해는 2배인 +50/100/150%) 증가합니다. 전 빌드 고효율 곱연산 디버프입니다.",
+        "descEn": "Enemies hit by Fierce Charge deal -20% .. -40% .. -60% DMG and take +25% .. +50% .. +75% DMG (+50% .. +100% .. +150% for Fierce Charge & Shockwave) for 5s."
+      },
+      {
+        "nameEn": "Irrepressible Surge",
+        "nameKr": "바다의 위세",
+        "maxLv": 1,
+        "summaryKr": "방패 중 처치 시 임시 돌격 2회 획득 · 방패 종료 1.2초 내 처치 시 2초간 방패 쿨타임 0초",
+        "descKr": "조석의 방패 유지 중 적을 처치하면 임시 돌격 2회를 얻고, 방패가 끝난 뒤 1.2초 내에 적을 처치하면 2초간 조석의 방패 쿨타임이 0초가 됩니다. (최대 1레벨, 천세 전 빌드 0티어)",
+        "descEn": "Defeating an enemy while shielding grants 2 temporary Dash charges. Defeating an enemy within 1.2s after ending Tidal Aspis removes Tidal Aspis cooldown for 2s."
+      },
+      {
+        "nameEn": "Solid Shell",
+        "nameKr": "금성탕지",
+        "maxLv": 3,
+        "summaryKr": "10m 내 일반/엘리트/보스당 받피감 +2/4/6%→+4/8/12% · 3렙 실드 파괴 시 방패 쿨 초기화",
+        "descKr": "반경 10m 내 일반/엘리트/보스 1명당 받는 피해 감소(Fandom +2/4/6%→+4/8/12%, 나무위키 5/10/15% 기준 2/3배). 3레벨 추가 효과: 실드 파괴 시 조석의 방패 쿨타임 즉시 초기화.",
+        "descEn": "+2/4/6% .. +3/6/9% .. +4/8/12% DMG Resistance per normal/elite/boss within 10m. Reset Tidal Aspis cooldown immediately when shield breaks."
+      }
+    ]
+  },
+  "spiritualBlessings": [
+    {
+      "nameEn": "Power of the Ocean",
+      "nameKr": "대양의 힘",
+      "cost": 150,
+      "summaryKr": "의지 15/40/80스택 달성 시 3초간 스택 감소 정지 · 펀치마다 지속 +1초(최대 +3초)",
+      "descKr": "주먹의 의지가 15/40/80스택에 도달할 때마다 3초간 [대양의 힘] 상태가 되어 의지 스택이 감소하지 않으며, 펀치 시전마다 지속시간이 1초씩(최대 +3초, 총 6초) 연장됩니다. 펀치 빌드 최핵심 축복입니다.",
+      "descEn": "When Fist Sensation reaches 15/40/80 stacks, gain Power of the Ocean for 3s (stacks don't decrease; each punch extends by 1s up to +3s)."
+    },
+    {
+      "nameEn": "Overwhelming Abyss",
+      "nameKr": "압도적인 심연",
+      "cost": 150,
+      "summaryKr": "대쉬·돌격 쿨 -50% · 돌격 시 의지 15% 소모(스택당 +0.5% 추가) · 소모 스택당 돌격딜 +80%",
+      "descKr": "대쉬와 돌격 쿨타임이 50% 감소하고, 돌격 시전 시 보유 주먹의 의지 15%(스택당 0.5% 추가)를 소모해 소모한 스택 1당 돌격 대미지가 80%씩 폭증합니다. 돌격·반격 빌드 핵심 축복입니다.",
+      "descEn": "-50% Dash cooldown. Fierce Charge consumes 15% current Fist Sensation (+0.5% per stack); each consumed stack grants +80% Fierce Charge DMG."
+    },
+    {
+      "nameEn": "Tsunami Punch",
+      "nameKr": "해일의 주먹",
+      "cost": 150,
+      "summaryKr": "조석의 방패 최대 소지량 +2 (총 3회) · 방패 충돌 최종 대미지 +300% (곱연산)",
+      "descKr": "조석의 방패 최대 충전 횟수가 3회로 늘어나고, 방패를 거둘 때 발동하는 [방패 충돌]의 최종 대미지가 300%(4배, 모든 효과와 곱연산) 증가합니다. 무기 빌드 필수이자 전 빌드 최상급 유틸 축복입니다.",
+      "descEn": "+2 uses for Tidal Aspis. +300% Aspis Slam DMG (multiplicative with everything else)."
+    },
+    {
+      "nameEn": "Libra Warrior",
+      "nameKr": "천칭자리 전사",
+      "cost": 150,
+      "summaryKr": "주먹의 의지 펀치 피증의 125%만큼 무기 대미지 증가 (사나운 바다 3렙 시 스택당 +31.25%)",
+      "descKr": "주먹의 의지가 제공하는 펀치 대미지 증가율의 125%만큼 무기 대미지가 증가합니다(기본 스택당 +6.25%, 사나운 바다 3렙 달성 시 스택당 +31.25%). 검북이·무기 빌드 고점을 폭발시킵니다.",
+      "descEn": "Fist Sensation grants extra weapon DMG equivalent to 125% of its Striking Punch bonus (up to +31.25% per stack with Rogue Wave Lv.3)."
+    }
+  ],
+  "builds": [
+    {
+      "id": "punch",
+      "name": "1. 대양의 힘 · 무한 펀치 (펀치북이 1티어)",
+      "tagline": "조석의 방패로 전면을 완전 방어하며 주먹의 의지 80+스택 × 사나운 바다(5배) × 부서진 파도(3.5배) 펀치 난타로 쓸어버리는 대표 빌드",
+      "blessingsPriority": [
+        { "rank": 1, "nameEn": "Power of the Ocean", "reason": "15/40/80스택마다 최대 6초간 의지 스택이 안 떨어져 80~100+스택 극딜 펀치 연타 가능" },
+        { "rank": 2, "nameEn": "Tsunami Punch", "reason": "조석의 방패 3충전으로 방패 공백 제로(전면 무적 탱킹 상시 유지)" },
+        { "rank": 3, "nameEn": "Overwhelming Abyss", "reason": "대쉬·돌격 쿨 -50%로 기동성 극대화 (단, 돌격 시 의지 스택 소모가 생기므로 펀치 위주 시 주의)" }
+      ],
+      "ascensionPriority": [
+        { "rank": 1, "nameEn": "Rogue Wave", "target": "3렙 필수", "reason": "의지 스택당 펀치딜 5% → 25%(5배 증폭) — 펀치 빌드 화력의 절대 기반" },
+        { "rank": 1, "nameEn": "Wave-breaking Blow", "target": "1렙 필수", "reason": "40스택 시 펀치 +250% 추가 피해(곱연산 3.5배) — 안 뜨면 딜이 3분의 1 토막" },
+        { "rank": 1, "nameEn": "Dark Tide", "target": "3렙 필수", "reason": "펀치 소지량 +12 & 방패 중 70% 확률 100% 반환으로 무한 펀치 유지" },
+        { "rank": 2, "nameEn": "Clenched Fist", "target": "3렙 핵심", "reason": "펀치 기초딜 +300% & 체력 75% 이상 적에게 50% 추가 피해(초반 한 방 컷)" },
+        { "rank": 2, "nameEn": "Dominating Fist", "target": "3렙 핵심", "reason": "의지 최소 25스택 고정 — 보스전 제자리 펀치 난타 중에도 화력 급락 방지" },
+        { "rank": 2, "nameEn": "Gradual Progression", "target": "3렙 핵심", "reason": "돌격 거리 +3m · 시전당 +8스택 · 스택 유지 3초로 40/80스택 돌파 가속" },
+        { "rank": 3, "nameEn": "Wave Rider", "target": "3렙 시너지", "reason": "돌격마다 10초간 스킬딜 +200% · 이속 +60%(의지 스택 수급과 딜 동시 상승)" },
+        { "rank": 3, "nameEn": "Irrepressible Surge", "target": "1렙 필수유틸", "reason": "방패 중 처치 시 돌격 2충전 + 방패 종료 처치 시 방패 쿨 0초(무한 방패)" }
+      ],
+      "weaponLoadouts": [
+        {
+          "tier": "S",
+          "gemini": "무기 스킬 자원 공유",
+          "mainWeapons": ["클라우드 위버", "플로잉 라이트", "짐새의 망령"],
+          "subWeapons": ["봉황 울음소리", "혼천의"],
+          "why": "클라우드 위버는 꺼내두면 방패를 든 상태에서도 자동 딜링 유지! 근접 무기(+30% 이속)와 지팡이 각인 셔틀('신성한 에너지')도 최상"
+        },
+        {
+          "tier": "A",
+          "gemini": "속성 공유",
+          "mainWeapons": ["클라우드 위버", "썬더 건틀릿"],
+          "subWeapons": ["짐새의 망령", "플로잉 라이트"],
+          "why": "펀치가 닿지 않는 Z축 고지대 저격수·공중 보스(비룡·규룡·UFO) 구간에서 독기(부식+전기)로 안정적 보조 화력"
+        },
+        {
+          "tier": "B",
+          "gemini": "포자",
+          "mainWeapons": ["레인보우", "엔젤릭 아우라"],
+          "subWeapons": ["청란", "지옥"],
+          "why": "2막 비룡·3막 규룡·4막 UFO처럼 펀치 사거리가 안 닿는 보스전 전용 교체 화력"
+        }
+      ],
+      "weaponTiers": {
+        "S": ["클라우드 위버", "플로잉 라이트", "짐새의 망령", "봉황 울음소리", "혼천의"],
+        "A": ["무너지는 신선", "두루미 주문", "레인보우", "썬더 건틀릿"],
+        "B": ["엔젤릭 아우라", "청란", "지옥"]
+      },
+      "scrollTiers": {
+        "S": ["영혼 성서", "저장 짚신", "추진장치", "고급 런닝화", "마법 시계", "신의 걸음", "역량고갈", "제비 뽑기"],
+        "A": ["두배의 환희", "서프라이즈 보너스", "탱크 마법사", "신성한 에너지", "불굴의 육체", "아홉 고양이", "전략적 우세", "흐르는 바람", "타조 기사", "빛의 속도"],
+        "B": ["발 빠른 여행자", "효율적 사격", "원망한 성질", "베테랑", "흐르는 시간", "교차화력"]
+      },
+      "steps": [
+        "1. 이동+돌격 = 딜: 펀치는 제자리에서 때리면 의지 스택이 끊겨 딜이 반토막 납니다. 돌격과 이동속도로 40~80스택을 쌓은 채 좌클릭 펀치를 꽂으세요.",
+        "2. 저장 짚신(강화 0티어): 돌격을 쉴 새 없이 쓰는 천세에게 강화 '저장 짚신'(33% 확률 600스택 = 다음 펀치 +600%)은 전 캐릭터 중 최고 효율입니다.",
+        "3. 측후방·장판 & Z축 주의: 조석의 방패는 정면 투사체만 막습니다. 측면·바닥 장판을 피하고, 공중 보스는 클라우드 위버·보조 총기로 처리하세요."
+      ]
+    },
+    {
+      "id": "hurtle",
+      "name": "2. 압도적인 심연 · 돌격 & 반격의 조석 (무적 탱킹 폭격)",
+      "tagline": "방패를 무한 유지하며 돌격(스택당 +80%)과 0.8초·방어시 100% 자동 충격파(최대실드 비례)로 정면 무적 상태로 밀어버리는 빌드",
+      "blessingsPriority": [
+        { "rank": 1, "nameEn": "Overwhelming Abyss", "reason": "대쉬·돌격 쿨 -50% + 의지 스택 15% 소모 시 스택당 돌격 딜 +80% 폭증 — 돌격 빌드 핵심" },
+        { "rank": 2, "nameEn": "Tsunami Punch", "reason": "조석의 방패 3충전으로 강의 힘 3렙 전에도 방패 공백 없이 상시 탱킹·충격파 유지" },
+        { "rank": 3, "nameEn": "Power of the Ocean", "reason": "의지 스택 감소 정지로 80+스택을 쌓아 압도적인 심연 한 방 돌격 화력을 극대화" }
+      ],
+      "ascensionPriority": [
+        { "rank": 1, "nameEn": "Mighty Stream", "target": "3렙 필수", "reason": "방패 지속 +6초 · 돌격/방어당 지속 +1초 무제한 연장 + 최대지속 1초당 돌격·충격파 +20%" },
+        { "rank": 1, "nameEn": "Backfire", "target": "3렙 필수", "reason": "0.8초마다 7m 자동 충격파 + 방어 시 100% 충격파 + 3렙 최대 실드 1당 돌격·충격파 +1%" },
+        { "rank": 1, "nameEn": "Unfathomable Ocean", "target": "3렙 필수", "reason": "돌격 기초딜 +450% & 이동 1m당 +20% (반격의 조석 충격파도 돌격 대미지를 그대로 따라감)" },
+        { "rank": 2, "nameEn": "Unbearable Hurtle", "target": "3렙 핵심", "reason": "돌격 피격 적 공깎 -60% & 돌격·충격파 받피증 +150% 곱연산(필수)" },
+        { "rank": 2, "nameEn": "Ebb and Flow", "target": "1렙 핵심", "reason": "의지 스택당 최대 실드 +2% → 반격의 조석 3렙(실드 1당 +1%) & 탱크 마법사와 이중 증폭" },
+        { "rank": 2, "nameEn": "Irrepressible Surge", "target": "1렙 필수", "reason": "방패 중 처치당 임시 돌격 2회 획득(무한 박치기) + 방패 쿨 초기화" },
+        { "rank": 3, "nameEn": "Wave Rider", "target": "3렙 시너지", "reason": "돌격마다 스킬딜 +200% · 이속 +60% 상시 풀스택" },
+        { "rank": 3, "nameEn": "Gradual Progression", "target": "3렙 시너지", "reason": "돌격 거리 +3m(무량한 바다 거리 딜 증가) & 의지 스택 수급 가속" }
+      ],
+      "weaponLoadouts": [
+        {
+          "tier": "S",
+          "gemini": "무기 스킬 자원 공유",
+          "mainWeapons": ["클라우드 위버", "봉황 울음소리", "혼천의"],
+          "subWeapons": ["플로잉 라이트", "짐새의 망령"],
+          "why": "방패를 내리지 않고 싸우므로 꺼내만 둬도 자동 타격하는 클라우드 위버 + '신성한 에너지' 각인 셔틀 지팡이가 최적"
+        },
+        {
+          "tier": "A",
+          "gemini": "속성 공유",
+          "mainWeapons": ["썬더 건틀릿", "클라우드 위버"],
+          "subWeapons": ["짐새의 망령", "플로잉 라이트"],
+          "why": "공중 보스 및 원거리 몹 구간에서 독기(부식+전기)로 딜 공백을 보완"
+        }
+      ],
+      "weaponTiers": {
+        "S": ["클라우드 위버", "봉황 울음소리", "혼천의", "플로잉 라이트", "짐새의 망령"],
+        "A": ["두루미 주문", "무너지는 신선", "썬더 건틀릿", "레인보우"],
+        "B": ["청란", "지옥", "와일드 헌터"]
+      },
+      "scrollTiers": {
+        "S": ["불굴의 육체", "영혼 성서", "탱크 마법사", "추진장치", "고급 런닝화", "마법 시계", "신의 걸음", "신성한 에너지"],
+        "A": ["서프라이즈 보너스", "아홉 고양이", "저장 짚신", "전략적 우세", "흐르는 바람", "타조 기사", "빛의 속도", "발 빠른 여행자", "기습 공격", "골드 메달"],
+        "B": ["베테랑", "원망한 성질", "흐르는 시간", "천둥 보호벽", "불멸의 갑옷", "해묵은 모래시계"]
+      },
+      "steps": [
+        "1. 불굴의 육체 0티어: '반격의 조석' 3렙(최대 실드 1당 돌격·충격파 +1%)과 '번성하는 조수'가 합쳐지면 '불굴의 육체'(실드 2배) 1개만으로 딜과 탱킹이 동시에 폭증합니다.",
+        "2. 적 탄막 정면 받아치기: 연사 몹(전투 승려·펭귄 총잡이·모래벌레)의 탄막을 방패로 정면 방어하면 100% 확률로 충격파가 연속 폭발해 적이 알아서 녹습니다.",
+        "3. 돌격→펀치 쿨감 연계: 5단계 재능(방패 중 펀치당 돌격 쿨 -0.5초)을 활용해 돌격 사이사이에 펀치를 섞으면 돌격이 끊기지 않습니다."
+      ]
+    },
+    {
+      "id": "aspis-weapon",
+      "name": "3. 해일의 주먹 · 검북이 / 방패 충돌 무기 빌드",
+      "tagline": "방패 3충전 + 방패 충돌 최종딜 4배(+300%) + 하이나 백천(확정 치명) + 천칭자리 전사(+31.25%/스택)로 보스를 한 방에 베어버리는 빌드",
+      "blessingsPriority": [
+        { "rank": 1, "nameEn": "Tsunami Punch", "reason": "방패 충돌 최종 대미지 +300%(곱연산 4배) + 방패 3회 충전 — 무기 빌드의 절대 핵심" },
+        { "rank": 2, "nameEn": "Libra Warrior", "reason": "의지 스택당 무기 대미지 +6.25% → 사나운 바다 3렙 시 +31.25%(40스택 = +1250% 무기딜!)" },
+        { "rank": 3, "nameEn": "Power of the Ocean", "reason": "의지 스택 감소 정지로 천칭자리 전사 풀스택 상태에서 방패 충돌·검격 연타" }
+      ],
+      "ascensionPriority": [
+        { "rank": 1, "nameEn": "Concussive Current", "target": "3렙 필수", "reason": "방패 충돌 적중당 대상 방패충돌 받피증 최대 +120% 곱연산(3렙 빗나감 완화)" },
+        { "rank": 1, "nameEn": "Battle Adrenaline", "target": "3렙 필수", "reason": "원래 치명타 불가인 방패 충돌에 확정 치명타 + 치명타 배율 +0.5x 부여" },
+        { "rank": 1, "nameEn": "Irrepressible Surge", "target": "1렙 필수", "reason": "방패 충돌(방패 종료)로 1.2초 내 처치 시 2초간 방패 쿨타임 0초 → 무한 방패 충돌" },
+        { "rank": 2, "nameEn": "Rogue Wave", "target": "3렙 핵심", "reason": "천칭자리 전사 채택 시 의지 스택당 무기딜 효율을 5배(+31.25%/스택)로 뻥튀기" },
+        { "rank": 2, "nameEn": "Wave Rider", "target": "3렙 핵심", "reason": "대쉬·돌격마다 10초간 무기딜 +200% · 이속 +60% 상시 유지" },
+        { "rank": 2, "nameEn": "Tidal Rhythm", "target": "3렙 핵심", "reason": "의지 8스택당 10초간 무기딜 +150% · 이속 +40% (3렙 명중 25%로 상시 유지)" },
+        { "rank": 3, "nameEn": "Unbearable Hurtle", "target": "1~3렙", "reason": "돌격으로 진입 시 5초간 적 공깎 -60% & 방패 충돌·무기 받피증 +75%" },
+        { "rank": 3, "nameEn": "Restless Torrent", "target": "근접 3렙", "reason": "근접 무기(무너지는 신선)는 탄약 소모 페널티 없이 풀스택 무기딜 +400% 활용 가능" }
+      ],
+      "weaponLoadouts": [
+        {
+          "tier": "S",
+          "gemini": "속성 공유",
+          "mainWeapons": ["무너지는 신선", "플로잉 라이트", "아이리스"],
+          "subWeapons": ["짐새의 망령", "무너지는 신선", "플로잉 라이트"],
+          "why": "'검북이' 0티어 조합 — 단발 깡공 최강 무너지는 신선(700·화염) + 짐새의 망령(산성·이속+30%)으로 방패 충돌 한 방에 폭발(부식+화염) 원샷"
+        },
+        {
+          "tier": "A",
+          "gemini": "치명타 배율 공유",
+          "mainWeapons": ["지진", "와일드 헌터", "지옥", "청란"],
+          "subWeapons": ["스트라이크 윙", "뇌찰"],
+          "why": "하이나 백천(방패 충돌 치명타화) + 스트라이크 윙(5.0x) 치명 배율 공유로 지진·샷건 단발 방패 충돌 고점을 극대화"
+        },
+        {
+          "tier": "B",
+          "gemini": "단발 탄창",
+          "mainWeapons": ["지진", "와일드 헌터", "청란"],
+          "subWeapons": ["스트라이크 윙", "지옥"],
+          "why": "방패 충돌의 단발 무기 타격 한 방에 단발 탄창(+150%)과 퍼스트 샷을 실어 터뜨리는 한방 특화"
+        }
+      ],
+      "weaponTiers": {
+        "S": ["무너지는 신선", "지진", "와일드 헌터", "청란", "짐새의 망령"],
+        "A": ["플로잉 라이트", "지옥", "아이리스", "클라우드 위버", "스트라이크 윙"],
+        "B": ["뇌찰", "톱바퀴", "타이거 캐넌", "본 드래곤"]
+      },
+      "scrollTiers": {
+        "S": ["아홉 고양이", "불굴의 육체", "신의 걸음", "추진장치", "고급 런닝화", "정령의 힘", "호크아이", "무자비한 일격"],
+        "A": ["타조 기사", "흐르는 바람", "전략적 우세", "빛의 속도", "발 빠른 여행자", "원소 탄창", "정령의 구속", "퍼스트 샷", "양날의 검", "마법 시계"],
+        "B": ["베테랑", "실버 메달", "골드 메달", "빛 없는 방패", "환영 갑옷", "어장과 웅장"]
+      },
+      "steps": [
+        "1. 검북이 기본 콤보: 조석의 방패(E) 켜기 → 돌격(Shift)으로 적 코앞 진입(거만스러운 기세+의지 스택) → E 재입력으로 방패 충돌(4배 치명타 폭발 원샷) → 바다의 위세 쿨초기화 반복.",
+        "2. 생존 스크롤 최우선: 방패를 자주 껐다 켜므로 펀치 빌드보다 피격 위험이 훨씬 큽니다. 아홉 고양이·신의 걸음·불굴의 육체·빛 없는 방패를 꼭 챙기세요.",
+        "3. 근접 무기 vs 총기: 근접 무기(무너지는 신선)는 요동치는 급류의 탄약 소모 페널티를 무시하고 이동속도·광역 베기까지 챙겨 가장 쾌적합니다."
+      ]
+    }
+  ]
+}
