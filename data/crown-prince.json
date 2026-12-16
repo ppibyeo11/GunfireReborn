@@ -1,16 +1,13 @@
 {
   "hero": {
     "id": "crown-prince",
-    "nameKr": "태자",
+    "nameKr": "프린스",
     "nameEn": "Crown Prince",
     "titleKr": "太子",
-    "wikiUrl": "https://gunfirereborn.fandom.com/wiki/Crown_Prince",
-    "imgFile": "Crown_Prince_Icon_Square.png",
-    "imgUrl": "https://static.wikia.nocookie.net/gunfire_reborn/images/a/a2/Crown_Prince_Icon_Square.png",
     "unlockReq": "기본 해금 (Always available)",
     "baseStats": {
-      "health": "65-90",
-      "shields": "65-110",
+      "health": "65 ~ 90",
+      "shields": "65 ~ 120",
       "shieldRate": "10%/s",
       "shieldDelay": "3 s",
       "movementSpeed": 5.0
@@ -19,209 +16,181 @@
       "primary": {
         "nameEn": "Energy Orb",
         "nameKr": "에너지 오브",
-        "imgFile": "Energy_Orb.png",
-        "imgUrl": "",
-        "role": "속박 및 빙결(Freeze) 제어"
+        "role": "속박 및 빙결 제어 (쿨타임 15초)"
       },
       "secondary": {
         "nameEn": "Smoke Grenade",
-        "nameKr": "연기 수류탄",
-        "imgFile": "Smoke_Grenade.png",
-        "imgUrl": "",
-        "role": "부식(Decay) 부여 및 원소 융합 트리거"
+        "nameKr": "연막탄",
+        "role": "부식 상태이상 부여 및 원소 융합 연계 (소지량 3개)"
       }
     }
   },
-  "talents": [
-    {
-      "nameEn": "Efficient Orb",
-      "descEn": "Energy Orb cooldown -2s",
-      "levelReq": null,
-      "cost": 25,
-      "imgFile": "Talent_Efficient_Orb.png",
-      "imgUrl": ""
-    },
-    {
-      "nameEn": "Mystic Guard",
-      "descEn": "Max Shield +20",
-      "levelReq": 10,
-      "cost": 35,
-      "imgFile": "Talent_Shield_Enhancement_Crown_Prince.png",
-      "imgUrl": ""
-    },
-    {
-      "nameEn": "Large Area Smoke",
-      "descEn": "Smoke Grenade Radius +40%.",
-      "levelReq": 30,
-      "cost": 60,
-      "imgFile": "Talent_Large_Area_Smoke.png",
-      "imgUrl": ""
-    },
-    {
-      "nameEn": "Energy Charge",
-      "descEn": "Recover 5% shield for each enemy Energy Orb hits.",
-      "levelReq": 45,
-      "cost": 125,
-      "imgFile": "Talent_Energy_Charge.png",
-      "imgUrl": ""
-    },
-    {
-      "nameEn": "Contingency Plan",
-      "descEn": "For each 10% Shield lost, +5% Shield recovery speed and -5% recovery interval.",
-      "levelReq": 60,
-      "cost": 255,
-      "imgFile": "Talent_Lower_for_Faster.png",
-      "imgUrl": ""
-    }
-  ],
   "ascensions": {
-    "Element": [
+    "원소": [
       {
         "nameEn": "Wildfire",
-        "descEn": "After killing .. killing .. hitting an enemy affected by any Elemental Effect, +40% .. +50% .. +60% RoF for 6s .",
-        "imgFile": "Wildfire.png",
-        "imgUrl": ""
+        "nameKr": "기름 붓기",
+        "summaryKr": "속성 상태이상 적 처치/타격 시 6초간 공속 +40/50/60%",
+        "descKr": "속성 상태이상에 걸린 적을 처치/처치/타격 시 6초간 공격속도가 40/50/60% 증가합니다. (최대 3레벨)",
+        "descEn": "After killing .. killing .. hitting an enemy affected by any Elemental Effect, +40% .. +50% .. +60% RoF for 6s ."
       },
       {
         "nameEn": "Elemental Rage",
-        "descEn": "+30% .. +60% .. +120% DMG to enemies under any Elemental Effect.",
-        "imgFile": "Elemental_Rage.png",
-        "imgUrl": ""
+        "nameKr": "정령의 분노",
+        "summaryKr": "속성 상태이상 적 공격 시 대미지 +30/60/120%",
+        "descKr": "속성 상태이상에 걸린 적 공격 시 대미지가 30/60/120% 증가합니다. (최대 3레벨)",
+        "descEn": "+30% .. +60% .. +120% DMG to enemies under any Elemental Effect."
       },
       {
         "nameEn": "Energy Echo",
-        "descEn": "Energy Orb applies the same Elemental Effect as your weapon to all enemies it hits at a 100% chance.",
-        "imgFile": "Energy_Echo.png",
-        "imgUrl": ""
+        "nameKr": "포스 여운",
+        "summaryKr": "에너지 오브 적중 적에게 무기 속성 피해 및 상태이상 부여",
+        "descKr": "에너지 오브가 주 무기의 원소 속성 피해를 주며 반드시 원소 상태이상을 발생시킵니다. (최대 1레벨)",
+        "descEn": "Energy Orb applies the same Elemental Effect as your weapon to all enemies it hits at a 100% chance."
       },
       {
         "nameEn": "Pyrodominance",
-        "descEn": "+40% .. +80% .. +120% Fire DMG , and double the DMG caused by Burning Effect and Combustion Effect .",
-        "imgFile": "Pyrodominance.png",
-        "imgUrl": ""
+        "nameKr": "화염 지배",
+        "summaryKr": "화염 딜 +40/80/120% · 3렙 화상/폭발 피해 2배",
+        "descKr": "화염 대미지가 40/80/120% 증가합니다. 3레벨 추가 효과: 화상 상태이상과 폭발 혼합 상태이상의 피해량이 2배 증가합니다.",
+        "descEn": "+40% .. +80% .. +120% Fire DMG , and double the DMG caused by Burning Effect and Combustion Effect ."
       },
       {
         "nameEn": "Electrodominance",
-        "descEn": "+40% .. +80% .. +120% Lightning DMG , and +120% Weapon DMG against enemies under Shock Effect .",
-        "imgFile": "Electrodominance.png",
-        "imgUrl": ""
+        "nameKr": "전기 지배",
+        "summaryKr": "전기 딜 +40/80/120% · 3렙 감전 적 무기딜 +120%",
+        "descKr": "전기 대미지가 40/80/120% 증가합니다. 3레벨 추가 효과: 감전 상태이상에 걸린 적 공격 시 무기 대미지가 120% 증가합니다.",
+        "descEn": "+40% .. +80% .. +120% Lightning DMG , and +120% Weapon DMG against enemies under Shock Effect ."
       },
       {
         "nameEn": "Acidominance",
-        "descEn": "+40% .. +80% .. +120% Corrosion DMG , and critical hits against an enemy will create a toxic cloud equivalent to an detonated smoke grenade (up to once every 3 seconds).",
-        "imgFile": "Acidominance.png",
-        "imgUrl": ""
+        "nameKr": "산성 지배",
+        "summaryKr": "부식 딜 +40/80/120% · 3렙 치명타 시 연막탄 폭발(적당 3초 쿨)",
+        "descKr": "부식 대미지가 40/80/120% 증가합니다. 3레벨 추가 효과: 치명타 피해를 받은 적의 위치에 연막탄 1개를 폭발시킵니다(각 적마다 쿨타임 3초).",
+        "descEn": "+40% .. +80% .. +120% Corrosion DMG , and critical hits against an enemy will create a toxic cloud equivalent to an detonated smoke grenade (up to once every 3 seconds)."
       }
     ],
-    "Smoke": [
+    "연막": [
       {
         "nameEn": "Backpack Expansion",
-        "descEn": "+4 .. +8 .. +12 Smoke Grenade Capacity. Recover 1 grenade for every 2 grenades thrown.",
-        "imgFile": "Backpack_Expansion.png",
-        "imgUrl": ""
+        "nameKr": "가방 확장",
+        "summaryKr": "연막탄 최대 소지량 +4/8/12 · 3렙 2개 소모당 1개 획득",
+        "descKr": "연막탄의 최대 소지량이 4/8/12개 증가합니다. 3레벨 추가 효과: 연막탄을 2개 소모할 때마다 연막탄을 1개씩 획득합니다.",
+        "descEn": "+4 .. +8 .. +12 Smoke Grenade Capacity. Recover 1 grenade for every 2 grenades thrown."
       },
       {
         "nameEn": "Hex Smoke",
-        "descEn": "Enemies hit by Smoke Grenades deal -40% .. -50% .. -60% damage and take +20% .. +40% .. +60% damage for 6 .. 6 .. 20 seconds.",
-        "imgFile": "Hex_Smoke.png",
-        "imgUrl": ""
+        "nameKr": "저주의 안개",
+        "summaryKr": "피격 적 공깎 -40/50/60% · 받는 피해 +20/40/60%",
+        "descKr": "연막탄에 피격된 적은 4/4/20초간 공격력이 40/50/60% 감소하고 받는 피해량이 20/40/60% 증가합니다.",
+        "descEn": "Enemies hit by Smoke Grenades deal -40% .. -50% .. -60% damage and take +20% .. +40% .. +60% damage for 6 .. 6 .. 20 seconds."
       },
       {
         "nameEn": "Elemental Shield",
-        "descEn": "After using the Smoke Grenade, +30 .. +60 .. +90 max shield and immunity to Elemental Effects for 6s .. 6s .. 20s .",
-        "imgFile": "Elemental_Shield.png",
-        "imgUrl": ""
+        "nameKr": "원소 방패",
+        "summaryKr": "연막탄 사용 시 최대 실드 +30/60/90 · 3렙 상태이상 무효",
+        "descKr": "연막탄 사용 시 6/6/20초간 실드 최대치가 30/60/90 증가합니다. 3레벨 추가 효과: 지속시간 동안 자신에게 적용된 모든 상태이상 효과가 무효가 됩니다.",
+        "descEn": "After using the Smoke Grenade, +30 .. +60 .. +90 max shield and immunity to Elemental Effects for 6s .. 6s .. 20s ."
       },
       {
         "nameEn": "Toxic Smoke",
-        "descEn": "Smoke Grenades deal +300% .. +400% .. +500% base DMG and gain +100% base DMG per second after detonation .",
-        "imgFile": "Toxic_Smoke.png",
-        "imgUrl": ""
+        "nameKr": "극독 연무",
+        "summaryKr": "연막탄 기초 딜 +300/400/500% · 3렙 초당 +100%p 추가",
+        "descKr": "연막탄의 기초 대미지가 300/400/500% 증가합니다. 3레벨 추가 효과: 연막탄 폭발 후 지속 중인 매 초마다 피해량이 100%p씩 추가로 증가합니다.",
+        "descEn": "Smoke Grenades deal +300% .. +400% .. +500% base DMG and gain +100% base DMG per second after detonation ."
       },
       {
         "nameEn": "Acidic Explosion",
-        "descEn": "Enemies affected by your grenades become volatile and will explode after being defeated.",
-        "imgFile": "Acidic_Explosion.png",
-        "imgUrl": ""
+        "nameKr": "산성 폭발",
+        "summaryKr": "연막탄 영향 받은 일반몹 사망 시 주변에 연막탄 1회분 폭발",
+        "descKr": "연막탄의 영향을 받은 일반 몬스터는 사망 후 폭발하여 주위 적에게 연막탄 1회분의 총합 피해량과 동일한 피해를 줍니다. (최대 1레벨)",
+        "descEn": "Enemies affected by your grenades become volatile and will explode after being defeated."
       },
       {
         "nameEn": "Smoke Genius",
-        "descEn": "Smoke Grenades last for 1 .. 2 .. 3 more seconds, and damage interval is decreased by 20% .. 30% .. 50% .",
-        "imgFile": "Smoke_Genius.png",
-        "imgUrl": ""
+        "nameKr": "연기 마스터",
+        "summaryKr": "연막탄 지속 +1/2/3초 · 피해 발동 간격 -20/30/50%",
+        "descKr": "연막탄의 지속시간이 1/2/3초 증가하고 피해 발동 간격이 20/30/50% 감소합니다. (최대 3레벨)",
+        "descEn": "Smoke Grenades last for 1 .. 2 .. 3 more seconds, and damage interval is decreased by 20% .. 30% .. 50% ."
       }
     ],
-    "Orb": [
+    "도력": [
       {
         "nameEn": "Chained Duration",
-        "descEn": "Energy Orb freezes enemies for 2 .. 4 .. 6 more seconds , and -30% cooldown time .",
-        "imgFile": "Chained_Duration.png",
-        "imgUrl": ""
+        "nameKr": "강력한 속박",
+        "summaryKr": "오브 속박 지속 +2/4/6초 · 3렙 오브 쿨타임 -30%",
+        "descKr": "에너지 오브의 속박 지속시간이 2/4/6초 증가합니다. 3레벨 추가 효과: 에너지 오브의 쿨타임이 30% 감소합니다.",
+        "descEn": "Energy Orb freezes enemies for 2 .. 4 .. 6 more seconds , and -30% cooldown time ."
       },
       {
         "nameEn": "Blinding Sphere",
-        "descEn": "Explosion radius for Energy Orb is increased by +2m .. +4m .. +6m , freeze effect and DMG will bypass barriers. +50% Skill DMG for each target it hits.",
-        "imgFile": "Blinding_Sphere.png",
-        "imgUrl": ""
+        "nameKr": "거대 구슬",
+        "summaryKr": "폭발 범위 +2/4/6m · 지형/장애물 무시 · 3렙 피격 적당 딜 +50%",
+        "descKr": "에너지 오브 폭발이 지형과 장애물을 무시하며 폭발 범위가 2/4/6m 증가합니다. 3레벨 추가 효과: 폭발에 피격된 적 1명당 해당 오브 피해량이 50%씩 증가합니다.",
+        "descEn": "Explosion radius for Energy Orb is increased by +2m .. +4m .. +6m , freeze effect and DMG will bypass barriers. +50% Skill DMG for each target it hits."
       },
       {
         "nameEn": "Power Source",
-        "descEn": "Energy Orb gains 1 .. 2 .. 5 more charges.",
-        "imgFile": "Power_Source.png",
-        "imgUrl": ""
+        "nameKr": "힘의 원천",
+        "summaryKr": "에너지 오브 최대 소지량 +1/2/5개",
+        "descKr": "에너지 오브의 최대 소지량이 1/2/5개 증가합니다. (최대 3레벨)",
+        "descEn": "Energy Orb gains 1 .. 2 .. 5 more charges."
       },
       {
         "nameEn": "Energy Bolt",
-        "descEn": "Energy Orb deals +200% .. +400% .. +600% damage. 50% chance to explode twice. 20% .. 35% chance to explode 3 times. 15% chance to explode 4 times.",
-        "imgFile": "Energy_Bolt.png",
-        "imgUrl": ""
+        "nameKr": "오브 응축",
+        "summaryKr": "오브 기초 딜 +200/400/600% · 레벨별 다중 폭발 확률 추가",
+        "descKr": "에너지 오브 기초 대미지가 200/400/600% 증가하며 50% 확률로 2회 폭발합니다. 2레벨 35% 3회 폭발, 3레벨 15% 4회 폭발 확률이 추가됩니다.",
+        "descEn": "Energy Orb deals +200% .. +400% .. +600% damage. 50% chance to explode twice. 20% .. 35% chance to explode 3 times. 15% chance to explode 4 times."
       },
       {
         "nameEn": "Energy Blade",
-        "descEn": "After casting Energy Orb, +300% .. +400% .. +500% weapon DMG on the next hit and deal +50% .. +75% .. +100% DMG to enemies adjacent to initial target.",
-        "imgFile": "Energy_Blade.png",
-        "imgUrl": ""
+        "nameKr": "빛의 검",
+        "summaryKr": "오브 후 다음 무기 1회 딜 +300/400/500% · 주변 광역 50/75/100%",
+        "descKr": "에너지 오브 시전 후 다음 1회의 무기 대미지가 300/400/500% 증가하고 대상 주위 적에게 50/75/100%의 광역 피해를 줍니다.",
+        "descEn": "After casting Energy Orb, +300% .. +400% .. +500% weapon DMG on the next hit and deal +50% .. +75% .. +100% DMG to enemies adjacent to initial target."
       },
       {
         "nameEn": "Advanced Shield",
-        "descEn": "After casting Energy Orb, 60% Shield recharge speed, -60% Shield recharge delay, and Shield recovery won't be interrupted for 6 seconds.",
-        "imgFile": "Advanced_Shield.png",
-        "imgUrl": ""
+        "nameKr": "고급 방패",
+        "summaryKr": "오브 후 6초간 실드 회복속도 +60% · 회복간격 -60%",
+        "descKr": "에너지 오브 시전 후 6초간 실드 회복속도가 60% 증가하고 회복이 중단되지 않으며 실드 회복간격이 60% 감소합니다. (최대 1레벨)",
+        "descEn": "After casting Energy Orb, 60% Shield recharge speed, -60% Shield recharge delay, and Shield recovery won't be interrupted for 6 seconds."
       }
     ]
   },
   "spiritualBlessings": [
     {
       "nameEn": "Splinter Orb",
+      "nameKr": "분열의 마법구슬",
       "cost": 60,
-      "imgFile": "SplinterOrb.png",
-      "imgUrl": "",
-      "descEn": "When casting Energy Orb, an additional energy orb will be launched respectively to the left and right of the main one at the same time. -1s Energy Orb cooldown for every enemy hit by an Energy Orb.",
-      "notesEn": "Cooldown can be reduced multiple times with all 3 orbs and with additional hits from Energy Bolt, even against the same enemy."
+      "summaryKr": "부채꼴 2개 추가 발사 · 적중 적 1명당 오브 쿨 -1초",
+      "descKr": "에너지 오브 시전 시 부채꼴 범위로 오브 2개를 추가로 발사하며, 폭발에 적중당한 적 1명당 에너지 오브 쿨타임이 1초씩 감소합니다.",
+      "descEn": "When casting Energy Orb, an additional energy orb will be launched respectively to the left and right of the main one at the same time. -1s Energy Orb cooldown for every enemy hit by an Energy Orb."
     },
     {
       "nameEn": "Smogbound Zone",
-      "cost": 120,
-      "imgFile": "SmogboundZone.png",
-      "imgUrl": "",
-      "descEn": "+40% Smoke Grenade effective range, +5s duration; +20% DMG Resistance when you or your teammate is in the area of a smoke grenade. +50% Elemental DMG taken and +100% elemental effect chance of enemies when they are in the area of smoke grenade.",
-      "notesEn": "+100% elemental effect chance is additive with the base elemental effect chance, resulting in guaranteed elemental effects regardless of what is used."
+      "nameKr": "자욱한 연막",
+      "cost": 60,
+      "summaryKr": "연막 범위 +40% · 지속 +5초 · 피감 20% · 속성방어 -50%/확률 2배",
+      "descKr": "연막탄 범위가 40%, 지속시간이 5초 증가합니다. 연막 내부 아군은 받는 피해 20% 감소, 연막 안 적은 속성 방어력 50% 감소 및 속성 발동 확률이 2배가 됩니다.",
+      "descEn": "+40% Smoke Grenade effective range, +5s duration; +20% DMG Resistance when you or your teammate is in the area of a smoke grenade. +50% Elemental DMG taken and +100% elemental effect chance of enemies when they are in the area of smoke grenade."
     },
     {
       "nameEn": "Elemental Maestro",
+      "nameKr": "속성 대사",
       "cost": 150,
-      "imgFile": "ElementalMaestro.png",
-      "imgUrl": "",
-      "descEn": "Elemental DMG won't get affected by the defense type. +60% DMG to enemies in 2 types of elemental effect. +90% DMG to enemies in 3 types of elemental effect.",
-      "notesEn": "Bonus damage is multiplicative. Elemental damage is only unaffected by the -25% disadvantage against defense types (Lightning against Health / Armor for example). The +50% advantage (Lightning against Shields for example) will remain effective."
+      "summaryKr": "속성 저항 삭제 · 동시 2속성 피증 +60% / 3속성 +90%",
+      "descKr": "적의 특정 속성 저항 특성이 삭제되며, 2개 속성 피해를 동시에 받으면 누적 피해량 +60%, 3개 속성 동시 피해 시 +90% 상승합니다.",
+      "descEn": "Elemental DMG won't get affected by the defense type. +60% DMG to enemies in 2 types of elemental effect. +90% DMG to enemies in 3 types of elemental effect."
     },
     {
       "nameEn": "Elemental Orb",
+      "nameKr": "원소의 마법 구슬",
       "cost": 150,
-      "imgFile": "Elemental_Orb.png",
-      "imgUrl": "",
-      "descEn": "Dealing Weapon DMG will create an Elemental Orb (CD: 3s). The type of elemental orb changes when reloading. -0.1s CD for Elemental Orb and +5% Elemental DMG for 10s when defeating a normal enemy affected by an Elemental Effect, or inflicting an Elemental Effect on an Elite/Boss monster. (up to 25 stacks).",
-      "notesEn": "Causes elemental balls similar to Elemental orb on crit to appear on hit. Reloading will switch what element appears, from Fire, Corrosion, Lightning and repeat. Elemental orbs can inflict Elemental Effects, granting easy access to fusion effects. Enemy kills after the first grant 2 stacks. Stacking bonus grants up to +125% elemental damage and -2.5s elemental orb cooldown."
+      "summaryKr": "무기 피격 시 원소 구슬 생성(쿨 3초) · 최대 25스택 강화",
+      "descKr": "무기로 적에게 피해를 줄 때마다 원소의 마법 구슬이 발생합니다(쿨타임 3초, 재장전 시 속성 변경). 상태이상 일반몹 처치나 엘리트/보스 공격 시 10초간 속성 딜 +5%·쿨감 -0.1초(최대 25스택).",
+      "descEn": "Dealing Weapon DMG will create an Elemental Orb (CD: 3s). The type of elemental orb changes when reloading. -0.1s CD for Elemental Orb and +5% Elemental DMG for 10s when defeating a normal enemy affected by an Elemental Effect, or inflicting an Elemental Effect on an Elite/Boss monster. (up to 25 stacks)."
     }
   ]
 }
