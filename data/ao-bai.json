@@ -1,0 +1,391 @@
+{
+  "hero": {
+    "id": "ao-bai",
+    "nameKr": "아오 바이",
+    "nameEn": "Ao Bai",
+    "titleKr": "獒拜",
+    "role": "쌍수 화력 · 폭발 특화 · 수류탄 난사 · 고체력 탱킹",
+    "unlockReq": "특성 레벨 25 달성",
+    "baseStats": {
+      "health": "100 ~ 155",
+      "shields": "30 ~ 55",
+      "shieldRate": "10%/s",
+      "shieldDelay": "4 s",
+      "movementSpeed": 5.2
+    },
+    "skills": {
+      "primary": {
+        "nameEn": "Dual-Wield",
+        "nameKr": "듀얼 모드",
+        "role": "20초간 1·2번 무기 쌍수 사격 (쿨타임 40초 · 재능: 모든 대미지 +50%, 초당 체력 2% 회복 · 스왑 판정)"
+      },
+      "secondary": {
+        "nameEn": "Explosive Grenade",
+        "nameKr": "수류탄",
+        "role": "적·지형 접촉 시 즉시 폭발하는 무속성 폭발 투척 (기본 500 + 재능 200 = 700, 소지량 3개)"
+      }
+    }
+  },
+  "ascensions": {
+    "화력": [
+      {
+        "nameEn": "Twin Gunner",
+        "nameKr": "듀얼 마스터",
+        "maxLv": 3,
+        "summaryKr": "듀얼 모드 무기딜 +100/125/150% · 탄약 2배 소모 확률 100/50/0%",
+        "descKr": "듀얼 모드 지속 중 무기 대미지가 100/125/150% 증가합니다. 1/2레벨에서는 사격 시 100%/50% 확률로 탄약을 2배 소모하지만 3레벨 달성 시 탄약 2배 페널티가 완전히 사라집니다.",
+        "descEn": "While dual-wielding, weapon DMG +100% .. +125% .. +150% and ammo consumption has a 100% .. 50% .. 0% chance to be doubled."
+      },
+      {
+        "nameEn": "Ember Eruption",
+        "nameKr": "종말의 잔광",
+        "maxLv": 3,
+        "summaryKr": "탄창 잔탄 30/40/50% 이하(또는 1발)일 때 무기딜 +40/80/120%",
+        "descKr": "현재 탄창 잔탄이 30/40/50% 이하이거나 1발일 때 무기 대미지가 40/80/120% 증가합니다. 최대 탄창이 1발인 타이거 캐넌이나 고급 탄약고로 잔탄을 1발 고정하면 상시 적용됩니다.",
+        "descEn": "When the remaining ammo in the magazine is not more than 30% .. 40% .. 50% (or only 1), increase weapon DMG by +40% .. +80% .. +120%."
+      },
+      {
+        "nameEn": "Sustained Fire",
+        "nameKr": "화력 유지",
+        "maxLv": 3,
+        "summaryKr": "처치/오브젝트 파괴 시 6/6/20초간 무기·폭발 대미지 +50/75/100%",
+        "descKr": "적을 처치하거나 항아리 등 물품을 파괴하면 6/6/20초간 무기 대미지와 폭발 대미지가 50/75/100% 증가합니다. (소환몹이 없는 보스전에서는 유지가 어려움)",
+        "descEn": "After killing an enemy or destroying an item, Weapon DMG and Explosion DMG +50% .. +75% .. +100% for 6s .. 6s .. 20s."
+      },
+      {
+        "nameEn": "Lucky Ammo",
+        "nameKr": "럭키 불렛",
+        "maxLv": 3,
+        "summaryKr": "듀얼 모드 럭키샷 +20/30/40% · 3렙 치명타+럭키샷 동시 시 추가 +20%",
+        "descKr": "듀얼 모드 지속 중 럭키샷 확률이 20/30/40% 증가합니다. 3레벨 추가 효과: 치명타와 럭키샷이 동시에 발동하면 1초간 럭키샷 확률이 추가로 20% 증가합니다.",
+        "descEn": "While dual-wielding, +20% .. +30% .. +40% Lucky Shot Chance. When triggering a crit hit and lucky shot simultaneously, gain an additional +20% Lucky Shot Chance for 1s."
+      },
+      {
+        "nameEn": "Ammo Expert",
+        "nameKr": "불렛 마스터",
+        "maxLv": 3,
+        "summaryKr": "초당 모든 예비탄 +5/10/15(듀얼 2배) · 사격 시 20/35/50% 탄약 미소모",
+        "descKr": "매초 모든 타입의 예비 탄약을 5/10/15발씩 회복하며 듀얼 모드 중에는 회복량이 2배(최대 초당 30발)가 됩니다. 추가로 사격 시 20/35/50% 확률로 탄약을 소모하지 않습니다.",
+        "descEn": "Recover 5 .. 10 .. 15 reserve ammo per second. While Dual-Wielding, ammo recovery is doubled, and grants you a 20% .. 35% .. 50% chance to not consume ammo."
+      },
+      {
+        "nameEn": "Unleashed Potential",
+        "nameKr": "화력 폭발",
+        "maxLv": 1,
+        "summaryKr": "듀얼 중 연속 사격 0.5초당 무기딜 +3%·럭키샷 +1% (최대 +60%/+20%)",
+        "descKr": "듀얼 모드 중 연속 사격 0.5초마다 무기 대미지 +3%, 럭키샷 +1%씩 최대 20스택(+60%/+20%)까지 누적됩니다. 비사격 0.5초마다 5스택씩 감소하므로 전자동 연사 무기에 최적화됩니다. (최대 1레벨)",
+        "descEn": "During dual-wielding, gain +3% weapon DMG and +1% lucky shot chance every 0.5s with continuous firing (up to 20 times). Lose 5 stacks every 0.5s when not firing."
+      }
+    ],
+    "노병": [
+      {
+        "nameEn": "Adrenal Rush",
+        "nameKr": "아드레날린",
+        "maxLv": 3,
+        "summaryKr": "처치/파괴 시 6/6/20초간 받피감 +10/15/20%(20/30/40%) · 초당 체력 +1/1.5/2%",
+        "descKr": "적을 처치하거나 물품을 파괴하면 6/6/20초간 받는 대미지 감소(+10/15/20%, 나무위키 표기 20/30/40%)와 매초 최대 체력의 1/1.5/2% 회복 효과를 얻습니다.",
+        "descEn": "After killing an enemy or destroying an item, +10% .. +15% .. +20% DMG Resistance and +1% .. +1.5% .. +2% HP per second for 6s .. 6s .. 20s."
+      },
+      {
+        "nameEn": "Survival Instinct",
+        "nameKr": "생존본능",
+        "maxLv": 3,
+        "summaryKr": "최대 체력 +20/40/60(듀얼 2배) · 3렙 피격 시 50% 확률 피해량 100% 회복",
+        "descKr": "최대 체력이 20/40/60 증가하며 듀얼 모드 중에는 증가치가 2배(+40/80/120)가 됩니다. 3레벨 추가 효과: 듀얼 모드 중 피격 시 50% 확률로 받은 피해의 100%만큼 체력을 즉시 회복합니다.",
+        "descEn": "+20 .. +40 .. +60 Max HP. During dual-wielding, Max HP bonus is doubled, and get 50% chance of recovering HP equivalent to DMG taken when injured."
+      },
+      {
+        "nameEn": "Close Call",
+        "nameKr": "위기일발",
+        "maxLv": 3,
+        "summaryKr": "최대 체력 25/25/10% 피해 누적 시 2/3/4초간 일반 대미지 면역",
+        "descKr": "최대 체력의 25/25/10%만큼 피해가 누적되면 2/3/4초간 일반 공격 대미지에 면역이 됩니다. (상태이상 도트 피해는 제외)",
+        "descEn": "When max HP decreased by 25% .. 25% .. 10%, become immune to normal damage for 2s .. 3s .. 4s."
+      },
+      {
+        "nameEn": "Golden Comeback",
+        "nameKr": "구사일생",
+        "maxLv": 3,
+        "summaryKr": "듀얼 중 치명타(사망 피해) 2/3/4회 무효 + 체력 30/40/50% 회복 + 1초 무적",
+        "descKr": "듀얼 모드 중 사망에 이르는 피해를 2/3/4회 무효화하고 최대 체력의 30/40/50%를 회복하며 1초간 무적이 됩니다. 3레벨 추가 효과: 횟수 소진 후 4초가 지나면 1회를 회복합니다.",
+        "descEn": "While Dual-Wielding, the first 2 .. 3 .. 4 lethal hits will recover 30% .. 40% .. 50% Max HP and grant immunity to damage for 1s. Recover 1 charge after 4s."
+      },
+      {
+        "nameEn": "Battle-Tested",
+        "nameKr": "용감무쌍",
+        "maxLv": 3,
+        "summaryKr": "듀얼 지속 +50/75/100% · 3렙 탄약 20발 소모당 지속 +2초 (무한 듀얼)",
+        "descKr": "듀얼 모드 지속시간이 50/75/100% 증가합니다. 3레벨 추가 효과: 듀얼 모드 중 탄약을 20발 소모할 때마다 지속시간이 2초씩 연장되어 사실상 무한 듀얼이 가능해집니다.",
+        "descEn": "+50% .. +75% .. +100% duration to dual-wielding. While dual-wielding, every 20 ammo consumed +2s to the duration."
+      },
+      {
+        "nameEn": "Sharpshooter",
+        "nameKr": "총기 숙련",
+        "maxLv": 1,
+        "summaryKr": "듀얼 중 공속·정확도 +30% · 조기 종료 시 남은 지속 1초당 쿨 -1초",
+        "descKr": "듀얼 모드 중 사격 속도와 정확도가 30% 증가합니다. 듀얼 모드를 도중에 종료하면 남은 지속시간 1초마다 다음 쿨타임이 1초씩 감소합니다(무기 마스터와 조합 시 즉시 쿨초기화 가능). (최대 1레벨)",
+        "descEn": "+30% RoF and Accuracy while Dual-Wielding. When Dual-Wield ends, -1s next Dual-Wield cooldown for every 1s of remaining duration."
+      }
+    ],
+    "폭발": [
+      {
+        "nameEn": "Explosion Enhancement",
+        "nameKr": "폭발 강화",
+        "maxLv": 3,
+        "summaryKr": "수류탄·폭발 무기 범위 +2/4/6m · 대미지 +30/45/100%",
+        "descKr": "수류탄 및 폭발 무기의 폭발 범위가 2/4/6m 증가하고 대미지가 30/45/100% 증가합니다. 폭발·수류탄 빌드의 최우선 핵심 각성입니다.",
+        "descEn": "Explosions and grenades have +2m .. +4m .. +6m AoE and deal +30% .. +45% .. +100% DMG."
+      },
+      {
+        "nameEn": "Grenade Master",
+        "nameKr": "수뢰대사",
+        "maxLv": 3,
+        "summaryKr": "수류탄 기초딜 +100/150/200% · 30/45/60% 미소모 · 3렙 10초당 1개 회복",
+        "descKr": "수류탄 기초 대미지가 100/150/200% 증가하고 투척 시 30/45/60% 확률로 수류탄을 소모하지 않습니다. 3레벨 추가 효과: 10초마다 수류탄을 1개 자동 획득합니다.",
+        "descEn": "Grenades have +100% .. +150% .. +200% base DMG. 30% .. 45% .. 60% chance of zero consumption when tossing a grenade. Gain one grenade every 10s."
+      },
+      {
+        "nameEn": "Mad Bomber",
+        "nameKr": "폭발 대마왕",
+        "maxLv": 3,
+        "summaryKr": "폭발딜 +20/40/60% · 범위 내 적당 +5/7/9% · 3렙 9% 확률 2배 피해",
+        "descKr": "폭발 대미지가 20/40/60% 증가하고 폭발 범위 내 적 1명당 대미지가 5/7/9%씩 추가로 증가합니다. 3레벨 추가 효과: 9% 확률로 폭발 피해가 2배가 됩니다.",
+        "descEn": "Explosions deal +20% .. +40% .. +60% DMG; +5% .. +7% .. +9% explosion DMG and +9% chance to deal double DMG for each enemy within the explosion range."
+      },
+      {
+        "nameEn": "Overloading",
+        "nameKr": "부스트 매거진",
+        "maxLv": 3,
+        "summaryKr": "재장전 시간 -20/35/50% · 재장전 후 4/5/6초간 무기딜 +30/60/100%",
+        "descKr": "재장전 시간이 20/35/50% 감소하고 재장전 후 4/5/6초간 무기 대미지가 30/60/100% 증가합니다. 탄창이 작고 장전이 긴 런처 계열과 궁합이 최상입니다.",
+        "descEn": "-20% .. -35% .. -50% Reload Time. +30% .. +60% .. +100% Weapon DMG within 4s .. 5s .. 6s after reloading."
+      },
+      {
+        "nameEn": "Precise Explosion",
+        "nameKr": "화력 집중",
+        "maxLv": 3,
+        "summaryKr": "수류탄·폭발 무기 1/1/3명 이하 적중 시 최종 대미지 +30/45/60%",
+        "descKr": "수류탄 및 폭발 무기가 1/1/3명 이하의 적에게 적중하면 최종 대미지가 30/45/60% 증가합니다. 보스·엘리트 단일 폭딜을 완성하는 곱연산 각성입니다.",
+        "descEn": "+30% .. +45% .. +60% total DMG for grenades and explosive weapons if they hit only one enemy .. only one enemy .. 3 enemies or less."
+      },
+      {
+        "nameEn": "Double Explosions",
+        "nameKr": "더블 봄",
+        "maxLv": 1,
+        "summaryKr": "추가 소모 없이 수류탄을 한 번에 2개씩 투척 (건곤일척 2배 시너지)",
+        "descKr": "수류탄을 투척할 때 추가 소모 없이 2개를 동시에 던집니다. 윤회 축복 '건곤일척' 발동 시에도 2배가 그대로 적용되어 폭딜량이 두 배로 뜁니다. (최대 1레벨)",
+        "descEn": "Toss 2 grenades instead of 1 with no additional consumption."
+      }
+    ]
+  },
+  "spiritualBlessings": [
+    {
+      "nameEn": "Atomic Bomb",
+      "nameKr": "건곤일척",
+      "cost": 120,
+      "summaryKr": "Q 투척 시 40% 확률 미소모 전탄 연사 · 적중당 1초간 수류탄딜 +50% (최대 +1000%)",
+      "descKr": "수류탄 투척 시 40% 확률로 수류탄을 소모하지 않고 현재 보유한 잔량만큼 연속 투척합니다(더블 봄 적용 시 2배). 수류탄이 적에게 피해를 줄 때마다 1초간 수류탄 최종 피해량이 50%씩 최대 1000%(곱연산)까지 중첩됩니다.",
+      "descEn": "40% chance to toss all remaining grenades without consuming uses. +50% Explosive Grenade DMG (multiplicative) for 1s per hit, up to 1000%."
+    },
+    {
+      "nameEn": "Weapon Genius",
+      "nameKr": "무기 마스터",
+      "cost": 150,
+      "summaryKr": "듀얼 쿨 -50% · 럭키샷 +75% · 1·2번 무기 최고 강화 수치 공유",
+      "descKr": "듀얼 모드 쿨타임이 50% 감소하고 지속 중 럭키샷이 75% 증가합니다. 듀얼 모드 중 두 무기가 더 높은 강화 수치를 공유하며, 한쪽이 +5 이상이면 +5 미만 보조무기에도 쌍자 각인을 새길 수 있습니다.",
+      "descEn": "-50% Dual-Wield cooldown. +75% Lucky Shot Chance, and Weapon 1 & 2 share their highest weapon level while Dual-Wielding."
+    },
+    {
+      "nameEn": "Combat Elite",
+      "nameKr": "전투 정예",
+      "cost": 150,
+      "summaryKr": "특수탄 이속감소 삭제 · 듀얼 중 폭발반경 1m당 +25% · 비듀얼 장전/Q 시 쿨 -3초",
+      "descKr": "특수탄 무기 장착 시 이동속도 감소가 사라집니다. 듀얼 모드 중 폭발 반경 1m당 폭발 피해 +25%(폭발 적중마다 지속 -0.5초), 비듀얼 상태에서는 재장전이나 수류탄 사용마다 듀얼 쿨타임이 3초씩 단축됩니다.",
+      "descEn": "No movement speed penalty on Special Ammo weapons. +25% Explosion DMG per meter of AoE while Dual-Wielding (-0.5s duration per hit); -3s CD per reload/grenade when not Dual-Wielding."
+    },
+    {
+      "nameEn": "Life Power",
+      "nameKr": "생명의 힘",
+      "cost": 150,
+      "summaryKr": "체력 1 회복/감소마다 무기 대미지 +2%/-2% (최대 체력 비례 누적)",
+      "descKr": "체력이 1 회복/감소할 때마다 무기 대미지가 +2%/-2%씩 증감합니다(최소 0%, 최대 체력에 비례해 상한 상승). 체력이 가득 찬 상태에서의 회복도 스택에 누적되므로 강인한 육체·생존본능과 궁합이 좋습니다.",
+      "descEn": "+2%/-2% Weapon DMG for every 1 HP restored/lost. Bonus scales with Max HP and will not drop below 0%."
+    }
+  ],
+  "builds": [
+    {
+      "id": "atomic-bomb",
+      "name": "1. 건곤일척 · 무한 수류탄 (윤회 0티어)",
+      "tagline": "수류탄 잔량 × 더블 봄(2배) × 건곤일척(40% 전탄 미소모 연사 + 최대 1000% 곱연산)으로 방과 보스를 1초 삭제하는 최강 빌드",
+      "blessingsPriority": [
+        { "rank": 1, "nameEn": "Atomic Bomb", "reason": "빌드의 알파이자 오메가 — 40% 확률 무소모 전탄 연사 + 적중당 +50%(최대 +1000% 곱연산)" },
+        { "rank": 2, "nameEn": "Combat Elite", "reason": "수류탄 폭발 범위 1m당 +25% 추가 증폭 + 수류탄 투척마다 듀얼 쿨 -3초(듀얼 +50% 버프 상시화)" },
+        { "rank": 3, "nameEn": "Weapon Genius", "reason": "듀얼 쿨 -50%로 보스전 듀얼(+50% 모든 피해) 타이밍 확보 및 보조 화력 보완" }
+      ],
+      "ascensionPriority": [
+        { "rank": 1, "nameEn": "Double Explosions", "target": "1렙 필수", "reason": "수류탄 투척량 2배 — 건곤일척 발동 시 2배로 쏟아져 1000% 스택이 즉시 최대치 도달" },
+        { "rank": 1, "nameEn": "Grenade Master", "target": "3렙 필수", "reason": "수류탄 기초딜 +200% · 60% 미소모 · 10초당 1개 자동 수급(무한 투척 핵심)" },
+        { "rank": 1, "nameEn": "Explosion Enhancement", "target": "3렙 필수", "reason": "범위 +6m · 대미지 +100% — 넓은 범위로 다수 적중시켜 건곤일척 스택 가속" },
+        { "rank": 2, "nameEn": "Mad Bomber", "target": "3렙 핵심", "reason": "폭발딜 +60% + 범위 내 적 1명당 +9% + 9% 확률 2배 피해" },
+        { "rank": 2, "nameEn": "Precise Explosion", "target": "3렙 보스", "reason": "3명 이하 적중 시 최종 대미지 +60% 곱연산(보스전 원샷 완성)" },
+        { "rank": 2, "nameEn": "Sustained Fire", "target": "1~3렙", "reason": "처치·항아리 파괴 시 폭발 대미지 최대 +100% 증가" },
+        { "rank": 3, "nameEn": "Adrenal Rush", "target": "생존", "reason": "처치 시 받피감 + 초당 체력 회복으로 고체력 유지" },
+        { "rank": 3, "nameEn": "Golden Comeback", "target": "생존", "reason": "듀얼 모드(+50% 버프) 켜고 Q 던질 때 즉사 방지" }
+      ],
+      "weaponLoadouts": [
+        {
+          "tier": "S",
+          "gemini": "무기 스킬 자원 공유",
+          "mainWeapons": ["봉황 울음소리", "혼천의", "두루미 주문"],
+          "subWeapons": ["플로잉 라이트", "짐새의 망령"],
+          "why": "수류탄 스킬 딜 비중이 99%이므로 각인 칸이 많은 지팡이·무기로 '신성한 에너지'를 극대화하고 근접 무기(+30% 이속)로 기동성 확보"
+        },
+        {
+          "tier": "A",
+          "gemini": "다중 폭발",
+          "mainWeapons": ["저스티스", "타이거 캐넌", "본 드래곤"],
+          "subWeapons": ["타이거 캐넌", "지진"],
+          "why": "초반 수류탄 잔량이 부족할 때 폭발 각성을 공유해 화력 공백을 메우는 보조 세팅"
+        },
+        {
+          "tier": "B",
+          "gemini": "속성 공유",
+          "mainWeapons": ["썬더 건틀릿", "방사능 건틀릿"],
+          "subWeapons": ["무너지는 신선", "플로잉 라이트"],
+          "why": "보스전 원소 디버프(감전·부식) 및 조종 어그로 분산용 유틸 보조"
+        }
+      ],
+      "weaponTiers": {
+        "S": ["봉황 울음소리", "혼천의", "플로잉 라이트", "짐새의 망령", "저스티스"],
+        "A": ["두루미 주문", "타이거 캐넌", "본 드래곤", "지진", "썬더 건틀릿"],
+        "B": ["크레이지 샤크", "불꽃 비늘", "무너지는 신선", "방사능 건틀릿"]
+      },
+      "scrollTiers": {
+        "S": ["두배의 환희", "영혼 성서", "제비 뽑기", "역량고갈", "서프라이즈 보너스", "신성한 에너지", "아홉 고양이", "강인한 육체"],
+        "A": ["효율적 사격", "탱크 마법사", "기습 공격", "마법차단 총알", "저장 짚신", "핏빛 성물", "양날의 검", "추진장치", "신의 걸음"],
+        "B": ["서프라이즈", "교차화력", "합리적인 소비", "타조 기사", "고급 런닝화", "흐르는 바람"]
+      },
+      "steps": [
+        "1. 보유량 확보 = 딜: 건곤일척은 '현재 남은 수류탄 수'만큼 던지므로 두배의 환희를 최우선으로 챙겨 보유량을 10개 이상으로 늘리세요.",
+        "2. 보스전 듀얼 ON: 아오 바이 5단계 재능(듀얼 중 모든 피해 +50%)이 수류탄에도 적용되므로 보스·엘리트전에선 E(듀얼)를 켜고 Q를 연타하세요.",
+        "3. 무한 투척 팁: 수뢰대사 3렙(60% 미소모) + 역량고갈(0개여도 투척) 또는 강화 두배의 환희(50% 미소모)가 모이면 총을 안 쏴도 클리어됩니다."
+      ]
+    },
+    {
+      "id": "explosive-dual",
+      "name": "2. 쌍수 런처 · 폭발 듀얼 빌드",
+      "tagline": "양손에 저스티스·타이거 캐넌·본 드래곤을 들고 폭발 범위 비례 증폭과 부스트 매거진으로 화면을 초토화하는 빌드",
+      "blessingsPriority": [
+        { "rank": 1, "nameEn": "Combat Elite", "reason": "특수탄 이속 페널티 삭제 + 폭발 반경 1m당 +25%(폭발 강화 3렙+타이거 캐넌 시 폭증) + 장전마다 듀얼 쿨 -3초" },
+        { "rank": 2, "nameEn": "Weapon Genius", "reason": "한 자루만 강화해도 양손 최고 레벨 공유 + 럭키샷 +75%(치명타 못 터뜨리는 런처에 핵심)" },
+        { "rank": 3, "nameEn": "Life Power", "reason": "강인한 육체·화염 열광·핏빛 성물 회복량에 비례해 런처 무기 딜 대폭 증폭" }
+      ],
+      "ascensionPriority": [
+        { "rank": 1, "nameEn": "Explosion Enhancement", "target": "3렙 필수", "reason": "범위 +6m · 딜 +100% — 전투 정예(+25%/m)와 결합 시 사기적 화력 + 대충 쏴도 명중" },
+        { "rank": 1, "nameEn": "Twin Gunner", "target": "3렙 필수", "reason": "듀얼 무기딜 +150% & 3렙 시 탄약 2배 소모 삭제(특수탄 고갈 방지)" },
+        { "rank": 1, "nameEn": "Mad Bomber", "target": "3렙 핵심", "reason": "폭발딜 +60% + 범위 내 적당 +9% + 9% 2배 피해" },
+        { "rank": 2, "nameEn": "Ammo Expert", "target": "3렙 필수", "reason": "듀얼 중 초당 특수탄 30발 자동 회복 + 50% 미소모로 런처 탄약 압박 완전 해결" },
+        { "rank": 2, "nameEn": "Overloading", "target": "3렙 핵심", "reason": "장전 시간 -50% & 장전 후 6초간 무기딜 +100% (타이거 캐넌·본 드래곤·지진 최적화)" },
+        { "rank": 2, "nameEn": "Precise Explosion", "target": "3렙 보스", "reason": "3명 이하 적중 시 최종 대미지 +60%(단일 보스 딜 보강)" },
+        { "rank": 3, "nameEn": "Ember Eruption", "target": "타이거 캐넌", "reason": "1발 탄창 타이거 캐넌이나 고급 탄약고 잔탄 1발 고정 시 상시 무기딜 +120%" },
+        { "rank": 3, "nameEn": "Battle-Tested", "target": "지속 보완", "reason": "전투 정예의 지속 감소(-0.5초)를 보완해 듀얼 유지력 확보" }
+      ],
+      "weaponLoadouts": [
+        {
+          "tier": "S",
+          "gemini": "다중 폭발",
+          "mainWeapons": ["저스티스", "타이거 캐넌", "지진", "본 드래곤"],
+          "subWeapons": ["타이거 캐넌", "본 드래곤", "크레이지 샤크"],
+          "why": "타이거 캐넌(범위 6m) 보조로 폭발 범위와 추가 폭발을 극대화 — 쌍수 저스티스 좌우클 꾹 누르기 또는 본 드래곤 몹몰이+타이거 캐넌 폭격"
+        },
+        {
+          "tier": "A",
+          "gemini": "속성 공유",
+          "mainWeapons": ["저스티스", "테슬라", "플레임 불렛"],
+          "subWeapons": ["짐새의 망령", "플로잉 라이트", "테슬라"],
+          "why": "저스티스(화염)에 부식·전기 속성을 공유해 폭발·조종 원소 융합과 화염 열광 흡혈을 동시에 챙김"
+        },
+        {
+          "tier": "B",
+          "gemini": "탄창 공유",
+          "mainWeapons": ["저스티스", "크레이지 샤크"],
+          "subWeapons": ["지진", "본 드래곤"],
+          "why": "고급 탄약고가 없을 때 탄창을 늘려 듀얼 모드 중 재장전 딜로스를 최소화"
+        }
+      ],
+      "weaponTiers": {
+        "S": ["저스티스", "타이거 캐넌", "본 드래곤", "지진"],
+        "A": ["테슬라", "크레이지 샤크", "드래곤 브레스", "플레임 불렛", "소나기"],
+        "B": ["쉬리커", "불꽃 비늘", "형광 X선", "데빌즈 슈터"]
+      },
+      "scrollTiers": {
+        "S": ["고급 탄약고", "아홉 고양이", "강인한 육체", "핏빛 성물", "어장과 웅장", "양날의 검", "강화 애호가", "무자비한 콤보"],
+        "A": ["화염 열광", "화염 조각", "정령의 힘", "탄창 벨트", "제네시스", "마법 탄창", "도먼트 불렛", "전술 재장전", "신속 장전", "스케이트 보더"],
+        "B": ["총알 은행", "총알 회수", "순리 역행", "추진장치", "신의 걸음", "타조 기사"]
+      },
+      "steps": [
+        "1. 무기 조합 선택: 쌍수 저스티스(고각 좌우클 연사)가 최강이며, 본 드래곤(몹몰이)+타이거 캐넌(광역 한방) 또는 쌍수 지진(근접 폭딜)도 강력합니다.",
+        "2. 추천 무기 옵션: 런처는 치명타가 안 터지므로 '탄창 2발 고정·2발 이후 럭키샷 +200%' 또는 '탄도 계수 +1' 옵션이 0티어입니다.",
+        "3. 순리 역행 주의: 특수탄 빌드에서 비강화 '순리 역행'은 비전투 중 귀한 특수탄을 깎아먹을 수 있으므로 불렛 마스터·고급 탄약고를 우선하세요."
+      ]
+    },
+    {
+      "id": "infinite-dual",
+      "name": "3. 무한 쌍수 · 블러디 헌터 / 연사 듀얼",
+      "tagline": "용감무쌍 3렙으로 듀얼 모드를 무한 유지하며 쌍수 와일드 헌터(블러디 불렛) 또는 초고연사 포자로 보스를 1초 삭제하는 빌드",
+      "blessingsPriority": [
+        { "rank": 1, "nameEn": "Weapon Genius", "reason": "듀얼 쿨 -50% · 럭키샷 +75% · 한쪽만 강화해도 양손 최고 레벨 공유(+5 미만도 쌍자 가능)" },
+        { "rank": 2, "nameEn": "Life Power", "reason": "생존본능·강인한 육체·핏빛 성물 회복마다 무기 딜 +2%/HP 무한 누적(후반 고점 1위)" },
+        { "rank": 3, "nameEn": "Combat Elite", "reason": "특수탄(와일드 헌터·지옥) 장착 시 이속 감소 제거 + 비듀얼 쿨감 보조" }
+      ],
+      "ascensionPriority": [
+        { "rank": 1, "nameEn": "Battle-Tested", "target": "3렙 필수", "reason": "듀얼 지속 +100% & 탄약 20발 소모마다 +2초 연장(무한 듀얼의 절대 핵심)" },
+        { "rank": 1, "nameEn": "Twin Gunner", "target": "3렙 필수", "reason": "듀얼 무기딜 +150% & 3렙 탄 2배 소모 삭제로 무한 사격 유지" },
+        { "rank": 1, "nameEn": "Ammo Expert", "target": "3렙 핵심", "reason": "듀얼 중 초당 30발 예비탄 회복 + 50% 미소모(연사 무기 탄 고갈 차단)" },
+        { "rank": 2, "nameEn": "Sharpshooter", "target": "1렙 핵심", "reason": "듀얼 중 공속·정확도 +30% + 조기 종료 시 남은 시간만큼 쿨타임 반환" },
+        { "rank": 2, "nameEn": "Unleashed Potential", "target": "1렙 핵심", "reason": "연속 사격 시 무기딜 +60% · 럭키샷 +20% (초고연사 무기 상시 풀스택)" },
+        { "rank": 2, "nameEn": "Lucky Ammo", "target": "3렙 시너지", "reason": "듀얼 중 럭키샷 +40%(치명 동시 +60%)로 총기 화력 극대화" },
+        { "rank": 3, "nameEn": "Survival Instinct", "target": "3렙 시너지", "reason": "듀얼 중 최대체력 +120 & 피격 시 50% 확률 100% 회복(생명의 힘·블러디 불렛 유지)" },
+        { "rank": 3, "nameEn": "Golden Comeback", "target": "3렙 불사", "reason": "근접 쌍수 샷건 사격 중 즉사 피해 4회 방어 + 체력 50% 회복" }
+      ],
+      "weaponLoadouts": [
+        {
+          "tier": "S",
+          "gemini": "치명타 배율 공유",
+          "mainWeapons": ["와일드 헌터", "청란", "지옥"],
+          "subWeapons": ["와일드 헌터", "스트라이크 윙", "뇌찰"],
+          "why": "쌍수 와일드 헌터 + 블러디 불렛(+피해 흡혈) 조합 시 윤회 고층 보스도 1초 만에 녹이는 최강 순간 화력(주무기 안정성 감소 각인은 피할 것)"
+        },
+        {
+          "tier": "A",
+          "gemini": "포자",
+          "mainWeapons": ["엔젤릭 아우라", "레인보우", "레이저 건틀릿", "하마왕"],
+          "subWeapons": ["청란", "지옥", "와일드 헌터", "헤지호그"],
+          "why": "양손 초고연사 + 샷건 포자로 탄약 20발 소모(용감무쌍)와 화력 폭발 20스택을 쉬지 않고 유지"
+        },
+        {
+          "tier": "B",
+          "gemini": "탄창 공유",
+          "mainWeapons": ["데몬 로어", "하마왕", "일루전"],
+          "subWeapons": ["하마왕", "엔젤릭 아우라"],
+          "why": "고급 탄약고와 결합해 재장전 없이 데몬 로어 치명 스택과 무한 듀얼을 동시에 유지"
+        }
+      ],
+      "weaponTiers": {
+        "S": ["와일드 헌터", "엔젤릭 아우라", "데몬 로어", "일루전", "청란"],
+        "A": ["지옥", "레인보우", "레이저 건틀릿", "하마왕", "헤지호그"],
+        "B": ["메스", "썬더 건틀릿", "불꽃 비늘", "스트라이크 윙", "뇌찰"]
+      },
+      "scrollTiers": {
+        "S": ["블러디 불렛", "고급 탄약고", "강인한 육체", "핏빛 성물", "아홉 고양이", "어장과 웅장", "무자비한 콤보", "양날의 검"],
+        "A": ["화염 열광", "탄창 벨트", "순리 역행", "제네시스", "마법 탄창", "총알 은행", "총알 회수", "베테랑", "거인 학살자", "추진장치"],
+        "B": ["난폭한 장갑", "도먼트 불렛", "호크아이", "무자비한 일격", "타조 기사", "신의 걸음", "끈질긴 생명"]
+      },
+      "steps": [
+        "1. 블러디 와일드 헌터 조건: 쌍수 와일드 헌터 + 블러디 불렛을 쓸 때는 핏빛 성물·화염 열광·생존본능·흡혈 각인 등 체력 회복 수단을 꼭 확보하세요.",
+        "2. 용감무쌍 3렙 주의: '날쌘 손놀림'은 탄약 소모 자체를 없애 용감무쌍 지속 연장이 안 되므로 피하세요(예비탄의 빛·순리 역행은 연장 적용).",
+        "3. 스왑 판정 활용: 듀얼 모드를 켜고 끌 때 무기 교체로 판정되므로 '신속 장전'·'잠깐의 휴식'·'정령의 구속' 효과를 공짜로 챙길 수 있습니다."
+      ]
+    }
+  ]
+}
