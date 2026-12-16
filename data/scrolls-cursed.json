@@ -1,0 +1,231 @@
+{
+  "tier": "저주",
+  "count": 25,
+  "scrolls": [
+    {
+      "id": "no-discounts",
+      "nameKr": "할인 없음",
+      "nameEn": "No Discounts",
+      "tier": "저주",
+      "descKr": "행상(상점) 상품 가격이 크게 증가한다.",
+      "enhancedKr": "",
+      "monsterKr": ""
+    },
+    {
+      "id": "inferior-magazine",
+      "nameKr": "열화 탄창",
+      "nameEn": "Inferior Magazine",
+      "tier": "저주",
+      "descKr": "탄창 용량이 감소(-20%)하고 재장전 효율이 떨어진다.",
+      "enhancedKr": "",
+      "monsterKr": ""
+    },
+    {
+      "id": "elemental-curse",
+      "nameKr": "원소의 저주",
+      "nameEn": "Elemental Curse",
+      "tier": "저주",
+      "descKr": "자신이 받는 원소 상태이상의 지속시간이 2배로 늘어난다.",
+      "enhancedKr": "",
+      "monsterKr": ""
+    },
+    {
+      "id": "cateye-sight",
+      "nameKr": "고양이 눈",
+      "nameEn": "Cateye Sight",
+      "tier": "저주",
+      "descKr": "무기의 치명타 배율이 감소한다.",
+      "enhancedKr": "",
+      "monsterKr": ""
+    },
+    {
+      "id": "old-belt",
+      "nameKr": "낡은 허리띠",
+      "nameEn": "Old Belt",
+      "tier": "저주",
+      "descKr": "예비 탄약 최대 소지량이 감소한다.",
+      "enhancedKr": "",
+      "monsterKr": ""
+    },
+    {
+      "id": "old-battle-boots",
+      "nameKr": "낡은 전투화",
+      "nameEn": "Old Battle Boots",
+      "tier": "저주",
+      "descKr": "반경 10m 내의 적에게 받는 대미지가 +100% 증가하고 이동 속도가 -10% 감소한다.",
+      "enhancedKr": "",
+      "monsterKr": ""
+    },
+    {
+      "id": "cursed-magazine",
+      "nameKr": "저주받은 탄창",
+      "nameEn": "Cursed Magazine",
+      "tier": "저주",
+      "descKr": "사격 시 탄약 소모량이 증가한다(실질 탄약 소지·회복 효율 약 -25%).",
+      "enhancedKr": "",
+      "monsterKr": ""
+    },
+    {
+      "id": "broken-bullet",
+      "nameKr": "부서진 탄환",
+      "nameEn": "Broken Bullet",
+      "tier": "저주",
+      "descKr": "적의 실드/갑옷에 가하는 대미지가 -20% 감소한다.",
+      "enhancedKr": "",
+      "monsterKr": ""
+    },
+    {
+      "id": "fragile-body",
+      "nameKr": "연약한 육체",
+      "nameEn": "Fragile Body",
+      "tier": "저주",
+      "descKr": "잃은 생명력 1%당 받는 대미지 감소가 -0.25%씩 감소한다.",
+      "enhancedKr": "",
+      "monsterKr": ""
+    },
+    {
+      "id": "arms-trafficker",
+      "nameKr": "무기 밀매상",
+      "nameEn": "Arms Trafficker",
+      "tier": "저주",
+      "descKr": "대장장이의 무기 강화 비용이 크게 증가한다.",
+      "enhancedKr": "",
+      "monsterKr": ""
+    },
+    {
+      "id": "clumsy-throw",
+      "nameKr": "서툰 투척",
+      "nameEn": "Clumsy Throw",
+      "tier": "저주",
+      "descKr": "서브 스킬 사용 후 일정 시간 이동 속도 등 행동에 페널티가 걸린다.",
+      "enhancedKr": "",
+      "monsterKr": ""
+    },
+    {
+      "id": "moldy-bun",
+      "nameKr": "곰팡이 핀 만두",
+      "nameEn": "Moldy Bun",
+      "tier": "저주",
+      "descKr": "만두로 회복하는 생명력이 크게 감소한다.",
+      "enhancedKr": "",
+      "monsterKr": ""
+    },
+    {
+      "id": "broken-gun",
+      "nameKr": "고장난 총",
+      "nameEn": "Broken Gun",
+      "tier": "저주",
+      "descKr": "무기 대미지가 감소한다.",
+      "enhancedKr": "",
+      "monsterKr": ""
+    },
+    {
+      "id": "sabotaged-magazine",
+      "nameKr": "망가진 탄창",
+      "nameEn": "Sabotaged Magazine",
+      "tier": "저주",
+      "descKr": "사격 시 20% 확률로 탄창의 탄약을 1발 추가로 잃는다.",
+      "enhancedKr": "",
+      "monsterKr": ""
+    },
+    {
+      "id": "cowardly-bully",
+      "nameKr": "강약약강",
+      "nameEn": "Cowardly Bully",
+      "tier": "저주",
+      "descKr": "엘리트 몬스터에게 가하는 대미지가 -30% 감소한다.",
+      "enhancedKr": "",
+      "monsterKr": ""
+    },
+    {
+      "id": "heavy-burden",
+      "nameKr": "무거운 짐",
+      "nameEn": "Heavy Burden",
+      "tier": "저주",
+      "descKr": "최대 생명력과 실드/갑옷 수치에 비례해 이동 속도가 감소한다.",
+      "enhancedKr": "",
+      "monsterKr": ""
+    },
+    {
+      "id": "cautious-shot",
+      "nameKr": "신중한 사격",
+      "nameEn": "Cautious Shot",
+      "tier": "저주",
+      "descKr": "사격이 빗나갈 때마다 자신의 생명력이 1 감소한다.",
+      "enhancedKr": "",
+      "monsterKr": ""
+    },
+    {
+      "id": "quack-doctor",
+      "nameKr": "돌팔이 의사",
+      "nameEn": "Quack Doctor",
+      "tier": "저주",
+      "descKr": "쓰러진 아군을 구조할 때 소요 시간이 +30% 증가한다 (멀티플레이 전용).",
+      "enhancedKr": "",
+      "monsterKr": ""
+    },
+    {
+      "id": "stubborn-stance",
+      "nameKr": "고집불통",
+      "nameEn": "Stubborn Stance",
+      "tier": "저주",
+      "descKr": "아군이 공유한 스크롤을 주울 수 없고, 아군에게 스크롤을 공유할 수도 없다 (멀티플레이 전용).",
+      "enhancedKr": "",
+      "monsterKr": ""
+    },
+    {
+      "id": "shared-adversity",
+      "nameKr": "환난상구",
+      "nameEn": "Shared Adversity",
+      "tier": "저주",
+      "descKr": "아군이 저주 스크롤을 획득하면 50% 확률로 자신도 동일한 저주 스크롤을 획득한다 (멀티플레이 전용).",
+      "enhancedKr": "",
+      "monsterKr": ""
+    },
+    {
+      "id": "burden-of-solitude",
+      "nameKr": "고독의 짐",
+      "nameEn": "Burden of Solitude",
+      "tier": "저주",
+      "descKr": "반경 15m 내에 아군이 없으면 15초마다 최대 생명력의 50%에 해당하는 피해를 받는다 (이 피해로 쓰러지지 않음, 멀티플레이 전용).",
+      "enhancedKr": "",
+      "monsterKr": ""
+    },
+    {
+      "id": "struggle-for-independence",
+      "nameKr": "독립 투쟁",
+      "nameEn": "Struggle for Independence",
+      "tier": "저주",
+      "descKr": "반경 15m 내에 아군이 없으면 최종 대미지가 -15% 감소한다 (멀티플레이 전용).",
+      "enhancedKr": "",
+      "monsterKr": ""
+    },
+    {
+      "id": "mistaken-delivery",
+      "nameKr": "잘못된 배송",
+      "nameEn": "Mistaken Delivery",
+      "tier": "저주",
+      "descKr": "스크롤을 획득할 때 일정 확률로 같은 등급의 다른 스크롤로 무작위 교체된다.",
+      "enhancedKr": "",
+      "monsterKr": ""
+    },
+    {
+      "id": "leaky-pocket",
+      "nameKr": "구멍 난 주머니",
+      "nameEn": "Leaky Pocket",
+      "tier": "저주",
+      "descKr": "스테이지를 넘어갈 때마다 보유 중인 동전의 7%를 잃는다.",
+      "enhancedKr": "",
+      "monsterKr": ""
+    },
+    {
+      "id": "shackled-steps",
+      "nameKr": "족쇄 찬 발걸음",
+      "nameEn": "Shackled Steps",
+      "tier": "저주",
+      "descKr": "이동 속도가 -10% 감소하며, 최종 이동 속도 증가 보너스가 +80%를 초과할 수 없다.",
+      "enhancedKr": "",
+      "monsterKr": ""
+    }
+  ]
+}
