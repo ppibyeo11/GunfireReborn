@@ -1,0 +1,51 @@
+{
+  "elementalFusions": [
+    {
+      "id": "combustion",
+      "nameKr": "폭발 (Combustion)",
+      "elements": ["Corrosion", "Fire"],
+      "imgFile": "Combustion.png",
+      "imgUrl": "",
+      "summaryKr": "부식 + 화염 상태이상 조합으로 광역 폭발 피해를 입힙니다."
+    },
+    {
+      "id": "miasma",
+      "nameKr": "독기 (Miasma)",
+      "elements": ["Corrosion", "Lightning"],
+      "imgFile": "Miasma.png",
+      "imgUrl": "",
+      "summaryKr": "부식 + 전격 상태이상 조합으로 최대 체력 비례 도트 피해를 줍니다."
+    },
+    {
+      "id": "manipulation",
+      "nameKr": "조종 (Manipulation)",
+      "elements": ["Fire", "Lightning"],
+      "imgFile": "Manipulation.png",
+      "imgUrl": "",
+      "summaryKr": "화염 + 전격 상태이상 조합으로 적을 아군처럼 싸우게 만듭니다."
+    }
+  ],
+  "keyScrolls": [
+    {
+      "nameEn": "Elemental Share",
+      "nameKr": "원소 공유",
+      "imgFile": "Elemental_Share.png",
+      "imgUrl": "",
+      "tags": ["원소", "융합"]
+    },
+    {
+      "nameEn": "Advanced Depot",
+      "nameKr": "고급 탄약고",
+      "imgFile": "Advanced_Depot.png",
+      "imgUrl": "",
+      "tags": ["연사", "탄약"]
+    }
+  ],
+  "twinInscriptions": [
+    {
+      "id": "share-element",
+      "nameKr": "두 무기의 원소 공유",
+      "summaryKr": "양손 무기 중 하나가 가진 원소 효과를 다른 무기에도 부여해 융합을 쉽게 만듭니다."
+    }
+  ]
+}
