@@ -3,17 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GFR.GG — 건파이어 리본 실전 인게임 공략집</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f19'/%3E%3Cpath d='M34 10L16 36h14l-2 18 20-26H34l0-18z' fill='%23f59e0b'/%3E%3C/svg%3E" />
+  <title>GFR.GG — 건파이어 리본 인게임 공략 대시보드</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b0f19'/%3E%3Cpath d='M34 10L16 36h14l-2 18 20-26H34l0-18z' fill='%23f59e0b'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
   <style>
     :root {
-      --bg: #080c14;
-      --panel: #101726;
-      --card: #162033;
-      --hover: #1e2c45;
+      --bg: #080b12;
+      --panel: #101521;
+      --card: #161d2d;
+      --card-hover: #1d273c;
       --border: rgba(148, 163, 184, 0.16);
-      --text: #f8fafc;
+      --border-strong: rgba(148, 163, 184, 0.32);
+      --text: #f1f5f9;
       --sub: #94a3b8;
       --muted: #64748b;
       --gold: #f59e0b;
@@ -22,7 +23,6 @@
       --purple: #c084fc;
       --red: #f87171;
       --orange: #fb923c;
-      --max-w: 1360px;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -30,105 +30,474 @@
       font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.45;
+      font-size: 13px;
+      line-height: 1.4;
       min-height: 100vh;
-      background-image:
-        radial-gradient(circle at 12% 0%, rgba(245, 158, 11, 0.09), transparent 36%),
-        radial-gradient(circle at 88% 4%, rgba(56, 189, 248, 0.08), transparent 34%);
     }
-    a { color: inherit; text-decoration: none; }
-    button { font-family: inherit; }
+    button, input { font-family: inherit; }
 
-    /* 상단 고정 바: 게임 중 1클릭 전환 */
+    /* 상단 통합 바 (슬림 1줄) */
     .topbar {
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(8, 12, 20, 0.92);
-      backdrop-filter: blur(14px);
+      background: rgba(8, 11, 18, 0.96);
+      backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
     }
-    .topbar-inner {
-      max-width: var(--max-w);
+    .topbar-row {
+      max-width: 1720px;
       margin: 0 auto;
-      padding: 8px 16px;
+      padding: 7px 14px;
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
+      gap: 10px;
     }
     .brand {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
       font-weight: 900;
-      font-size: 1.05rem;
+      font-size: 14px;
       letter-spacing: -0.02em;
+      flex-shrink: 0;
     }
-    .brand-icon {
-      width: 28px; height: 28px;
-      border-radius: 7px;
-      background: linear-gradient(135deg, #f59e0b, #ea580c);
-      color: #080c14;
+    .brand-mark {
+      width: 24px; height: 24px;
+      border-radius: 6px;
+      background: var(--gold);
+      color: #080b12;
       display: grid;
       place-items: center;
       font-weight: 900;
-      font-size: 0.85rem;
-    }
-    .brand-badge {
-      font-size: 0.68rem;
-      font-weight: 800;
-      color: var(--gold);
-      background: rgba(245, 158, 11, 0.14);
-      border: 1px solid rgba(245, 158, 11, 0.3);
-      padding: 2px 7px;
-      border-radius: 999px;
+      font-size: 12px;
     }
 
-    .main-tabs {
+    .hero-strip {
       display: flex;
-      gap: 6px;
-      flex-wrap: wrap;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      flex: 1;
+      padding: 1px 0;
     }
-    .main-tab {
+    .hero-strip::-webkit-scrollbar { display: none; }
+
+    .hero-btn {
       background: var(--panel);
-      color: var(--sub);
       border: 1px solid var(--border);
-      padding: 7px 14px;
-      border-radius: 9px;
-      font-size: 0.84rem;
+      color: var(--sub);
+      padding: 4px 9px;
+      border-radius: 6px;
+      font-size: 12px;
       font-weight: 700;
       cursor: pointer;
-      transition: all 0.14s;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      flex-shrink: 0;
     }
-    .main-tab:hover { color: var(--text); border-color: rgba(255,255,255,0.28); }
-    .main-tab.active {
-      background: var(--gold);
-      color: #080c14;
+    .hero-btn .dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--hc, var(--gold));
+    }
+    .hero-btn .ok {
+      width: 5px; height: 5px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 6px var(--green);
+    }
+    .hero-btn:hover { color: var(--text); border-color: var(--border-strong); }
+    .hero-btn.active {
+      background: rgba(245, 158, 11, 0.16);
       border-color: var(--gold);
+      color: #fff;
     }
 
-    .search-box {
-      position: relative;
-      display: flex;
-      align-items: center;
+    .db-status {
+      font-size: 11px;
+      color: var(--muted);
+      white-space: nowrap;
+      flex-shrink: 0;
     }
-    .search-box input {
+    .db-status strong { color: var(--green); }
+
+    /* 메인 2분할 워크스페이스 (한 화면 올인원) */
+    .workspace {
+      max-width: 1720px;
+      margin: 0 auto;
+      padding: 12px 14px 28px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.42fr) minmax(380px, 1fr);
+      gap: 12px;
+      align-items: start;
+    }
+
+    /* 좌측: 영웅 빌드 코어 */
+    .left-pane {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .box {
       background: var(--panel);
       border: 1px solid var(--border);
-      color: var(--text);
-      padding: 7px 30px 7px 11px;
+      border-radius: 10px;
+      padding: 11px 13px;
+    }
+
+    /* 영웅 헤더 + 빌드 프리셋 */
+    .hero-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 9px;
+    }
+    .hero-title-group { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+    .hero-title-group h1 { font-size: 18px; font-weight: 900; letter-spacing: -0.02em; }
+    .hero-title-group .en { font-size: 12px; color: var(--muted); font-weight: 600; }
+    .hero-title-group .role { font-size: 12px; color: var(--sub); }
+
+    .stat-row { display: flex; gap: 5px; flex-wrap: wrap; }
+    .stat-tag {
+      font-size: 11px;
+      font-weight: 700;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 2px 7px;
+      border-radius: 5px;
+      color: #cbd5e1;
+    }
+
+    .preset-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
+    .preset-lbl { font-size: 11px; font-weight: 800; color: var(--muted); margin-right: 2px; }
+    .preset-btn {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--sub);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .preset-btn:hover { color: var(--text); border-color: var(--border-strong); }
+    .preset-btn.active {
+      background: rgba(245, 158, 11, 0.18);
+      border-color: var(--gold);
+      color: #fde68a;
+    }
+    .reset-lv-btn {
+      margin-left: auto;
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 3px 8px;
+      border-radius: 5px;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .reset-lv-btn:hover { color: var(--text); border-color: var(--border-strong); }
+
+    .build-banner {
+      margin-top: 8px;
+      padding: 7px 10px;
+      border-radius: 7px;
+      background: rgba(245, 158, 11, 0.08);
+      border: 1px solid rgba(245, 158, 11, 0.28);
+      font-size: 12px;
+      color: #e2e8f0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .build-banner strong { color: #fbbf24; }
+    .legend { margin-left: auto; display: flex; gap: 8px; font-size: 11px; font-weight: 700; }
+
+    /* 각성 3x(2x3) 보드 */
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .sec-title { font-size: 13px; font-weight: 800; color: var(--text); }
+    .sec-hint { font-size: 11px; color: var(--muted); }
+
+    .asc-3col {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .asc-col {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-top: 2px solid var(--cc, var(--gold));
       border-radius: 8px;
-      font-size: 0.82rem;
-      width: 200px;
+      padding: 8px;
+    }
+    .asc-col-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid var(--border);
+    }
+    .asc-col-name { font-size: 12px; font-weight: 900; color: var(--cc, var(--gold)); }
+    .asc-col-cnt { font-size: 10px; color: var(--muted); }
+
+    .asc-2x3 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 5px;
+    }
+    .asc-cell {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 7px;
+      min-height: 76px;
+      cursor: pointer;
+      user-select: none;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 4px;
+      transition: border-color 0.12s, opacity 0.12s, background 0.12s;
+    }
+    .asc-cell:hover { background: var(--card-hover); border-color: var(--border-strong); }
+    .asc-cell.selected { outline: 1.5px solid #fff; }
+
+    .asc-3col.dim-mode .asc-cell:not(.lit-core):not(.lit-sub) { opacity: 0.3; }
+    .asc-cell.lit-core, .blessing-item.lit-core {
+      opacity: 1 !important;
+      border-color: var(--gold);
+      background: rgba(245, 158, 11, 0.14);
+      box-shadow: inset 0 0 0 1px rgba(245, 158, 11, 0.35);
+    }
+    .asc-cell.lit-sub, .blessing-item.lit-sub {
+      opacity: 1 !important;
+      border-color: var(--cyan);
+      background: rgba(56, 189, 248, 0.11);
+    }
+
+    .cell-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 4px; }
+    .cell-name { font-size: 12px; font-weight: 800; line-height: 1.2; }
+    .cell-badges { display: flex; gap: 3px; flex-shrink: 0; }
+    .b-core { font-size: 10px; font-weight: 900; background: var(--gold); color: #080b12; padding: 0 4px; border-radius: 3px; }
+    .b-sub { font-size: 10px; font-weight: 900; background: var(--cyan); color: #080b12; padding: 0 4px; border-radius: 3px; }
+    .b-lv { font-size: 10px; font-weight: 900; background: var(--green); color: #080b12; padding: 0 4px; border-radius: 3px; }
+
+    .cell-sum {
+      font-size: 11px;
+      color: #cbd5e1;
+      line-height: 1.3;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    /* 각성 하단 고정 인스펙터 */
+    .inspector {
+      margin-top: 8px;
+      background: var(--bg);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      border-radius: 7px;
+      padding: 8px 11px;
+    }
+    .inspector-title { font-size: 12px; font-weight: 800; color: var(--cyan); }
+    .inspector-body { font-size: 12px; color: var(--text); margin-top: 2px; }
+    .inspector-en { font-size: 11px; color: var(--muted); margin-top: 2px; }
+
+    /* 윤회 축복 (각성 바로 아래 상시 노출) */
+    .blessing-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 7px;
+    }
+    .blessing-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 8px 9px;
+      cursor: pointer;
+    }
+    .blessing-item:hover { border-color: var(--border-strong); }
+    .blessing-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-bottom: 3px; }
+    .blessing-name { font-size: 12px; font-weight: 800; }
+    .cost { font-size: 10px; font-weight: 800; color: var(--gold); background: rgba(245, 158, 11, 0.14); padding: 1px 5px; border-radius: 4px; }
+    .blessing-sum { font-size: 11px; color: #cbd5e1; line-height: 1.35; }
+
+    /* 추천 로드아웃 (클릭 시 우측 도감 즉시 연동) */
+    .loadout-3col {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .loadout-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+    }
+    .loadout-box h4 {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--sub);
+      margin-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+    .link-chips { display: flex; flex-wrap: wrap; gap: 4px; }
+    .link-chip {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: #e2e8f0;
+      padding: 3px 7px;
+      border-radius: 5px;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: left;
+    }
+    .link-chip:hover { border-color: var(--gold); color: #fde68a; background: var(--card-hover); }
+    .loadout-note { font-size: 11px; color: var(--sub); margin-top: 6px; line-height: 1.4; }
+
+    /* 우측: 상시 고정 도감 · 티어표 · 쌍자 · 원소 패널 */
+    .right-pane {
+      position: sticky;
+      top: 52px;
+      max-height: calc(100vh - 64px);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    /* 초압축 원소 융합 + 쌍자 치트시트 */
+    .cheat-bar {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 11px;
+      flex-shrink: 0;
+    }
+    .fusion-line {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 5px;
+      margin-bottom: 7px;
+    }
+    .f-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--fc);
+      border-radius: 6px;
+      padding: 5px 7px;
+    }
+    .f-card strong { font-size: 11px; color: var(--fc); display: block; }
+    .f-card span { font-size: 10.5px; color: var(--sub); }
+
+    .gemini-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+    .g-pill {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: #cbd5e1;
+      padding: 3px 7px;
+      border-radius: 5px;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .g-pill:hover, .g-pill.active {
+      border-color: var(--gold);
+      color: #fde68a;
+      background: rgba(245, 158, 11, 0.14);
+    }
+    .gemini-detail {
+      margin-top: 6px;
+      padding: 6px 8px;
+      border-radius: 6px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      font-size: 11.5px;
+      color: #e2e8f0;
+      line-height: 1.4;
+    }
+    .gemini-detail .g-combo { color: var(--green); font-size: 11px; margin-top: 2px; }
+
+    /* 통합 검색 & 도감 박스 */
+    .db-panel {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 11px;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+      flex: 1;
+      overflow: hidden;
+    }
+
+    .search-row {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 7px;
+      flex-shrink: 0;
+    }
+    .search-wrap { position: relative; flex: 1; }
+    .search-wrap input {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      padding: 7px 54px 7px 10px;
+      border-radius: 7px;
+      font-size: 12.5px;
       outline: none;
     }
-    .search-box input:focus { border-color: var(--gold); width: 240px; }
-    .search-box kbd {
+    .search-wrap input:focus { border-color: var(--gold); }
+    .search-clear {
       position: absolute;
-      right: 8px;
-      font-size: 0.68rem;
+      right: 28px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      font-size: 12px;
+      cursor: pointer;
+      display: none;
+      padding: 2px 5px;
+    }
+    .search-clear.show { display: block; }
+    .search-kbd {
+      position: absolute;
+      right: 7px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 10px;
       color: var(--muted);
       border: 1px solid var(--border);
       padding: 1px 5px;
@@ -136,800 +505,727 @@
       pointer-events: none;
     }
 
-    /* 1초 영웅 퀵 스위처 스트립 */
-    .hero-strip-wrap {
-      background: rgba(16, 23, 38, 0.82);
-      border-bottom: 1px solid var(--border);
-    }
-    .hero-strip {
-      max-width: var(--max-w);
-      margin: 0 auto;
-      padding: 8px 16px;
+    .db-tabs {
       display: flex;
-      gap: 6px;
-      overflow-x: auto;
-      scrollbar-width: thin;
-    }
-    .hero-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: var(--card);
-      border: 1px solid var(--border);
-      color: var(--sub);
-      padding: 5px 11px;
-      border-radius: 999px;
-      font-size: 0.8rem;
-      font-weight: 700;
-      cursor: pointer;
-      white-space: nowrap;
-      flex-shrink: 0;
-      transition: all 0.14s;
-    }
-    .hero-pill .dot {
-      width: 8px; height: 8px;
-      border-radius: 50%;
-      background: var(--hc, var(--gold));
-    }
-    .hero-pill .json-tag {
-      font-size: 0.64rem;
-      padding: 1px 5px;
-      border-radius: 4px;
-      background: rgba(74, 222, 128, 0.16);
-      color: var(--green);
-    }
-    .hero-pill:hover { color: var(--text); border-color: rgba(255,255,255,0.28); }
-    .hero-pill.active {
-      background: rgba(245, 158, 11, 0.16);
-      border-color: var(--gold);
-      color: var(--text);
-      box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.35);
-    }
-
-    /* 메인 컨테이너 */
-    .wrap {
-      max-width: var(--max-w);
-      margin: 16px auto 52px;
-      padding: 0 16px;
-    }
-    .view { display: none; }
-    .view.active { display: block; }
-
-    /* 영웅 헤더 & 빌드 프리셋 바 */
-    .hero-hud {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 16px 18px;
-      margin-bottom: 14px;
-    }
-    .hud-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
+      gap: 4px;
+      margin-bottom: 6px;
       flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 12px;
+      flex-shrink: 0;
     }
-    .hud-id { display: flex; align-items: center; gap: 12px; }
-    .hud-avatar {
-      width: 50px; height: 50px;
-      border-radius: 12px;
-      border: 2px solid var(--hc, var(--gold));
+    .db-tab {
       background: var(--bg);
-      display: grid;
-      place-items: center;
-      font-weight: 900;
-      font-size: 1.05rem;
-      color: var(--hc, var(--gold));
-      flex-shrink: 0;
-    }
-    .hud-title h1 { font-size: 1.35rem; font-weight: 900; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-    .hud-title .en { font-size: 0.85rem; color: var(--sub); font-weight: 600; }
-    .hud-title p { font-size: 0.82rem; color: var(--sub); margin-top: 2px; }
-
-    .stat-chips { display: flex; gap: 6px; flex-wrap: wrap; }
-    .stat-chip {
-      font-size: 0.74rem;
-      font-weight: 700;
-      background: rgba(8, 12, 20, 0.75);
       border: 1px solid var(--border);
+      color: var(--sub);
       padding: 4px 9px;
-      border-radius: 7px;
-      color: #e2e8f0;
-    }
-
-    /* 빌드 프리셋 불켜기 컨트롤 바 */
-    .preset-bar {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-      padding-top: 12px;
-      border-top: 1px solid var(--border);
-    }
-    .preset-label {
-      font-size: 0.78rem;
-      font-weight: 800;
-      color: var(--gold);
-      margin-right: 4px;
-    }
-    .preset-btn {
-      background: var(--card);
-      color: var(--sub);
-      border: 1px solid var(--border);
-      padding: 6px 12px;
-      border-radius: 8px;
-      font-size: 0.8rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: all 0.14s;
-    }
-    .preset-btn:hover { color: var(--text); border-color: rgba(255,255,255,0.3); }
-    .preset-btn.active {
-      background: rgba(245, 158, 11, 0.2);
-      border-color: var(--gold);
-      color: #fde68a;
-      box-shadow: 0 0 12px rgba(245, 158, 11, 0.25);
-    }
-
-    /* 선택된 빌드 1줄 요약 리본 */
-    .preset-ribbon {
-      display: none;
-      margin-top: 10px;
-      padding: 10px 13px;
-      border-radius: 10px;
-      background: linear-gradient(90deg, rgba(245, 158, 11, 0.13), rgba(56, 189, 248, 0.08));
-      border: 1px solid rgba(245, 158, 11, 0.35);
-      font-size: 0.81rem;
-      color: #f1f5f9;
-      gap: 14px;
-      flex-wrap: wrap;
-      align-items: center;
-    }
-    .preset-ribbon.show { display: flex; }
-    .preset-ribbon strong { color: #fbbf24; }
-    .legend {
-      margin-left: auto;
-      display: flex;
-      gap: 10px;
-      font-size: 0.74rem;
-      font-weight: 700;
-    }
-    .lg-core { color: #fbbf24; }
-    .lg-sub { color: #38bdf8; }
-
-    /* 서브 탭 (시야 깔끔 분리) */
-    .sub-tabs {
-      display: flex;
-      gap: 6px;
-      margin-bottom: 12px;
-      flex-wrap: wrap;
-    }
-    .sub-tab {
-      background: var(--panel);
-      color: var(--sub);
-      border: 1px solid var(--border);
-      padding: 7px 14px;
-      border-radius: 9px;
-      font-size: 0.82rem;
+      border-radius: 6px;
+      font-size: 11.5px;
       font-weight: 700;
       cursor: pointer;
     }
-    .sub-tab.active {
-      background: var(--card);
-      color: var(--text);
-      border-color: var(--cyan);
-    }
+    .db-tab.active { background: var(--gold); color: #080b12; border-color: var(--gold); }
 
-    /* 완벽 고정 3칼럼 x (2x3) 각성 보드 */
-    .asc-board-3col {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 12px;
-    }
-    .asc-col {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 13px;
-      padding: 11px;
-      border-top: 3px solid var(--col-color, var(--gold));
-    }
-    .asc-col-head {
+    .sub-filter {
       display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 9px;
-      padding-bottom: 7px;
-      border-bottom: 1px solid var(--border);
-    }
-    .asc-col-title { font-size: 0.95rem; font-weight: 900; color: var(--col-color, var(--gold)); }
-    .asc-col-sub { font-size: 0.72rem; color: var(--muted); }
-
-    .asc-2x3 {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 8px;
-    }
-    .asc-cell {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 9px;
-      cursor: pointer;
-      min-height: 92px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 6px;
-      transition: transform 0.12s, border-color 0.14s, box-shadow 0.14s, opacity 0.14s;
-      position: relative;
-    }
-    .asc-cell:hover {
-      background: var(--hover);
-      border-color: rgba(255, 255, 255, 0.32);
-    }
-    .asc-cell.selected {
-      outline: 2px solid #f8fafc;
-      outline-offset: 1px;
-    }
-
-    /* 프리셋 불 켜기 상태 */
-    .asc-board-3col.has-preset .asc-cell:not(.lit-core):not(.lit-sub) {
-      opacity: 0.38;
-    }
-    .asc-cell.lit-core, .blessing-card.lit-core {
-      opacity: 1 !important;
-      border-color: #fbbf24;
-      background: rgba(245, 158, 11, 0.16);
-      box-shadow: 0 0 0 1px rgba(251, 191, 36, 0.55), 0 0 16px rgba(245, 158, 11, 0.28);
-    }
-    .asc-cell.lit-sub, .blessing-card.lit-sub {
-      opacity: 1 !important;
-      border-color: #38bdf8;
-      background: rgba(56, 189, 248, 0.13);
-      box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.45);
-    }
-
-    .cell-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 4px; }
-    .cell-name { font-size: 0.84rem; font-weight: 800; line-height: 1.25; }
-    .cell-tag {
-      font-size: 0.64rem;
-      font-weight: 900;
-      padding: 1px 5px;
-      border-radius: 4px;
+      gap: 4px;
+      flex-wrap: wrap;
+      margin-bottom: 7px;
       flex-shrink: 0;
     }
-    .tag-core { background: #fbbf24; color: #080c14; }
-    .tag-sub { background: #38bdf8; color: #080c14; }
-
-    .cell-sum {
-      font-size: 0.74rem;
-      color: #cbd5e1;
-      line-height: 1.35;
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }
-
-    /* 2x3 배열을 절대 안 깨트리는 하단 상세 인스펙터 바 */
-    .inspector {
-      margin-top: 12px;
-      background: var(--panel);
-      border: 1px solid rgba(56, 189, 248, 0.35);
-      border-radius: 12px;
-      padding: 13px 16px;
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 14px;
-      flex-wrap: wrap;
-    }
-    .inspector-main { flex: 1; min-width: 260px; }
-    .inspector-title { font-size: 0.96rem; font-weight: 900; color: var(--cyan); margin-bottom: 4px; }
-    .inspector-kr { font-size: 0.86rem; color: var(--text); }
-    .inspector-en { font-size: 0.75rem; color: var(--muted); margin-top: 4px; }
-
-    /* 공통 카드 그리드 */
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
-    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
-
-    .box {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px;
-    }
-    .box h3 { font-size: 0.95rem; font-weight: 800; margin-bottom: 8px; display: flex; align-items: center; gap: 7px; }
-    .box p, .box li { font-size: 0.83rem; color: #cbd5e1; }
-    .box ul { padding-left: 17px; display: flex; flex-direction: column; gap: 5px; }
-
-    .blessing-card {
+    .sf-btn {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 11px;
-      padding: 12px;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-    .blessing-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-    .cost-pill {
-      font-size: 0.72rem;
-      font-weight: 800;
-      color: var(--gold);
-      background: rgba(245, 158, 11, 0.14);
-      padding: 2px 7px;
-      border-radius: 6px;
-    }
-
-    /* 티어 뱃지 */
-    .tier {
-      font-size: 0.7rem;
-      font-weight: 900;
+      color: var(--sub);
       padding: 2px 7px;
       border-radius: 5px;
-    }
-    .tier-S { background: rgba(245, 158, 11, 0.2); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.4); }
-    .tier-A { background: rgba(56, 189, 248, 0.18); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.35); }
-    .tier-B { background: rgba(148, 163, 184, 0.18); color: #cbd5e1; border: 1px solid rgba(148, 163, 184, 0.3); }
-
-    .pill-row { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
-    .pill {
-      font-size: 0.74rem;
-      font-weight: 700;
-      background: rgba(8, 12, 20, 0.75);
-      border: 1px solid var(--border);
-      padding: 3px 8px;
-      border-radius: 6px;
-      color: #e2e8f0;
-    }
-
-    .section-title {
-      font-size: 1.08rem;
-      font-weight: 900;
-      margin: 18px 0 10px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .section-title:first-child { margin-top: 0; }
-
-    .quick-filter {
-      display: flex;
-      gap: 6px;
-      flex-wrap: wrap;
-      margin-bottom: 12px;
-    }
-    .qf-btn {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      color: var(--sub);
-      padding: 5px 11px;
-      border-radius: 7px;
-      font-size: 0.78rem;
-      font-weight: 700;
+      font-size: 11px;
+      font-weight: 600;
       cursor: pointer;
     }
-    .qf-btn.active { background: var(--cyan); color: #080c14; border-color: var(--cyan); }
+    .sf-btn.active { background: var(--cyan); color: #080b12; border-color: var(--cyan); font-weight: 800; }
 
-    @media (max-width: 1024px) {
-      .asc-board-3col { grid-template-columns: 1fr; }
+    .db-list {
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding-right: 3px;
+      flex: 1;
     }
-    @media (max-width: 680px) {
-      .search-box input { width: 145px; }
-      .asc-2x3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .db-list::-webkit-scrollbar { width: 5px; }
+    .db-list::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.25); border-radius: 4px; }
+
+    .db-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 8px 10px;
+      cursor: pointer;
+    }
+    .db-card:hover { border-color: var(--border-strong); background: var(--card-hover); }
+    .db-card.highlight { border-color: var(--gold); box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.45); }
+
+    .db-card-head {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 3px;
+    }
+    .db-card-name { font-size: 12.5px; font-weight: 800; }
+    .db-card-en { font-size: 10.5px; color: var(--muted); }
+
+    .badge {
+      font-size: 10px;
+      font-weight: 800;
+      padding: 1px 5px;
+      border-radius: 4px;
+    }
+    .b-S { background: rgba(245, 158, 11, 0.22); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.4); }
+    .b-A { background: rgba(56, 189, 248, 0.18); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.35); }
+    .b-normal { background: rgba(45, 212, 191, 0.14); color: #5eead4; }
+    .b-rare { background: rgba(192, 132, 252, 0.16); color: #d8b4fe; }
+    .b-legend { background: rgba(251, 146, 60, 0.18); color: #fdba74; }
+    .b-cursed { background: rgba(248, 113, 113, 0.18); color: #fca5a5; }
+    .b-cat { background: rgba(148, 163, 184, 0.15); color: #cbd5e1; margin-left: auto; }
+
+    .db-desc { font-size: 11.5px; color: #cbd5e1; line-height: 1.4; }
+    .db-extra {
+      margin-top: 5px;
+      padding-top: 5px;
+      border-top: 1px dashed rgba(148, 163, 184, 0.18);
+      font-size: 11px;
+      color: var(--sub);
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .db-extra .enh { color: #fde68a; }
+    .db-extra .mon { color: #fca5a5; }
+    .db-extra .exc { color: #7dd3fc; }
+    .stat-mini { display: flex; flex-wrap: wrap; gap: 5px; font-size: 10.5px; color: #94a3b8; margin-top: 3px; }
+    .stat-mini span { background: var(--bg); padding: 1px 5px; border-radius: 4px; }
+
+    /* 비-JSON 영웅용 간편 빌드 카드 */
+    .quick-builds {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 8px;
+    }
+    .qb-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 11px;
+    }
+    .qb-card.lit-core { border-color: var(--gold); background: rgba(245, 158, 11, 0.1); }
+    .qb-card h4 { font-size: 13px; font-weight: 800; margin-bottom: 4px; }
+    .qb-card p { font-size: 12px; color: #cbd5e1; margin-bottom: 6px; }
+
+    @media (max-width: 1180px) {
+      .workspace { grid-template-columns: 1fr; }
+      .right-pane { position: static; max-height: none; }
+      .db-list { max-height: 520px; }
+    }
+    @media (max-width: 760px) {
+      .asc-3col, .loadout-3col, .fusion-line { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
 
-  <!-- 상단 고정 내비게이션 -->
+  <!-- 상단 1줄: 브랜드 + 전 영웅 16명 스위처 + 데이터 로드 상태 -->
   <header class="topbar">
-    <div class="topbar-inner">
+    <div class="topbar-row">
       <div class="brand">
-        <div class="brand-icon">GF</div>
+        <div class="brand-mark">GF</div>
         <span>GFR.GG</span>
-        <span class="brand-badge">실전 인게임 HUD</span>
       </div>
-
-      <nav class="main-tabs" id="mainTabs">
-        <button class="main-tab active" data-view="hero">🎯 영웅 · 각성 보드</button>
-        <button class="main-tab" data-view="gear">⚔️ 쌍자 · 원소 · 무기/스크롤</button>
-        <button class="main-tab" data-view="mode">🗺️ 막별 공략 · 난이도 · 모드</button>
-      </nav>
-
-      <div class="search-box">
-        <input id="globalSearch" type="text" placeholder="영웅·각성·쌍자·스크롤 검색..." autocomplete="off" />
-        <kbd>/</kbd>
-      </div>
-    </div>
-
-    <!-- 1초 영웅 퀵 스위처 (전 영웅 16명) -->
-    <div class="hero-strip-wrap">
       <div class="hero-strip" id="heroStrip"></div>
+      <div class="db-status" id="dbStatus">데이터 로딩중...</div>
     </div>
   </header>
 
-  <main class="wrap">
-    <!-- VIEW 1: 영웅 & 3x(2x3) 각성 보드 -->
-    <section class="view active" id="view-hero">
-      <div class="hero-hud" id="heroHud"></div>
+  <!-- 한 화면 2분할 대시보드 -->
+  <main class="workspace">
 
-      <div class="sub-tabs" id="heroSubTabs">
-        <button class="sub-tab active" data-sub="asc">✨ 각성 3×(2×3) & 빌드 하이라이트</button>
-        <button class="sub-tab" data-sub="blessing">🔮 윤회 축복 & 실전 운용</button>
-        <button class="sub-tab" data-sub="kit">🔫 추천 무기 · 쌍자 · 스크롤</button>
-      </div>
+    <!-- 왼쪽: 영웅 각성 + 윤회 축복 + 추천 로드아웃 (항상 전부 표시) -->
+    <section class="left-pane">
+      <div class="box" id="heroHud"></div>
 
-      <div id="sub-asc">
-        <div class="asc-board-3col" id="ascBoard"></div>
+      <div class="box">
+        <div class="sec-head">
+          <span class="sec-title" id="ascSecTitle">각성 트리 (3열 × 2×3)</span>
+          <span class="sec-hint">좌클릭: 상세 보기 · 우클릭: 인게임 레벨 체크 (Lv.1~3)</span>
+        </div>
+        <div class="asc-3col" id="ascBoard"></div>
         <div class="inspector" id="ascInspector">
-          <div class="inspector-main">
-            <div class="inspector-title">각성 슬롯을 클릭하면 여기에 상세 설명이 고정 표시됩니다 (2×3 배열 유지)</div>
-            <div class="inspector-kr">상단의 빌드 프리셋 버튼을 누르면 필수(황금)·추천(청록) 각성에 바로 불이 켜집니다.</div>
-          </div>
+          <div class="inspector-title">각성 또는 축복을 클릭하면 전체 설명이 여기에 고정 표시됩니다</div>
+          <div class="inspector-body">위 빌드 프리셋을 고르면 필수(황금)·추천(청록) 각성과 윤회 축복에 바로 불이 켜집니다.</div>
         </div>
       </div>
 
-      <div id="sub-blessing" style="display:none;">
-        <div class="section-title">🔮 고유 윤회 축복 (Reincarnation)</div>
-        <div class="grid-2" id="blessingGrid"></div>
-        <div class="section-title">🧭 실전 운용 & 장단점 요약</div>
-        <div class="grid-2" id="playstyleGrid"></div>
+      <div class="box">
+        <div class="sec-head">
+          <span class="sec-title">고유 윤회 축복</span>
+          <span class="sec-hint">선택한 빌드와 맞는 축복이 황금 테두리로 표시됩니다</span>
+        </div>
+        <div class="blessing-strip" id="blessingStrip"></div>
       </div>
 
-      <div id="sub-kit" style="display:none;">
-        <div class="grid-3" id="heroKitGrid"></div>
+      <div class="box">
+        <div class="sec-head">
+          <span class="sec-title">추천 세팅 (무기 · 쌍자 · 스크롤 · 운용)</span>
+          <span class="sec-hint">무기·스크롤 이름을 누르면 오른쪽 도감에서 상세 효과가 바로 열립니다</span>
+        </div>
+        <div class="loadout-3col" id="loadoutGrid"></div>
       </div>
     </section>
 
-    <!-- VIEW 2: 쌍자 각인 · 원소 융합 · 무기 · 스크롤 -->
-    <section class="view" id="view-gear">
-      <div class="section-title">🧪 3대 원소 융합 치트시트 (Elemental Fusion)</div>
-      <div class="grid-3" id="fusionGrid"></div>
-
-      <div class="section-title">♊ 7대 쌍자 각인 (Gemini · +5 강화부터 등장 / 양손 동일 각인 필수)</div>
-      <div class="grid-2" id="geminiGrid"></div>
-
-      <div class="section-title">📜 0티어 핵심 오컬트 스크롤</div>
-      <div class="quick-filter" id="scrollFilter">
-        <button class="qf-btn active" data-tag="all">전체</button>
-        <button class="qf-btn" data-tag="탄약">탄약/연사</button>
-        <button class="qf-btn" data-tag="원소">원소</button>
-        <button class="qf-btn" data-tag="생존">생존</button>
-        <button class="qf-btn" data-tag="스킬">스킬</button>
-        <button class="qf-btn" data-tag="치명">치명/딜</button>
+    <!-- 오른쪽: 원소융합/쌍자 치트시트 + 무기·스크롤 실시간 검색/티어표 (상시 고정) -->
+    <aside class="right-pane">
+      <div class="cheat-bar">
+        <div class="fusion-line" id="fusionLine"></div>
+        <div class="gemini-strip" id="geminiStrip"></div>
+        <div class="gemini-detail" id="geminiDetail">쌍자 각인을 누르면 조합 공식과 활용 팁이 표시됩니다 (+5 강화부터 등장).</div>
       </div>
-      <div class="grid-2" id="scrollGrid"></div>
 
-      <div class="section-title">🔫 메타 대표 무기 & 쌍자 궁합</div>
-      <div class="grid-2" id="weaponGrid"></div>
-    </section>
+      <div class="db-panel">
+        <div class="search-row">
+          <div class="search-wrap">
+            <input id="dbSearch" type="text" placeholder="무기·스크롤·효과 통합 검색 (예: 불굴, 썬더, 탄약, 치명타)" autocomplete="off" />
+            <button type="button" class="search-clear" id="searchClear" title="지우기">✕</button>
+            <span class="search-kbd">/</span>
+          </div>
+        </div>
 
-    <!-- VIEW 3: 막별 공략 · 난이도 · 영계의 꿈 · 특수 모드 -->
-    <section class="view" id="view-mode">
-      <div class="section-title">🗺️ 스테이지(1막 ~ 5막) 진행 체크포인트</div>
-      <div class="grid-3" id="stageGrid"></div>
+        <div class="db-tabs" id="dbTabs">
+          <button class="db-tab active" data-tab="tier">S/A 티어표</button>
+          <button class="db-tab" data-tab="weapons">무기 <span id="cntW"></span></button>
+          <button class="db-tab" data-tab="scrolls">스크롤 <span id="cntS"></span></button>
+          <button class="db-tab" data-tab="modes">막별·모드</button>
+        </div>
 
-      <div class="section-title">🔥 난이도 · 영계의 꿈(윤회 옵션) · 특수 모드 가이드</div>
-      <div class="grid-2" id="modeGrid"></div>
-    </section>
+        <div class="sub-filter" id="subFilter"></div>
+        <div class="db-list" id="dbList"></div>
+      </div>
+    </aside>
+
   </main>
 
   <script>
     // =========================================================
-    // 1. 전 영웅 16명 마스터 DB (JSON 있으면 자동 연동 + 없어도 실전 공략 즉시 제공)
+    // 1. 유틸리티
+    // =========================================================
+    const $ = id => document.getElementById(id);
+    function esc(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    // =========================================================
+    // 2. 무기·스크롤 실전 티어표 매핑 (weapons.json / scrolls-*.json ID 연동)
+    // =========================================================
+    const WEAPON_TIER = {
+      "thunderclap-gloves": { tier: "S", pair: "속성 공유 / 포자" },
+      "laser-gloves": { tier: "S", pair: "속성 공유 / 포자" },
+      "rainbow": { tier: "S", pair: "포자 (자동 조준)" },
+      "demonlore": { tier: "S", pair: "탄창 공유 + 고급 탄약고" },
+      "angelic-aura": { tier: "S", pair: "포자 / 치명타 공유" },
+      "argus": { tier: "S", pair: "포자 보조 / 치명타 공유" },
+      "hell": { tier: "S", pair: "포자 보조 / 근접 폭딜" },
+      "wild-hunt": { tier: "S", pair: "포자 보조 / 근접 폭딜" },
+      "porcupine": { tier: "S", pair: "포자 보조 (다탄환)" },
+      "strike-wing": { tier: "S", pair: "치명타 배율 공유 (5x)" },
+      "lightning-ksana": { tier: "S", pair: "치명타 배율 공유 (4.5x)" },
+      "flowing-light": { tier: "S", pair: "속성 공유 보조 (확률↑)" },
+      "fire-tower": { tier: "S", pair: "속성 공유 보조 (화염)" },
+      "crimson-firescale": { tier: "A", pair: "속성 공유 / 화염 빌드" },
+      "dual-fang": { tier: "A", pair: "자체 폭발 융합" },
+      "scalpel": { tier: "A", pair: "치명타 공유 / 포자" },
+      "talisman": { tier: "A", pair: "3속성 전환 / 오브 연계" },
+      "icy-spear": { tier: "A", pair: "치명타 공유 / 단발" },
+      "cloud-weaver": { tier: "A", pair: "자동 유도 / 치명타 공유" },
+      "illusion": { tier: "A", pair: "포자 / 탄창 공유" },
+      "wheel-saw": { tier: "A", pair: "근접 샷건" },
+      "goshawk": { tier: "A", pair: "치명타 배율 공유" },
+      "woodpecker": { tier: "A", pair: "치명타 배율 공유" },
+      "bloody-drill": { tier: "A", pair: "치명타 배율 공유" },
+      "brick": { tier: "A", pair: "치명타 배율 공유" },
+      "tiger-cannon": { tier: "A", pair: "다중 폭발 (폭발 범위)" },
+      "bone-dragon": { tier: "A", pair: "다중 폭발 / 몹몰이" },
+      "thunder-storm": { tier: "A", pair: "다중 폭발 / 감전" },
+      "fire-dragon": { tier: "A", pair: "화염 / 속성 공유" },
+      "radioactive-gauntlet": { tier: "A", pair: "부식 / 포자" },
+      "poisonous-ghost": { tier: "A", pair: "속성 공유 보조 (산성)" }
+    };
+
+    const SCROLL_TIER = {
+      "advanced-depot": "S",
+      "paranormality": "S",
+      "flesh-and-bones": "S",
+      "spirit-feline": "S",
+      "dual-edge": "S",
+      "elemental-power": "S",
+      "elemental-magazine": "S",
+      "elemental-weave": "S",
+      "merciless-combo": "S",
+      "merciless-strike": "S",
+      "hawkeye-sight": "S",
+      "fish-or-bear-paw": "S",
+      "spirit-bible": "S",
+      "evil-devouring-sword": "S",
+      "evil-banishing-talisman": "S",
+      "extravagant-consumption": "S",
+      "enhancement-lover": "S",
+      "lightless-shield": "S",
+      "giant-slayer": "S",
+      "final-judgment": "S",
+      "magic-watch": "S",
+      "double-exhilaration": "S",
+      "windrider": "S",
+      "propulsion-device": "A",
+      "advanced-joggers": "A",
+      "bluff": "A",
+      "on-the-house": "A",
+      "deft-hands": "A",
+      "skateboarder": "A",
+      "fast-loader": "A",
+      "against-the-flow": "A",
+      "bloody-ammo": "A",
+      "coin-shot": "A",
+      "elemental-convergence": "A",
+      "elemental-relic": "A",
+      "magnetic-coil": "A",
+      "blazing-hoop": "A",
+      "realm-of-corrosion": "A",
+      "phantom-skin": "A",
+      "gold-medal": "A",
+      "silver-medal": "A",
+      "abundant-vitality": "A",
+      "overwhelming-shield": "A",
+      "flowing-time": "A",
+      "energy-storage": "A",
+      "ancient-timer": "A",
+      "surprise-bonus": "A",
+      "terrific-crossfire": "A",
+      "untold-effort": "A",
+      "capacity-overdraft": "A",
+      "take-it-all": "A",
+      "greedy-choice": "A",
+      "blessing-in-disguise": "A",
+      "masterful-craftsmanship": "A",
+      "curse-away": "A",
+      "ostrich-rider": "A",
+      "flowing-wind": "A",
+      "speedy-traveler": "A",
+      "elite-assassin": "A",
+      "sanguine-relic": "A",
+      "lifesaver": "A"
+    };
+
+    // =========================================================
+    // 3. 전 영웅 16명 (인게임 명칭 통일 + weapons/scrolls ID 직결)
     // =========================================================
     const HEROES = [
       {
-        id: "crown-prince", nameKr: "프린스 (태자)", nameEn: "Crown Prince", type: "기본", color: "#4ade80", hasJson: true,
-        role: "원소 융합 · 확정 부식 · 광역 속박 CC",
+        id: "crown-prince", nameKr: "프린스", nameEn: "Crown Prince", type: "기본", color: "#4ade80", hasJson: true,
+        role: "원소 융합 · 확정 부식 · 광역 속박",
         stats: ["체력 65~90", "실드 65~120", "이속 5.0"],
         presets: [
           {
-            id: "fusion", label: "🔥 원소 융합 (만능 1티어)",
+            id: "fusion", label: "원소 융합",
             core: ["Pyrodominance", "Acidominance", "Elemental Rage", "Hex Smoke"],
             sub: ["Wildfire", "Electrodominance", "Elemental Shield"],
             blessings: ["Elemental Maestro", "Smogbound Zone"],
             summary: "연막탄(부식) + 화염/전기 무기로 폭발·독기 동시 폭딜",
-            gear: "썬더/레이저 건틀릿 + 근접 속성무기 (속성 공유 쌍자)"
+            gemini: "1순위: 속성 공유 / 2순위: 포자"
           },
           {
-            id: "smoke", label: "☠️ 극독 연막탄 (Q 몰빵)",
+            id: "smoke", label: "극독 연막탄 (Q)",
             core: ["Toxic Smoke", "Smoke Genius", "Acidominance", "Hex Smoke"],
             sub: ["Backpack Expansion", "Acidic Explosion", "Elemental Rage"],
             blessings: ["Smogbound Zone", "Elemental Maestro"],
-            summary: "극독 연무+연기 마스터+자욱한 연막으로 연막탄 딜 220배 증폭",
-            gear: "치명타 잘 터지는 연사 무기 (산성 지배 3렙 자동 연막) + 영혼의 광기"
+            summary: "극독 연무 + 연기 마스터 + 자욱한 연막으로 연막탄 지속딜 극대화",
+            gemini: "치명타 연사 무기(산성 지배 3렙 자동 연막) + 포자/속성 공유"
           },
           {
-            id: "orb", label: "🔮 무한 속박 오브 (E 몰빵)",
+            id: "orb", label: "무한 오브 (E)",
             core: ["Energy Bolt", "Chained Duration", "Blinding Sphere", "Power Source"],
             sub: ["Energy Echo", "Advanced Shield", "Hex Smoke"],
             blessings: ["Splinter Orb", "Elemental Orb"],
-            summary: "분열 마법구슬 3발 난사로 쿨타임 초기화 + 광역 무한 속박 폭딜",
-            gear: "율령(속성 전환) 또는 화염/전기 무기 + 스킬 쿨감 스크롤"
+            summary: "분열 마법구슬 3발 난사로 쿨타임 초기화 + 광역 속박 폭딜",
+            gemini: "율령(속성 전환) 또는 화염·전기 무기 + 스킬 쿨감"
           }
         ],
         kit: {
-          weapons: ["썬더/레이저 건틀릿 (무반동 원소 셔틀)", "플로잉 라이트/무너지는 신선 (속성확률 50% 공유용)", "데몬 로어 / 불꽃 비늘 (솔플 보스전 화력)"],
-          gemini: ["1순위: 속성 공유 (화염+전기+연막 부식으로 3융합)", "2순위: 포자 (무지개/건틀릿 + 샷건)"],
-          scrolls: ["원소 탄창 · 정령의 구속 · 정령의 힘", "마그네틱 코일 · 화염 고리 · 산성 영역", "불굴의 육체 (실드 극대화)"]
-        },
-        playstyle: {
-          loop: "전투 시작 → 연막탄으로 부식+공깎(저주의 안개) 깔기 → 화염/전기 무기 사격(폭발/독기) → 위협 엘리트 에너지 오브 속박",
-          caution: "이속이 느리고 공중 보스(비룡/UFO)·해상 보스(규룡)는 연막탄 착탄이 어려우니 보스용 사격 무기를 반드시 챙기세요."
+          weapons: ["썬더 건틀릿", "레이저 건틀릿", "레인보우", "무너지는 신선", "플로잉 라이트", "불꽃 비늘", "율령"],
+          gemini: "1순위 속성 공유(화염+전기+연막 부식으로 3융합) · 2순위 포자",
+          scrolls: ["정령의 힘", "정령의 구속", "원소 탄창", "속성 집중", "불굴의 육체", "두배의 환희", "전기 코일", "화염 고리"],
+          loop: "연막탄(부식+저주의 안개) 깔기 → 화염/전기 사격(폭발·독기) → 위협 엘리트 오브 속박. 공중/해상 보스는 연막탄 착탄이 어려워 사격 화력 필수."
         }
       },
       {
-        id: "ao-bai", nameKr: "아오 바이 (오백)", nameEn: "Ao Bai", type: "기본", color: "#f97316", hasJson: false,
+        id: "ao-bai", nameKr: "아오 바이", nameEn: "Ao Bai", type: "기본", color: "#f97316", hasJson: false,
         role: "쌍수 화력 · 폭발 특화 · 탄약 난사",
         stats: ["체력 100~125", "실드 40~65", "이속 5.0"],
         presets: [
-          { id: "exp", label: "💥 쌍수 폭발·수류탄", summary: "폭발 범위/피해 극대화 + 아토믹 폭탄 축복으로 방 클리어", gear: "폭발 무기/런처 + 다중 폭발 쌍자", coreNames: ["폭발 강화", "정밀 폭파", "폭발 광기", "이중 폭발"], blessingNames: ["아토믹 폭탄", "전투 정예"] },
-          { id: "dual", label: "🔫 무한 쌍수 연사", summary: "쌍수 유지시간 무한 연장 + 탄약 자동 수급 폭딜", gear: "연사 무기 2자루 + 탄창 공유/포자 쌍자", coreNames: ["지속 화력", "전투의 열기", "탄약 전문가", "럭키 탄약"], blessingNames: ["전투 정예", "무기 전문가"] }
+          { id: "exp", label: "쌍수 폭발·수류탄", summary: "폭발 범위·피해 극대화 + 아토믹 폭탄 축복", gemini: "다중 폭발 쌍자", coreNames: ["폭발 강화", "정밀 폭파", "폭발 광기", "이중 폭발"], blessingNames: ["아토믹 폭탄", "전투 정예"] },
+          { id: "dual", label: "무한 쌍수 연사", summary: "쌍수 유지시간 무한 연장 + 탄약 수급 폭딜", gemini: "포자 / 탄창 공유", coreNames: ["지속 화력", "전투의 열기", "탄약 전문가", "럭키 탄약"], blessingNames: ["전투 정예", "무기 전문가"] }
         ],
-        kit: { weapons: ["호랑이 대포 · 본 드래곤 · 정의(폭발)", "천사 · 데몬 로어 (쌍수 연사)"], gemini: ["다중 폭발 (폭발 빌드)", "포자 / 탄창 공유 (쌍수 연사)"], scrolls: ["고급 탄약고", "피 묻은 탄약", "이중 기쁨 (수류탄 빌드)"] },
-        playstyle: { loop: "쌍수(E) 활성화 후 탄약 소모·처치로 지속시간을 유지하며 폭발/연사 화력으로 압도.", caution: "초반에 쌍수가 끊기면 화력이 급감하므로 쿨감·지속 각성을 1~2막에 확보하세요." }
+        kit: {
+          weapons: ["타이거 캐넌", "본 드래곤", "저스티스", "엔젤릭 아우라", "데몬 로어"],
+          gemini: "다중 폭발(폭발 빌드) · 포자/탄창 공유(쌍수 연사)",
+          scrolls: ["고급 탄약고", "블러디 불렛", "두배의 환희", "제비 뽑기", "강인한 육체"],
+          loop: "쌍수(E) 유지가 핵심. 1~2막에 지속시간·쿨감 각성을 먼저 챙겨 딜 공백을 없애세요."
+        }
       },
       {
-        id: "qing-yan", nameKr: "세이엔 (청연)", nameEn: "Qing Yan", type: "기본", color: "#cbd5e1", hasJson: false,
-        role: "도약 돌진 브루저 · 갑옷 회복 · 근접 폭딜",
+        id: "qing-yan", nameKr: "세이엔", nameEn: "Qing Yan", type: "기본", color: "#cbd5e1", hasJson: false,
+        role: "도약 돌진 · 갑옷 회복 · 근접 폭딜",
         stats: ["체력 70~95", "갑옷 70~120", "이속 5.5"],
         presets: [
-          { id: "cleave", label: "⚔️ 참격(Q) 극딜", summary: "참격 처치 시 피해 무한 스택(이지 컴 이지 고)으로 원샷", gear: "근접/샷건 + 쿨감/Q 수급 스크롤", coreNames: ["쉬운 승리", "방어구 파괴", "강철 갑옷", "도약 회복"], blessingNames: ["신속한 참격", "무적의 도약"] },
-          { id: "leap", label: "🦅 도약 강타 + 샷건", summary: "도약 쿨 초기화로 무한 갑옷 회복하며 샷건 근접 사격", gear: "야생 사냥 / 아르고스 / 지옥 + 치명타 공유", coreNames: ["거대한 충격", "방어구 보강", "강화 사격", "승리의 돌진"], blessingNames: ["무적의 도약", "전투 본능"] }
+          { id: "cleave", label: "참격 (Q) 스택", summary: "참격 처치 시 피해 무한 스택으로 원샷", gemini: "치명타 배율 공유", coreNames: ["쉬운 승리", "방어구 파괴", "강철 갑옷", "도약 회복"], blessingNames: ["신속한 참격", "무적의 도약"] },
+          { id: "leap", label: "도약 + 근접 샷건", summary: "도약 쿨 초기화로 무한 갑옷 회복하며 영거리 사격", gemini: "치명타 공유 / 포자", coreNames: ["거대한 충격", "방어구 보강", "강화 사격", "승리의 돌진"], blessingNames: ["무적의 도약", "전투 본능"] }
         ],
-        kit: { weapons: ["야생 사냥 · 아르고스 · 지옥 (근접 샷건)", "근접 검류 (기동/처치 연계)"], gemini: ["치명타 배율 공유", "포자"], scrolls: ["근접 전투 · 깃털 신발", "영혼의 광기 (Q 무한)", "갑옷 회복·피감 스크롤"] },
-        playstyle: { loop: "도약(E)으로 적진 진입해 갑옷 즉시 회복 → 참격(Q) 또는 샷건 영거리 폭딜 → 다시 도약.", caution: "갑옷은 자동 회복이 안 되므로 도약 적중과 쿨 관리가 곧 생존입니다." }
+        kit: {
+          weapons: ["와일드 헌터", "청란", "지옥", "톱바퀴"],
+          gemini: "치명타 배율 공유 · 포자",
+          scrolls: ["불굴의 육체", "두배의 환희", "영혼 성서", "추진장치", "신의 걸음"],
+          loop: "갑옷은 자연 회복이 안 됩니다. 도약(E) 적중으로 갑옷을 채우며 참격(Q)·샷건을 연계하세요."
+        }
       },
       {
-        id: "lei-luo", nameKr: "레이 루오 (뇌락)", nameEn: "Lei Luo", type: "기본", color: "#38bdf8", hasJson: false,
-        role: "초장거리 저격 치명타 · 연쇄 번개 누커",
+        id: "lei-luo", nameKr: "레이 루오", nameEn: "Lei Luo", type: "기본", color: "#38bdf8", hasJson: false,
+        role: "초장거리 저격 · 연쇄 번개 누커",
         stats: ["체력 55~80", "실드 80~130", "이속 5.5"],
         presets: [
-          { id: "sniper", label: "🎯 저격 한방 (치명타)", summary: "치명타 배율 + 첫 발 1000%+ 증폭으로 엘리트/보스 원샷", gear: "스트라이크 윙 / 번개 찰나 / 피 묻은 드릴 + 치명타 공유", coreNames: ["마법의 번개", "치명적 전류", "심장 관통", "천둥 보호막"], blessingNames: ["졸업생", "번개 사자"] },
-          { id: "chain", label: "⚡ 연쇄 번개 (Q 스킬)", summary: "천둥 소환 + 연쇄 번개 자동 타격으로 화면 전체 감전 삭제", gear: "전기 무기 + 스킬 피해·행운 스크롤", coreNames: ["천둥 조작", "연쇄 전류", "고압 전류", "전압 급증"], blessingNames: ["천둥과 번개", "고압 전류"] }
+          { id: "sniper", label: "저격 한방", summary: "치명타 배율 + 첫 발 초고배율 증폭 원샷", gemini: "치명타 배율 공유", coreNames: ["마법의 번개", "치명적 전류", "심장 관통", "천둥 보호막"], blessingNames: ["졸업생", "번개 사자"] },
+          { id: "chain", label: "연쇄 번개 (Q)", summary: "천둥 소환 + 연쇄 번개 자동 타격으로 광역 삭제", gemini: "속성 공유 (부식+전기 독기)", coreNames: ["천둥 조작", "연쇄 전류", "고압 전류", "전압 급증"], blessingNames: ["천둥과 번개", "고압 전류"] }
         ],
-        kit: { weapons: ["스트라이크 윙 · 번개 찰나 · 고슈호크", "썬더 건틀릿 (감전/독기)"], gemini: ["치명타 배율 공유 (저격 종결)", "속성 공유 (부식+전기 독기)"], scrolls: ["날카로운 눈 · 매의 눈", "불굴의 육체", "원소/스킬 피해 스크롤"] },
-        playstyle: { loop: "천둥 소환(E) 켜고 약점 저격 한 방(또는 연쇄 번개 난사)으로 처치 시 E 지속시간 연장.", caution: "기본 체력이 매우 낮아 원거리 포지셔닝과 감전/실드 유지가 필수입니다." }
+        kit: {
+          weapons: ["스트라이크 윙", "뇌찰", "거대 석궁", "고스호크", "썬더 건틀릿"],
+          gemini: "치명타 배율 공유(저격) · 속성 공유(독기)",
+          scrolls: ["호크아이", "무자비한 일격", "불굴의 육체", "영혼 성서", "장거리 사격"],
+          loop: "천둥 소환(E) 켜고 약점 저격 또는 연쇄 번개 난사. 체력이 낮아 원거리 포지셔닝 필수."
+        }
       },
       {
-        id: "tao", nameKr: "피치 (도)", nameEn: "Tao", type: "기본", color: "#f472b6", hasJson: false,
-        role: "고속 연사 · 비검 난무 · 만개 표식 폭발",
+        id: "tao", nameKr: "피치", nameEn: "Tao", type: "기본", color: "#f472b6", hasJson: false,
+        role: "초고연사 · 비검 난무 · 만개 폭발",
         stats: ["체력 60~85", "실드 65~115", "이속 5.2"],
         presets: [
-          { id: "blossom", label: "🌸 만개(Q) 폭발", summary: "만개 표식 후 고속 연사로 꽃잎 폭파 → 연쇄 폭발", gear: "천사 / 스칼렛 / 무지개 + 포자 또는 치명타 공유", coreNames: ["꽃의 희생", "화려한 만개", "검의 단련", "공감"], blessingNames: ["만개 열정", "검의 영혼"] },
-          { id: "sword", label: "🗡️ 비검(E) 무한 난사", summary: "탄약 고속 소모로 비검 스택 풀충전 후 E 연사", gear: "초고연사 SMG/주입기 + 탄약 수급 스크롤", coreNames: ["검의 비", "비검 강화", "검기 폭발", "탄약 회복"], blessingNames: ["검의 영혼", "무한 검제"] }
+          { id: "blossom", label: "만개 (Q) 폭발", summary: "만개 표식 후 초고연사로 꽃잎 연쇄 폭발", gemini: "포자 / 치명타 공유", coreNames: ["꽃의 희생", "화려한 만개", "검의 단련", "공감"], blessingNames: ["만개 열정", "검의 영혼"] },
+          { id: "sword", label: "비검 (E) 난사", summary: "탄약 고속 소모로 비검 스택 충전 후 E 연사", gemini: "포자 / 탄창 공유", coreNames: ["검의 비", "비검 강화", "검기 폭발", "탄약 회복"], blessingNames: ["검의 영혼", "무한 검제"] }
         ],
-        kit: { weapons: ["천사(Angelic Aura) · 무지개 · 레이저 건틀릿", "데몬 로어 · 스칼렛"], gemini: ["포자 (초고연사 찰떡)", "치명타 배율 공유"], scrolls: ["고급 탄약고 (필수급)", "비검/스킬 딜 스크롤", "이동속도·실드 회복"] },
-        playstyle: { loop: "적에게 만개(Q) 뿌리기 → 초고연사 무기로 표식 터뜨리며 비검 스택 충전 → 비검(E) 발사.", caution: "연사력이 곧 딜이자 스택 수급이므로 저연사 무기는 피하세요." }
+        kit: {
+          weapons: ["엔젤릭 아우라", "레인보우", "레이저 건틀릿", "데몬 로어", "메스"],
+          gemini: "포자(초고연사 최강) · 치명타 배율 공유",
+          scrolls: ["고급 탄약고", "무자비한 콤보", "어장과 웅장", "날쌘 손놀림", "불굴의 육체"],
+          loop: "만개(Q) 뿌리고 초고연사 무기로 표식 폭파 + 비검(E) 발사. 저연사 무기는 비효율적."
+        }
       },
       {
         id: "qian-sui", nameKr: "천세", nameEn: "Qian Sui", type: "기본", color: "#2dd4bf", hasJson: false,
-        role: "전면 방패 무적 · 초고속 질주 펀치",
+        role: "전면 방패 무적 · 이속 비례 펀치",
         stats: ["체력 80~105", "실드 50~95", "이속 5.5"],
         presets: [
-          { id: "punch", label: "🥊 조수의 방패 펀치", summary: "방패 켜고 질주 스택 쌓아 펀치 한 방에 방 정리", gear: "이속 보너스 무기(근접/권총) + 이속 스크롤 몰빵", coreNames: ["파도 강타", "해일 펀치", "질주 가속", "허리케인"], blessingNames: ["파도의 주인", "폭풍 질주"] },
-          { id: "dash", label: "🌊 질주 박치기(Q)", summary: "Q 쿨 초기화로 맵을 휩쓰는 무한 돌진 빌드", gear: "스킬 피해 보조 무기 + 대시/Q 수급 스크롤", coreNames: ["거친 파도", "충격파", "신속 복귀", "바다 방벽"], blessingNames: ["폭풍 질주", "끝없는 파도"] }
+          { id: "punch", label: "방패 펀치", summary: "조수의 방패 켜고 질주 스택 쌓아 펀치 폭딜", gemini: "이속 보너스 무기 활용", coreNames: ["파도 강타", "해일 펀치", "질주 가속", "허리케인"], blessingNames: ["파도의 주인", "폭풍 질주"] },
+          { id: "dash", label: "질주 박치기 (Q)", summary: "Q 쿨 초기화로 맵을 휩쓰는 무한 돌진", gemini: "스킬 보조", coreNames: ["거친 파도", "충격파", "신속 복귀", "바다 방벽"], blessingNames: ["폭풍 질주", "끝없는 파도"] }
         ],
-        kit: { weapons: ["근접 무기 (이속 +20~30% 셔틀)", "산탄총 (방패 해제 시 폭딜)"], gemini: ["포자 / 치명타 공유 (무기 보조)"], scrolls: ["신속한 발걸음 · 깃털 신발 (이속=공격력)", "근접 피해 증가", "스킬 쿨감"] },
-        playstyle: { loop: "조수의 방패(E)로 정면 공격을 막으며 이동/대시로 스택 충전 → 펀치·질주로 적을 찍어 누름.", caution: "후방/장판 피해는 방패로 못 막으니 항상 적을 정면에 두고 기동하세요." }
+        kit: {
+          weapons: ["플로잉 라이트", "무너지는 신선", "와일드 헌터", "청란"],
+          gemini: "포자 · 치명타 배율 공유 (무기 보조)",
+          scrolls: ["타조 기사", "흐르는 바람", "발 빠른 여행자", "전략적 우세", "영혼 성서"],
+          loop: "조수의 방패(E)로 정면 공격을 막으며 이동속도를 극대화해 펀치·질주 화력을 끌어올리세요."
+        }
       },
       {
         id: "xing-zhe", nameKr: "행자", nameEn: "Xing Zhe", type: "DLC", color: "#f59e0b", hasJson: false,
         role: "무기 스냅샷 영혼 일격 · 무기 자동 강화",
         stats: ["체력 70~95", "실드 65~110", "이속 5.3"],
         presets: [
-          { id: "cudgel", label: "🐒 영혼 일격(Q) 원샷", summary: "주무기 깡공을 그대로 반영하는 광역 Q 타격 극대화", gear: "단발 깡공 최상위 무기(저격/런처/샷건) + 스킬 피해", coreNames: ["영혼 휩쓸기", "무기 진화", "치명 일격", "분신 타격"], blessingNames: ["대성 강림", "영혼 숙달"] },
-          { id: "essence", label: "✨ 정수 사슬(E) 무기딜", summary: "무기 강화 레벨 뻥튀기 + E 표식 추가타로 총기 폭딜", gear: "연사/다탄환 무기 + 치명타 공유", coreNames: ["정수 흡수", "무기 강화", "분신 사격", "영혼 보호"], blessingNames: ["정수 폭발", "무기 대가"] }
+          { id: "cudgel", label: "영혼 일격 (Q)", summary: "주무기 깡공 스냅샷으로 광역 원샷", gemini: "치명타 배율 공유", coreNames: ["영혼 휩쓸기", "무기 진화", "치명 일격", "분신 타격"], blessingNames: ["대성 강림", "영혼 숙달"] },
+          { id: "essence", label: "정수 사슬 (E)", summary: "무기 레벨 뻥튀기 + E 표식 추가타 폭딜", gemini: "포자 / 치명타 공유", coreNames: ["정수 흡수", "무기 강화", "분신 사격", "영혼 보호"], blessingNames: ["정수 폭발", "무기 대가"] }
         ],
-        kit: { weapons: ["아르고스 · 스트라이크 윙 · 호랑이 대포 (Q 스냅샷용)", "연사 무기 (E 빌드)"], gemini: ["치명타 배율 공유", "포자"], scrolls: ["스킬 피해 증가", "무기 기본 피해/행운 일격", "영혼의 광기"] },
-        playstyle: { loop: "정수 사슬(E)로 버프 획득 → 단발 깡공 높은 무기를 든 상태에서 영혼 일격(Q)으로 광역 삭제.", caution: "Q 피해는 현재 손에 든 무기의 기본 공격력과 각인에 직결됩니다." }
+        kit: {
+          weapons: ["청란", "스트라이크 윙", "타이거 캐넌", "벽돌", "고스호크"],
+          gemini: "치명타 배율 공유 · 포자",
+          scrolls: ["영혼 성서", "서프라이즈 보너스", "호크아이", "두배의 환희", "강화 애호가"],
+          loop: "정수 사슬(E) 버프 후 단발 깡공 최상위 무기를 든 상태에서 영혼 일격(Q)으로 광역 삭제."
+        }
       },
       {
         id: "li", nameKr: "리", nameEn: "Li", type: "DLC", color: "#ef4444", hasJson: false,
-        role: "화염 운석 · 영혼 불꽃 광역 소각 누커",
+        role: "화염 운석 · 영혼 불꽃 광역 소각",
         stats: ["체력 65~90", "실드 65~110", "이속 5.2"],
         presets: [
-          { id: "flame", label: "🔥 영혼 불꽃(E) 차지 폭격", summary: "에너지 풀충전 E 한 방으로 맵 전체 화염 소각", gear: "화염 무기 (연소 부여 → 에너지 고속 수급)", coreNames: ["격렬한 불길", "화염 충전", "불꽃 폭풍", "열기 확산"], blessingNames: ["불꽃 여우의 축복", "격노하는 화염"] },
-          { id: "meteor", label: "☄️ 화염 운석(Q) 난사", summary: "Q 운석 자동 낙하 + 연소 확산으로 편한 클리어", gear: "화염 연사 무기 + Q 소모/회복 스크롤", coreNames: ["유성우", "작열하는 불씨", "불꽃 춤", "에너지 순환"], blessingNames: ["화염 춤", "운석 폭풍"] }
+          { id: "flame", label: "영혼 불꽃 (E)", summary: "에너지 풀충전 E 한 방으로 광역 화염 소각", gemini: "속성 공유 (화염+부식)", coreNames: ["격렬한 불길", "화염 충전", "불꽃 폭풍", "열기 확산"], blessingNames: ["불꽃 여우의 축복", "격노하는 화염"] },
+          { id: "meteor", label: "화염 운석 (Q)", summary: "Q 운석 자동 낙하 + 연소 확산 클리어", gemini: "속성 공유", coreNames: ["유성우", "작열하는 불씨", "불꽃 춤", "에너지 순환"], blessingNames: ["화염 춤", "운석 폭풍"] }
         ],
-        kit: { weapons: ["불꽃 비늘 · 데몬 로어 · 화염 건틀릿", "부식 보조 무기 (폭발 융합)"], gemini: ["속성 공유 (화염+부식 폭발)", "치명타 배율 공유"], scrolls: ["원소/화염 피해 스크롤", "스킬 피해/쿨감", "이동속도 (에너지 회복 연계)"] },
-        playstyle: { loop: "화염 무기/운석(Q)으로 연소 부여해 에너지 고속 충전 → 풀차지 영혼 불꽃(E)으로 광역 삭제.", caution: "에너지가 바닥나면 딜 공백이 생기므로 연소 유지와 에너지 회복 각성이 1순위입니다." }
+        kit: {
+          weapons: ["불꽃 비늘", "파이어 드래곤", "데몬 로어", "짐새의 망령"],
+          gemini: "속성 공유(화염+부식 폭발) · 치명타 공유",
+          scrolls: ["정령의 힘", "화염 조각", "화염 고리", "영혼 성서", "마법 시계"],
+          loop: "화염 무기·운석(Q)으로 연소를 걸어 에너지를 채운 뒤 풀차지 영혼 불꽃(E) 방출."
+        }
       },
       {
-        id: "zi-xiao", nameKr: "아울 (자소)", nameEn: "Zi Xiao", type: "DLC", color: "#a855f7", hasJson: false,
-        role: "스크롤 등급 시너지 · 점성술 카드 폭격",
+        id: "zi-xiao", nameKr: "아울", nameEn: "Zi Xiao", type: "DLC", color: "#a855f7", hasJson: false,
+        role: "전설 스크롤 시너지 · 점성술 카드",
         stats: ["체력 60~85", "실드 75~120", "이속 5.2"],
         presets: [
-          { id: "cards", label: "🃏 점성술 카드(Q) 무한 폭격", summary: "전설 스크롤 비율을 높여 황금 카드 자동 난사", gear: "아무 연사 무기 + 전설 스크롤 대량 수집/리롤", coreNames: ["별빛 카드", "운명 조작", "황금 점성", "별자리 공명"], blessingNames: ["운명의 수레바퀴", "점성 대가"] },
-          { id: "starfall", label: "🌌 별빛 낙하(E) 극딜", summary: "E 시전 시 전설 슬롯 판정으로 초대형 별빛 폭격", gear: "스킬 피해 보조 + 스크롤 대량 수집", coreNames: ["유성 강림", "슬롯 고정", "별빛 증폭", "스크롤 가호"], blessingNames: ["별빛 폭풍", "운명의 수레바퀴"] }
+          { id: "cards", label: "점성술 카드 (Q)", summary: "전설 스크롤 비율을 높여 황금 카드 자동 난사", gemini: "생존/유틸 보조", coreNames: ["별빛 카드", "운명 조작", "황금 점성", "별자리 공명"], blessingNames: ["운명의 수레바퀴", "점성 대가"] },
+          { id: "starfall", label: "별빛 낙하 (E)", summary: "전설 슬롯 판정으로 초대형 별빛 폭격", gemini: "생존/포자 보조", coreNames: ["유성 강림", "슬롯 고정", "별빛 증폭", "스크롤 가호"], blessingNames: ["별빛 폭풍", "운명의 수레바퀴"] }
         ],
-        kit: { weapons: ["무기 의존도 매우 낮음 (생존/이속/유틸 무기 추천)"], gemini: ["생존·포자 보조"], scrolls: ["전설(황금) 스크롤 무조건 최우선 수집", "스크롤 리롤·상점 할인 스크롤", "저주 스크롤 변환/정화"] },
-        playstyle: { loop: "고유 기능으로 스크롤을 리롤해 전설 등급 비율 극대화 → 카드(Q)/별빛(E) 자동 폭격.", caution: "일반(흰색) 스크롤이 너무 많으면 슬롯 확률이 흐려지니 불필요한 일반 스크롤은 정리하세요." }
+        kit: {
+          weapons: ["레인보우", "썬더 건틀릿", "플로잉 라이트"],
+          gemini: "무기 의존도 낮음 (포자·생존 보조)",
+          scrolls: ["영혼 성서", "거부 불가", "탐욕적 선택", "화여운전", "안정적 공급"],
+          loop: "불필요한 일반 스크롤을 정리·리롤해 전설 비율을 높이고 카드(Q)·별빛(E)을 회전시키세요."
+        }
       },
       {
-        id: "nona", nameKr: "나인 (노나)", nameEn: "Nona", type: "DLC", color: "#fb923c", hasJson: false,
+        id: "nona", nameKr: "나인", nameEn: "Nona", type: "DLC", color: "#fb923c", hasJson: false,
         role: "철익 메카 소환 · 미사일 폭격 · 자가 부활",
         stats: ["체력 65~90", "실드 70~115", "이속 5.2"],
         presets: [
-          { id: "missile", label: "🚀 철익 화력(미사일) 폭격", summary: "철익 화력 모드 + E 투하로 화면 밖까지 유도 미사일", gear: "권총 (재장전으로 메카 쿨감/딜 강화)", coreNames: ["화력 지원", "미사일 탄막", "메카 낙하", "강화 장갑"], blessingNames: ["메카 크래시", "화력 집중"] },
-          { id: "pistol", label: "🔫 근접 탱킹 철익 + 권총 치명타", summary: "철익이 어그로 다 먹는 동안 권총 약점 극딜", gear: "고화력 권총 + 치명타 배율 공유", coreNames: ["권총 숙련", "약점 지원", "철익 방패", "고속 장전"], blessingNames: ["정밀 사격", "메카 크래시"] }
+          { id: "missile", label: "철익 화력 미사일", summary: "화력 모드 + E 투하로 유도 미사일 폭격", gemini: "치명타 공유 / 포자", coreNames: ["화력 지원", "미사일 탄막", "메카 낙하", "강화 장갑"], blessingNames: ["메카 크래시", "화력 집중"] },
+          { id: "pistol", label: "근접 탱킹 + 권총", summary: "철익이 어그로 탱킹하는 동안 권총 약점 극딜", gemini: "치명타 배율 공유", coreNames: ["권총 숙련", "약점 지원", "철익 방패", "고속 장전"], blessingNames: ["정밀 사격", "메카 크래시"] }
         ],
-        kit: { weapons: ["권총군 (재장전 시 메카 연계 발동)", "고배율 저격총 (치명타 공유 보조)"], gemini: ["치명타 배율 공유", "포자"], scrolls: ["스킬/폭발 피해 (미사일 빌드)", "재장전 속도·탄약", "생존(철익 자가부활로 안정성 최상)"] },
-        playstyle: { loop: "철익 소환 유지 → 화력 모드면 Q/E 미사일 폭격, 근접 모드면 철익 뒤에서 권총으로 안전하게 딜링.", caution: "쓰러져도 철익이 살려주므로 초보자 솔플 클리어 안정성이 최상급입니다." }
+        kit: {
+          weapons: ["플레임 불렛", "베놈 아우라", "클라우드 위버", "서리 창", "스트라이크 윙"],
+          gemini: "치명타 배율 공유 · 포자",
+          scrolls: ["영혼 성서", "신속 장전", "스케이트 보더", "전술 재장전", "불굴의 육체"],
+          loop: "철익 상시 유지 + 권총 재장전 연계. 쓰러져도 철익이 살려줘 솔플 안정성 최상."
+        }
       },
       {
         id: "lyn", nameKr: "린", nameEn: "Lyn", type: "DLC", color: "#67e8f9", hasJson: false,
-        role: "약점 노출 · 서리 표식 · 일정 체력 즉시 처형",
+        role: "약점 노출 · 서리 표식 · 즉시 처형",
         stats: ["체력 60~85", "실드 70~115", "이속 5.4"],
         presets: [
-          { id: "execute", label: "❄️ 서리 처형(E) 연쇄 폭발", summary: "약점 타격으로 서리 표식 쌓고 처형 임계치 도달 시 즉사+광역", gear: "고연사/정확도 높은 무기 + 치명타 공유", coreNames: ["서리 처형", "약점 노출", "빙결 파편", "연쇄 서리"], blessingNames: ["절대 영도", "약점 간파"] },
-          { id: "grenade", label: "🧊 서리 수류탄(Q) 빙결 누킹", summary: "광역 서리 장판으로 적 동결 및 연쇄 파쇄", gear: "스킬 피해 + Q 수급 스크롤", coreNames: ["서리 파열", "빙결 확산", "냉기 충전", "서리 방벽"], blessingNames: ["서리 폭풍", "절대 영도"] }
+          { id: "execute", label: "서리 처형 (E)", summary: "약점 타격으로 서리 누적 후 즉시 처형 연쇄 폭발", gemini: "치명타 배율 공유", coreNames: ["서리 처형", "약점 노출", "빙결 파편", "연쇄 서리"], blessingNames: ["절대 영도", "약점 간파"] },
+          { id: "grenade", label: "서리 수류탄 (Q)", summary: "광역 서리 장판 동결 및 연쇄 파쇄", gemini: "포자 / 스킬 보조", coreNames: ["서리 파열", "빙결 확산", "냉기 충전", "서리 방벽"], blessingNames: ["서리 폭풍", "절대 영도"] }
         ],
-        kit: { weapons: ["연사 소총/SMG/주입기 (약점 타격 쉬움)", "저격총 (치명타 배율 공유)"], gemini: ["치명타 배율 공유", "포자"], scrolls: ["치명타 배율·행운 일격", "이동속도·대시 쿨감", "실드 회복"] },
-        playstyle: { loop: "약점(특수 노출 부위)을 집중 사격해 서리 스택 누적 → E로 처형 폭발 터뜨리며 연쇄 정리.", caution: "약점 타격 의존도가 높으므로 명중률이 좋은 무기를 고르세요." }
+        kit: {
+          weapons: ["엔젤릭 아우라", "메스", "계시자", "우드 피커", "스트라이크 윙"],
+          gemini: "치명타 배율 공유 · 포자",
+          scrolls: ["호크아이", "무자비한 일격", "최후의 심판", "추진장치", "불굴의 육체"],
+          loop: "노출된 약점을 정확히 쳐서 서리 표식을 쌓고 E 처형 폭발로 웨이브를 연쇄 정리."
+        }
       },
       {
-        id: "momo", nameKr: "묵큐 (모모)", nameEn: "Momo", type: "DLC", color: "#94a3b8", hasJson: false,
-        role: "수묵 영역 장판 · 영혼 잉크 지속 폭딜",
+        id: "momo", nameKr: "묵큐", nameEn: "Momo", type: "DLC", color: "#94a3b8", hasJson: false,
+        role: "수묵 영역 장판 · 영혼 잉크 지속 딜",
         stats: ["체력 65~90", "실드 65~115", "이속 5.2"],
         presets: [
-          { id: "domain", label: "🖌️ 수묵 영역(E) 광역 장판", summary: "넓은 수묵 영역 유지 + 영역 내 적 지속 피해·약화", gear: "잉크 수급 빠른 무기 + 스킬 피해/지속 스크롤", coreNames: ["수묵 확장", "먹물 침식", "영혼 잉크", "영역 유지"], blessingNames: ["수묵화 세계", "잉크 폭풍"] },
-          { id: "ink", label: "🌑 영혼 잉크(Q) 연사", summary: "잉크 스택 고속 회전으로 Q 스킬 집중 타격", gear: "스킬/원소 보조 무기 + Q 충전 스크롤", coreNames: ["농묵 폭발", "붓놀림", "잉크 순환", "수묵 보호"], blessingNames: ["잉크 폭풍", "영혼 붓"] }
+          { id: "domain", label: "수묵 영역 (E)", summary: "넓은 수묵 영역 유지 + 영역 내 지속 피해·약화", gemini: "속성 공유 / 자원 공유", coreNames: ["수묵 확장", "먹물 침식", "영혼 잉크", "영역 유지"], blessingNames: ["수묵화 세계", "잉크 폭풍"] }
         ],
-        kit: { weapons: ["지팡이/연사 무기 (영역 내 시너지)", "속성 무기"], gemini: ["속성 공유", "무기 스킬 자원 공유"], scrolls: ["스킬 피해·지속/쿨감", "근중거리 생존·실드", "영혼의 광기"] },
-        playstyle: { loop: "수묵 영역(E)을 전개해 적을 가두고 잉크 스택을 순환시키며 지속 광역 피해를 누적.", caution: "영역 밖으로 벗어나면 효율이 떨어지므로 위치 선정과 지속시간 관리가 핵심입니다." }
+        kit: {
+          weapons: ["봉황 울음소리", "혼천의", "두루미 주문", "썬더 건틀릿"],
+          gemini: "무기 스킬 자원 공유 · 속성 공유",
+          scrolls: ["영혼 성서", "마법 시계", "흐르는 시간", "불굴의 육체", "아홉 고양이"],
+          loop: "수묵 영역(E) 안에 적을 가두고 잉크 스택을 순환하며 광역 지속 피해를 누적."
+        }
       },
       {
         id: "cang-jue", nameKr: "창결", nameEn: "Cang Jue", type: "DLC", color: "#eab308", hasJson: false,
         role: "게이지 변신 격투 · 근접 콤보 폭딜",
         stats: ["체력 85~110", "실드 55~100", "이속 5.4"],
         presets: [
-          { id: "form", label: "🐉 변신 격투 극딜", summary: "기운 게이지 풀충전 변신 후 근접 콤보로 보스 순삭", gear: "근접/고연사 무기(게이지 수급) + 근접/스킬 스크롤", coreNames: ["기운 해방", "연속 격파", "변신 연장", "강철 기운"], blessingNames: ["무신 강림", "기운 폭발"] }
+          { id: "form", label: "변신 격투", summary: "기운 게이지 충전 변신 후 근접 콤보 폭딜", gemini: "치명타 공유 / 포자", coreNames: ["기운 해방", "연속 격파", "변신 연장", "강철 기운"], blessingNames: ["무신 강림", "기운 폭발"] }
         ],
-        kit: { weapons: ["근접 무기 / 샷건", "고속 연사 보조 무기"], gemini: ["치명타 배율 공유", "포자"], scrolls: ["근접 피해/생존 스크롤", "이동속도·피해 감소", "스킬 피해"] },
-        playstyle: { loop: "평타·보조 스킬로 변신 게이지를 빠르게 채운 뒤 변신(E) 콤보로 엘리트/보스를 제압.", caution: "근접전 비중이 높아 변신 중 피감·회복 스크롤을 꼭 챙기세요." }
+        kit: {
+          weapons: ["플로잉 라이트", "영운", "와일드 헌터", "청란"],
+          gemini: "치명타 배율 공유 · 포자",
+          scrolls: ["강인한 육체", "핏빛 성물", "아홉 고양이", "전투 본성", "신의 걸음"],
+          loop: "평타·보조 스킬로 변신 게이지를 채운 뒤 변신(E) 콤보로 제압. 근접 피감 스크롤 필수."
+        }
       },
       {
         id: "yoyo", nameKr: "요요", nameEn: "Yoyo", type: "DLC", color: "#86efac", hasJson: false,
-        role: "자연 정령 소환 · 지팡이 마법 · 원소 순환",
+        role: "자연 정령 소환 · 지팡이 마법",
         stats: ["체력 65~90", "실드 70~115", "이속 5.2"],
         presets: [
-          { id: "summon", label: "🌿 자연 소환 + 지팡이", summary: "정령 소환수와 지팡이 마법으로 자동 사냥·원소 연계", gear: "지팡이 무기군(울프브러시 등) + 소환/스킬 스크롤", coreNames: ["정령 공명", "자연의 숨결", "원소 순환", "지팡이 숙련"], blessingNames: ["자연의 수호", "원소 정령"] }
+          { id: "summon", label: "자연 소환 + 지팡이", summary: "정령 소환수와 지팡이 마법으로 자동 원소 연계", gemini: "자원 공유 / 속성 공유", coreNames: ["정령 공명", "자연의 숨결", "원소 순환", "지팡이 숙련"], blessingNames: ["자연의 수호", "원소 정령"] }
         ],
-        kit: { weapons: ["지팡이 무기군 (소환/원소 시너지)", "속성 연사 무기"], gemini: ["무기 스킬 자원 공유", "속성 공유"], scrolls: ["스킬·원소 피해 스크롤", "쿨타임 감소", "실드/생존 스크롤"] },
-        playstyle: { loop: "자연 정령 소환을 상시 유지하면서 지팡이·원소 스킬을 순환해 안정적으로 화력을 투사.", caution: "소환수 버프 범위와 쿨타임 관리를 챙기면 손이 매우 편해집니다." }
+        kit: {
+          weapons: ["봉황 울음소리", "혼천의", "두루미 주문", "요괴 결박", "청호"],
+          gemini: "무기 스킬 자원 공유 · 속성 공유",
+          scrolls: ["영혼 성서", "정령의 힘", "마법 시계", "흐르는 시간", "불굴의 육체"],
+          loop: "자연 정령을 상시 유지하면서 지팡이·원소 스킬을 순환해 안정적으로 딜링."
+        }
       },
       {
-        id: "loong", nameKr: "롱 (Loong)", nameEn: "Loong", type: "DLC · NEW", color: "#60a5fa", hasJson: false,
-        role: "공중 비행(20초) · 월광 폭격 · 원거리 아군 즉시 부활",
-        stats: ["체력 65~90", "실드 70~115", "이속 5.3 (비행 +30%)"],
+        id: "loong", nameKr: "롱", nameEn: "Loong", type: "DLC", color: "#60a5fa", hasJson: false,
+        role: "공중 비행 · 월광 폭격 · 원거리 즉시 부활",
+        stats: ["체력 65~90", "실드 70~115", "이속 5.3"],
         presets: [
-          { id: "moonburst", label: "🌙 공중 비행 월광 폭격", summary: "Wind Rider 비행 중 Star Toss 연계 + Moonburst 광역 폭격", gear: "폭발 런처(전용 각인 확률↑) + 다중 폭발 쌍자", coreNames: ["월광 폭발", "성광 투척", "비행 유지", "폭발 범위"], blessingNames: ["만월의 가호", "성광 폭격"] }
+          { id: "moonburst", label: "비행 월광 폭격", summary: "공중 비행 중 보조스킬 연계 + 광역 폭발", gemini: "다중 폭발 / 치명타 공유", coreNames: ["월광 폭발", "성광 투척", "비행 유지", "폭발 범위"], blessingNames: ["만월의 가호", "성광 폭격"] }
         ],
-        kit: { weapons: ["런처(폭발 범위 +2m 재능 시너지)", "비폭발 주무기 시 무기딜 +60% 활용"], gemini: ["다중 폭발 (런처 빌드)", "치명타 배율 공유"], scrolls: ["폭발 피해/범위 스크롤", "이동속도·대시 거리", "스킬 쿨감"] },
-        playstyle: { loop: "Wind Rider(E)로 공중 비행 진입 → Star Toss(Q)로 E 쿨감하며 Moon Radiance로 Moonburst 광역 폭격.", caution: "비행 중 거리 무관 아군 즉시 부활(재능)이 가능해 멀티 생존력이 최상급입니다." }
+        kit: {
+          weapons: ["타이거 캐넌", "본 드래곤", "지진", "드래곤 브레스"],
+          gemini: "다중 폭발(런처) · 치명타 배율 공유",
+          scrolls: ["공중 공격", "영혼 성서", "마법 시계", "두배의 환희", "불굴의 육체"],
+          loop: "비행(E) 중 공중 공격 스크롤과 런처 폭발 시너지가 압도적. 원거리 아군 즉시 부활 가능."
+        }
       },
       {
-        id: "lang-yao", nameKr: "랑요 (Lang Yao)", nameEn: "Lang Yao", type: "DLC · NEW", color: "#e879f9", hasJson: false,
-        role: "리듬 음표 버블 폭파 · 차지 무기 특화",
+        id: "lang-yao", nameKr: "랑요", nameEn: "Lang Yao", type: "DLC", color: "#e879f9", hasJson: false,
+        role: "음표 버블 연쇄 폭파 · 차지 무기 특화",
         stats: ["체력 65~90", "실드 70~115", "이속 5.2"],
         presets: [
-          { id: "bubble", label: "🎵 음표 버블 연쇄 폭파", summary: "Ensemble로 음표 버블 생성 → 차지샷/보조스킬로 원샷 연쇄 폭발", gear: "차지 무기(파이어플라이/활/저격) + 무기 스킬 자원 공유", coreNames: ["음표 폭파", "화음 타격", "리듬 가속", "공명 음표"], blessingNames: ["노트 스웰", "와일드 코드", "골든 에코"] }
+          { id: "bubble", label: "음표 버블 폭파", summary: "음표 버블 소환 → 차지샷/보조스킬로 원샷 연쇄 폭파", gemini: "치명타 공유 / 자원 공유", coreNames: ["음표 폭파", "화음 타격", "리듬 가속", "공명 음표"], blessingNames: ["노트 스웰", "와일드 코드"] }
         ],
-        kit: { weapons: ["파이어플라이(차지 레이저) · 차지형 활/저격총", "레드 프라임"], gemini: ["치명타 배율 공유", "무기 스킬 자원 공유"], scrolls: ["스킬·폭발 피해 스크롤", "차지/연사 속도", "실드 회복 (처치 시 회복 재능)"] },
-        playstyle: { loop: "리듬 스택 축적 → Ensemble(E)로 음표 버블 소환 → 차지 무기나 Chord Strike(Q)로 버블 원샷 폭파(취약 디버프 부여).", caution: "일반 사격은 버블을 4타 쳐야 터지지만, 차지샷·보조 스킬은 1방에 터집니다." }
+        kit: {
+          weapons: ["황금궁", "고스호크", "스트라이크 윙", "아이리스", "촉영", "적경"],
+          gemini: "치명타 배율 공유 · 무기 스킬 자원 공유",
+          scrolls: ["호크아이", "영혼 성서", "서프라이즈 보너스", "실버 메달", "불굴의 육체"],
+          loop: "음표 버블 생성 후 차지 무기나 보조 스킬로 1방에 터뜨려 취약 디버프와 연쇄 폭발 유도."
+        }
       }
     ];
 
-    // 공통 데이터 기본 내장 폴백 (common-gear.json 로드 실패 시에도 절대 안 깨짐)
-    const FALLBACK_GEAR = {
+    // 공통 기본 폴백
+    const DEFAULT_COMMON = {
       elementalFusions: [
-        { nameKr: "폭발 (Combustion)", formula: ["부식", "화염"], color: "#f97316", effect: "즉발 광역 폭발 (무기공 200% 단일 + 5m 100%)", bestFor: "보스 폭딜 · 잡몹 순삭" },
-        { nameKr: "독기 (Miasma)", formula: ["부식", "전격"], color: "#a855f7", effect: "최대 체력 비례 고정 도트 (최대 9스택)", bestFor: "윤회 고난도 필수" },
-        { nameKr: "조종 (Manipulation)", formula: ["화염", "전격"], color: "#38bdf8", effect: "적 아군화 및 어그로 분산", bestFor: "솔플 생존 · 웨이브 제어" }
+        { nameKr: "폭발", formula: ["부식", "화염"], color: "#f97316", effect: "즉발 광역 폭발 (무기공 200% + 5m 100%)" },
+        { nameKr: "독기", formula: ["부식", "전격"], color: "#c084fc", effect: "최대 체력 비례 고정 도트 (최대 9스택)" },
+        { nameKr: "조종", formula: ["화염", "전격"], color: "#38bdf8", effect: "적 아군화 · 어그로 분산" }
       ],
       geminiInscriptions: [
-        { nameKr: "속성 공유", tier: "S", rule: "양쪽 무기 속성·발동확률 공유", combo: "고확률 속성무기 + 연사 무기", tip: "3융합 동시 발동" },
-        { nameKr: "포자", tier: "S", rule: "양쪽 투사체 합만큼 포자 → 30스택 추가 무기딜", combo: "고연사 주무기 + 다탄환 샷건", tip: "전 영웅 공용 치트키" },
-        { nameKr: "치명타 배율 공유", tier: "S", rule: "두 무기 치명타 배율 합산 (안정성 -50%)", combo: "연사 무기 + 5x 저격총", tip: "치명타 빌드 종결" }
-      ],
-      topScrolls: [
-        { nameKr: "고급 탄약고", tier: "S", tag: "탄약/연사", effect: "예비 탄약 직접 소모 (재장전 생략)" },
-        { nameKr: "불굴의 육체", tier: "S", tag: "생존", effect: "실드 대폭 강화 · 실드 영웅 필수" }
-      ],
-      weapons: [
-        { nameKr: "썬더/레이저 건틀릿", cat: "주입기", role: "무반동 원소·포자 셔틀", pair: "속성 공유 / 포자" }
+        { id: "element", nameKr: "속성 공유", tier: "S", rule: "두 무기의 속성 및 상태이상 확률 공유", combo: "고확률 속성무기(무너지는 신선/플로잉 라이트) + 연사(건틀릿/SMG)", tip: "스왑 없이 폭발·독기·조종 3융합 동시 발동" },
+        { id: "spore", nameKr: "포자", tier: "S", rule: "양쪽 투사체 합만큼 포자 → 30스택 추가 무기딜", combo: "초고연사 주무기(레인보우/엔젤릭 아우라) + 샷건 보조(청란/지옥/헤지호그)", tip: "전 영웅 공용 0티어 보스·잡몹 삭제 조합" },
+        { id: "critx", nameKr: "치명타 배율 공유", tier: "S", rule: "두 무기 치명타 배율 합산 (안정성 -50%)", combo: "주무기 + 스트라이크 윙(5x) / 뇌찰(4.5x)", tip: "약점 타격·확정 치명타 빌드 딜 고점 극대화" },
+        { id: "magazine", nameKr: "탄창 공유", tier: "A", rule: "탄창 용량 합산 + 스택당 무기딜 +0.75%", combo: "데몬 로어 + 대용량 SMG/라이플(하마왕)", tip: "고급 탄약고와 결합 시 재장전 없는 무한 스택" },
+        { id: "explosion", nameKr: "다중 폭발", tier: "A", rule: "잔탄 비례 폭발 범위 증가 + 보조 무기 비례 추가 폭발", combo: "폭발 주무기 + 타이거 캐넌(범위 6m)", tip: "아오 바이·롱 폭발 빌드 핵심" },
+        { id: "weapon-resource", nameKr: "무기 스킬 자원 공유", tier: "A", rule: "무기 스킬 자원 합산, 소모당 최종 무기딜 최대 +150%", combo: "무기 스킬 의존 무기 + 지팡이/신규 무기", tip: "무기 스킬 자주 돌리는 빌드 곱연산" },
+        { id: "oneshot", nameKr: "단발 탄창", tier: "B", rule: "탄창 1발 고정, 재장전 시 무기딜 최대 +150%", combo: "단발 고화력 저격·샷건 전용", tip: "죽창 단발 빌드 전용" }
       ],
       stages: [
-        { act: "1막 · 용릉 무덤", goal: "빌드 방향 확정", tip: "핵심 1티어 각성 확보" },
-        { act: "2막 · 안서 사막", goal: "+5 쌍자 각인 시작", tip: "공중 보스 대비 사격 수단 확보" }
+        { act: "1막 · 용릉 무덤", goal: "빌드 방향 확정", tip: "핵심 1티어 각성 1~2개 확보. 방패병·장갑 대비 부식/폭발 수단 챙기기." },
+        { act: "2막 · 안서 사막", goal: "+5 쌍자 각인 시작", tip: "무기 +5부터 쌍자 각인 등장. 공중 보스(비룡/풍신) 대비 사격 수단 필수." },
+        { act: "3막 · 정주 해안", goal: "쌍자·영계 연결 완성", tip: "지붕·물가 지형 주의. 규룡(보스)은 딜타임이 짧아 순간 화력 필요." },
+        { act: "4막 · 종남 설산", goal: "극고점 딜 체크·생존", tip: "적 화력이 매우 높음. 설산의 군주 전 실드·피감·이속 스크롤 점검." },
+        { act: "5막 · 확장 스테이지", goal: "고밀도 패턴 대응", tip: "완성된 쌍자·축복 시너지와 이동기 쿨감·광역 제압 수단 핵심." }
       ],
       modes: [
-        { name: "윤회 (1~9)", tag: "메인", desc: "영혼의 축복·영계의 꿈(영계 연결, 고독한 늑대) 조합" }
+        { name: "일반 → 정예 → 악몽", tag: "해금", desc: "재능 육성 및 무기·스크롤 해금 구간. 악몽 클리어 시 윤회 해금." },
+        { name: "윤회 (1~9층)", tag: "메인", desc: "영혼의 축복, 강화 무기·스크롤, 영계의 꿈 옵션을 조합하는 엔드게임." },
+        { name: "영계의 꿈: 영계 연결", tag: "추천 ON", desc: "스크롤·각성·무기 조합으로 강력한 세트 시너지 발동." },
+        { name: "영계의 꿈: 고독한 늑대", tag: "솔플 ON", desc: "난이도가 올라가는 대신 시작 시 영혼의 축복 1개 무료 추가 선택." },
+        { name: "영계의 꿈: 신비한 설산 / 무궁한 꿈", tag: "고난도", desc: "4막 강화+축복 상인 추가 / 보스 클리어 후 무한 등반." },
+        { name: "영계 폭풍 / 무한의 여정", tag: "특수", desc: "30분 웨이브 서바이벌 모드 / 윤회 9층 타임어택 무한 모드." }
       ]
     };
 
-    let state = {
-      activeView: "hero",
-      activeHeroId: "crown-prince",
-      activeSub: "asc",
-      activePresetId: null,
-      scrollTag: "all",
-      query: "",
-      gearData: FALLBACK_GEAR,
-      heroJsonCache: {}
+    // =========================================================
+    // 4. 전역 상태
+    // =========================================================
+    const state = {
+      heroId: "crown-prince",
+      presetId: "fusion",
+      ascLevels: {},       // { "crown-prince:Wildfire": 0..3 }
+      heroJsonCache: {},
+      common: DEFAULT_COMMON,
+      weapons: [],
+      scrolls: [],
+      dbTab: "tier",       // tier | weapons | scrolls | modes
+      weaponCat: "전체",
+      scrollTier: "전체",
+      search: "",
+      activeGeminiId: "element",
+      highlightId: null
     };
 
-    const $ = id => document.getElementById(id);
+    // =========================================================
+    // 5. 데이터 전체 비동기 로드 (weapons.json + scrolls 4개 + common-gear.json)
+    // =========================================================
+    async function loadAllDatabases() {
+      const v = Date.now();
+      const fetchJson = url => fetch(`${url}?v=${v}`).then(r => (r.ok ? r.json() : null)).catch(() => null);
 
-    // =========================================================
-    // 2. 데이터 로드 (캐시 무시 쿼리로 항상 최신 JSON 반영)
-    // =========================================================
-    async function loadCommonGear() {
-      try {
-        const res = await fetch(`./data/common-gear.json?v=${Date.now()}`);
-        if (res.ok) state.gearData = await res.json();
-      } catch (e) { /* 폴백 유지 */ }
-      renderGearView();
-      renderModeView();
+      const [commonRes, weaponsRes, sNorm, sRare, sLeg, sCur] = await Promise.all([
+        fetchJson("./data/common-gear.json"),
+        fetchJson("./data/weapons.json"),
+        fetchJson("./data/scrolls-normal.json"),
+        fetchJson("./data/scrolls-rare.json"),
+        fetchJson("./data/scrolls-legendary.json"),
+        fetchJson("./data/scrolls-cursed.json")
+      ]);
+
+      if (commonRes) {
+        state.common = {
+          elementalFusions: commonRes.elementalFusions || DEFAULT_COMMON.elementalFusions,
+          geminiInscriptions: commonRes.geminiInscriptions || DEFAULT_COMMON.geminiInscriptions,
+          stages: commonRes.stages || DEFAULT_COMMON.stages,
+          modes: commonRes.modes || DEFAULT_COMMON.modes
+        };
+      }
+
+      if (weaponsRes && Array.isArray(weaponsRes.weapons)) {
+        state.weapons = weaponsRes.weapons;
+      }
+
+      const mergedScrolls = [sNorm, sRare, sLeg, sCur]
+        .filter(Boolean)
+        .flatMap(d => Array.isArray(d.scrolls) ? d.scrolls : []);
+      state.scrolls = mergedScrolls;
+
+      $("cntW").textContent = state.weapons.length ? `(${state.weapons.length})` : "";
+      $("cntS").textContent = state.scrolls.length ? `(${state.scrolls.length})` : "";
+      $("dbStatus").innerHTML = `무기 <strong>${state.weapons.length}</strong> · 스크롤 <strong>${state.scrolls.length}</strong>`;
+
+      renderCheatBar();
+      renderDbPanel();
     }
 
     async function getHeroJson(heroId) {
-      if (state.heroJsonCache[heroId]) return state.heroJsonCache[heroId];
+      if (state.heroJsonCache[heroId] !== undefined) return state.heroJsonCache[heroId];
       try {
         const res = await fetch(`./data/${heroId}.json?v=${Date.now()}`);
-        if (!res.ok) return null;
-        const json = await res.json();
+        const json = res.ok ? await res.json() : null;
         state.heroJsonCache[heroId] = json;
         return json;
-      } catch (e) {
+      } catch {
+        state.heroJsonCache[heroId] = null;
         return null;
       }
     }
 
     // =========================================================
-    // 3. 상단 1초 영웅 퀵 스위처 렌더링
+    // 6. 좌측: 영웅 스트립 · HUD · 각성 보드 · 축복 · 로드아웃
     // =========================================================
     function renderHeroStrip() {
-      const q = state.query.trim().toLowerCase();
       const strip = $("heroStrip");
-      strip.innerHTML = "";
-      HEROES.forEach(h => {
-        if (q && !(`${h.nameKr} ${h.nameEn} ${h.role}`).toLowerCase().includes(q) && state.activeView === "hero") {
-          // 검색어가 각성/빌드명일 수 있으니 완전히 숨기지는 않고 매칭 강조만 처리
-        }
-        const btn = document.createElement("button");
-        btn.className = `hero-pill ${h.id === state.activeHeroId ? "active" : ""}`;
-        btn.style.setProperty("--hc", h.color);
-        btn.innerHTML = `
+      strip.innerHTML = HEROES.map(h => `
+        <button type="button" class="hero-btn ${h.id === state.heroId ? "active" : ""}" data-hid="${h.id}" style="--hc:${h.color}">
           <span class="dot"></span>
-          <span>${h.nameKr.split(" ")[0]}</span>
-          ${h.hasJson ? `<span class="json-tag">3×6</span>` : ""}
-        `;
+          <span>${esc(h.nameKr)}</span>
+          ${h.hasJson ? `<span class="ok" title="3×(2×3) 상세 각성 연동"></span>` : ""}
+        </button>
+      `).join("");
+
+      strip.querySelectorAll(".hero-btn").forEach(btn => {
         btn.addEventListener("click", () => {
-          state.activeHeroId = h.id;
-          state.activePresetId = null;
-          switchMainView("hero");
+          state.heroId = btn.dataset.hid;
+          const hero = HEROES.find(x => x.id === state.heroId);
+          state.presetId = hero?.presets?.[0]?.id || null;
           renderHeroStrip();
-          renderHeroView();
+          renderHeroPane();
         });
-        strip.appendChild(btn);
       });
     }
 
-    // =========================================================
-    // 4. 영웅 상세 & 3x(2x3) 각성 보드 + 빌드 불켜기
-    // =========================================================
-    async function renderHeroView() {
-      const hero = HEROES.find(h => h.id === state.activeHeroId) || HEROES[0];
+    async function renderHeroPane() {
+      const hero = HEROES.find(h => h.id === state.heroId) || HEROES[0];
       const json = hero.hasJson ? await getHeroJson(hero.id) : null;
+      const presets = hero.presets || [];
+      const activePreset = presets.find(p => p.id === state.presetId) || null;
 
-      // 상단 HUD + 빌드 프리셋 버튼
       const stats = json?.hero?.baseStats
         ? [
             `체력 ${json.hero.baseStats.health}`,
@@ -939,51 +1235,57 @@
           ]
         : hero.stats;
 
-      const presets = hero.presets || [];
-      const activePreset = presets.find(p => p.id === state.activePresetId) || null;
-
+      // 1) 영웅 HUD + 빌드 프리셋
       $("heroHud").innerHTML = `
-        <div class="hud-top">
-          <div class="hud-id">
-            <div class="hud-avatar" style="--hc:${hero.color}">${hero.nameKr.slice(0, 2)}</div>
-            <div class="hud-title">
-              <h1>${hero.nameKr} <span class="en">${hero.nameEn}</span> <span class="tier tier-A">${hero.type}</span></h1>
-              <p>${hero.role}</p>
-            </div>
+        <div class="hero-header">
+          <div class="hero-title-group">
+            <h1 style="color:${hero.color}">${esc(hero.nameKr)}</h1>
+            <span class="en">${esc(hero.nameEn)}</span>
+            <span class="role">${esc(hero.role)}</span>
           </div>
-          <div class="stat-chips">
-            ${stats.map(s => `<span class="stat-chip">${s}</span>`).join("")}
+          <div class="stat-row">
+            ${stats.map(s => `<span class="stat-tag">${esc(s)}</span>`).join("")}
           </div>
         </div>
-
-        <div class="preset-bar">
-          <span class="preset-label">💡 빌드 불 켜기:</span>
-          <button class="preset-btn ${!activePreset ? "active" : ""}" data-pid="">전체 보기</button>
-          ${presets.map(p => `<button class="preset-btn ${activePreset?.id === p.id ? "active" : ""}" data-pid="${p.id}">${p.label}</button>`).join("")}
+        <div class="preset-row">
+          <span class="preset-lbl">빌드 선택</span>
+          <button type="button" class="preset-btn ${!activePreset ? "active" : ""}" data-pid="">전체 보기</button>
+          ${presets.map(p => `<button type="button" class="preset-btn ${activePreset?.id === p.id ? "active" : ""}" data-pid="${p.id}">${esc(p.label)}</button>`).join("")}
+          ${json ? `<button type="button" class="reset-lv-btn" id="resetLvBtn">레벨 체크 초기화</button>` : ""}
         </div>
-
-        <div class="preset-ribbon ${activePreset ? "show" : ""}">
-          ${activePreset ? `
-            <div><strong>핵심:</strong> ${activePreset.summary}</div>
-            <div><strong>세팅:</strong> ${activePreset.gear}</div>
-            <div class="legend"><span class="lg-core">● 황금=필수</span><span class="lg-sub">● 청록=추천</span></div>
-          ` : ""}
-        </div>
+        ${activePreset ? `
+          <div class="build-banner">
+            <div><strong>핵심</strong> ${esc(activePreset.summary)}</div>
+            <div><strong>세팅</strong> ${esc(activePreset.gemini)}</div>
+            <div class="legend"><span style="color:#fbbf24">● 필수</span><span style="color:#38bdf8">● 추천</span></div>
+          </div>
+        ` : ""}
       `;
 
       $("heroHud").querySelectorAll(".preset-btn").forEach(btn => {
         btn.addEventListener("click", () => {
-          state.activePresetId = btn.dataset.pid || null;
-          renderHeroView();
+          state.presetId = btn.dataset.pid || null;
+          renderHeroPane();
         });
       });
 
-      // 서브1: 각성 보드
+      const resetBtn = $("resetLvBtn");
+      if (resetBtn) {
+        resetBtn.addEventListener("click", () => {
+          Object.keys(state.ascLevels).forEach(k => {
+            if (k.startsWith(hero.id + ":")) delete state.ascLevels[k];
+          });
+          renderHeroPane();
+        });
+      }
+
+      // 2) 각성 보드 (JSON 있으면 3x(2x3), 없으면 간편 실전 빌드 카드)
       const board = $("ascBoard");
       const inspector = $("ascInspector");
-      board.classList.toggle("has-preset", Boolean(activePreset && json));
 
       if (json && json.ascensions) {
+        $("ascSecTitle").textContent = `${hero.nameKr} 각성 보드 (3열 × 2×3)`;
+        board.className = `asc-3col ${activePreset ? "dim-mode" : ""}`;
         const colColors = ["#f97316", "#4ade80", "#c084fc"];
         const groups = Object.keys(json.ascensions);
         board.innerHTML = "";
@@ -992,245 +1294,402 @@
           const items = json.ascensions[groupName] || [];
           const col = document.createElement("div");
           col.className = "asc-col";
-          col.style.setProperty("--col-color", colColors[gIdx % 3]);
-
+          col.style.setProperty("--cc", colColors[gIdx % 3]);
           col.innerHTML = `
-            <div class="asc-col-head">
-              <span class="asc-col-title">${groupName}</span>
-              <span class="asc-col-sub">2×3 · ${items.length}개</span>
+            <div class="asc-col-top">
+              <span class="asc-col-name">${esc(groupName)}</span>
+              <span class="asc-col-cnt">${items.length}개</span>
             </div>
             <div class="asc-2x3"></div>
           `;
+          const grid = col.querySelector(".asc-2x3");
 
-          const grid2x3 = col.querySelector(".asc-2x3");
           items.forEach(item => {
             const isCore = activePreset?.core?.includes(item.nameEn);
             const isSub = activePreset?.sub?.includes(item.nameEn);
+            const lvKey = `${hero.id}:${item.nameEn}`;
+            const lv = state.ascLevels[lvKey] || 0;
 
             const cell = document.createElement("div");
             cell.className = `asc-cell ${isCore ? "lit-core" : isSub ? "lit-sub" : ""}`;
             cell.innerHTML = `
-              <div class="cell-top">
-                <div class="cell-name">${item.nameKr || item.nameEn}</div>
-                ${isCore ? `<span class="cell-tag tag-core">필수</span>` : isSub ? `<span class="cell-tag tag-sub">추천</span>` : ""}
+              <div class="cell-head">
+                <div class="cell-name">${esc(item.nameKr || item.nameEn)}</div>
+                <div class="cell-badges">
+                  ${lv > 0 ? `<span class="b-lv">Lv.${lv}</span>` : ""}
+                  ${isCore ? `<span class="b-core">필수</span>` : isSub ? `<span class="b-sub">추천</span>` : ""}
+                </div>
               </div>
-              <div class="cell-sum">${item.summaryKr || item.descKr || item.descEn}</div>
+              <div class="cell-sum">${esc(item.summaryKr || item.descKr || item.descEn)}</div>
             `;
 
             cell.addEventListener("click", () => {
               board.querySelectorAll(".asc-cell").forEach(c => c.classList.remove("selected"));
               cell.classList.add("selected");
               inspector.innerHTML = `
-                <div class="inspector-main">
-                  <div class="inspector-title">[${groupName}] ${item.nameKr || item.nameEn} (${item.nameEn})</div>
-                  <div class="inspector-kr">${item.descKr || item.summaryKr || ""}</div>
-                  ${item.descEn ? `<div class="inspector-en">${item.descEn}</div>` : ""}
-                </div>
+                <div class="inspector-title">[${esc(groupName)}] ${esc(item.nameKr || item.nameEn)} (${esc(item.nameEn)})</div>
+                <div class="inspector-body">${esc(item.descKr || item.summaryKr || "")}</div>
+                ${item.descEn ? `<div class="inspector-en">${esc(item.descEn)}</div>` : ""}
               `;
             });
-            grid2x3.appendChild(cell);
-          });
 
+            cell.addEventListener("contextmenu", e => {
+              e.preventDefault();
+              state.ascLevels[lvKey] = (lv + 1) % 4;
+              renderHeroPane();
+            });
+
+            grid.appendChild(cell);
+          });
           board.appendChild(col);
         });
       } else {
-        // 아직 상세 JSON 없는 영웅도 인게임에서 즉시 쓸 수 있는 간편 실전 공략 카드 제공!
-        board.classList.remove("has-preset");
-        board.innerHTML = `
-          <div class="asc-col" style="--col-color:${hero.color}; grid-column: 1 / -1;">
-            <div class="asc-col-head">
-              <span class="asc-col-title">⚡ ${hero.nameKr} 실전 간편 빌드 가이드 (핵심 각성·축복 3초 컷)</span>
-              <span class="asc-col-sub">data/${hero.id}.json 추가 시 3×(2×3) 보드 자동 활성화</span>
-            </div>
-            <div class="grid-2">
-              ${(hero.presets || []).map(p => `
-                <div class="blessing-card ${activePreset?.id === p.id ? "lit-core" : ""}">
-                  <div class="blessing-head">
-                    <strong>${p.label}</strong>
-                    <span class="tier tier-S">추천 빌드</span>
-                  </div>
-                  <p style="font-size:0.83rem; color:#e2e8f0;">${p.summary}</p>
-                  <div style="font-size:0.78rem; color:var(--cyan);"><strong>세팅:</strong> ${p.gear}</div>
-                  ${p.coreNames ? `<div class="pill-row">${p.coreNames.map(n => `<span class="pill" style="border-color:rgba(245,158,11,0.45); color:#fde68a;">★ ${n}</span>`).join("")}</div>` : ""}
-                  ${p.blessingNames ? `<div class="pill-row">${p.blessingNames.map(n => `<span class="pill" style="border-color:rgba(192,132,252,0.45); color:#e9d5ff;">🔮 ${n}</span>`).join("")}</div>` : ""}
-                </div>
-              `).join("")}
+        $("ascSecTitle").textContent = `${hero.nameKr} 핵심 빌드 & 추천 각성 키워드`;
+        board.className = "quick-builds";
+        board.innerHTML = presets.map(p => `
+          <div class="qb-card ${activePreset?.id === p.id ? "lit-core" : ""}">
+            <h4>${esc(p.label)}</h4>
+            <p>${esc(p.summary)}</p>
+            <div class="link-chips">
+              ${(p.coreNames || []).map(n => `<span class="stat-tag" style="border-color:rgba(245,158,11,0.45); color:#fde68a;">${esc(n)}</span>`).join("")}
             </div>
           </div>
-        `;
+        `).join("");
+
         inspector.innerHTML = `
-          <div class="inspector-main">
-            <div class="inspector-title">💡 ${hero.nameKr} 인게임 운용 핵심</div>
-            <div class="inspector-kr">${hero.playstyle.loop}</div>
-            <div class="inspector-en">주의: ${hero.playstyle.caution}</div>
-          </div>
+          <div class="inspector-title">${esc(hero.nameKr)} 실전 운용</div>
+          <div class="inspector-body">${esc(hero.kit.loop)}</div>
         `;
       }
 
-      // 서브2: 윤회 축복 & 운용
-      const bGrid = $("blessingGrid");
-      if (json && json.spiritualBlessings) {
-        bGrid.innerHTML = json.spiritualBlessings.map(b => {
+      // 3) 윤회 축복 (항상 화면에 표시)
+      const bStrip = $("blessingStrip");
+      if (json && Array.isArray(json.spiritualBlessings)) {
+        bStrip.innerHTML = "";
+        json.spiritualBlessings.forEach(b => {
           const lit = activePreset?.blessings?.includes(b.nameEn);
-          return `
-            <div class="blessing-card ${lit ? "lit-core" : ""}">
-              <div class="blessing-head">
-                <strong>${b.nameKr || b.nameEn} <span style="font-size:0.74rem; color:var(--muted);">(${b.nameEn})</span></strong>
-                <span class="cost-pill">${b.cost ?? "-"} 정수</span>
-              </div>
-              <div style="font-size:0.82rem; color:var(--green); font-weight:700;">${b.summaryKr || ""}</div>
-              <p style="font-size:0.8rem; color:#cbd5e1;">${b.descKr || b.descEn || ""}</p>
+          const el = document.createElement("div");
+          el.className = `blessing-item ${lit ? "lit-core" : ""}`;
+          el.innerHTML = `
+            <div class="blessing-top">
+              <span class="blessing-name">${esc(b.nameKr || b.nameEn)}</span>
+              <span class="cost">${esc(b.cost ?? "-")} 정수</span>
             </div>
+            <div class="blessing-sum">${esc(b.summaryKr || b.descKr || "")}</div>
           `;
-        }).join("");
+          el.addEventListener("click", () => {
+            inspector.innerHTML = `
+              <div class="inspector-title">[윤회 축복] ${esc(b.nameKr || b.nameEn)} (${esc(b.nameEn)}) · ${esc(b.cost ?? "-")} 정수</div>
+              <div class="inspector-body">${esc(b.descKr || b.summaryKr || "")}</div>
+              ${b.descEn ? `<div class="inspector-en">${esc(b.descEn)}</div>` : ""}
+            `;
+          });
+          bStrip.appendChild(el);
+        });
       } else {
-        const allB = [...new Set((hero.presets || []).flatMap(p => p.blessingNames || []))];
-        bGrid.innerHTML = allB.map(name => `
-          <div class="blessing-card">
-            <div class="blessing-head"><strong>🔮 ${name}</strong><span class="tier tier-S">핵심 윤회</span></div>
-            <p style="font-size:0.81rem; color:#cbd5e1;">${hero.nameKr} 윤회 난이도 1막 상인(영혼 사부)에서 최우선으로 노리는 핵심 축복입니다.</p>
+        const names = [...new Set(presets.flatMap(p => p.blessingNames || []))];
+        bStrip.innerHTML = names.map(n => `
+          <div class="blessing-item ${activePreset?.blessingNames?.includes(n) ? "lit-core" : ""}">
+            <div class="blessing-top">
+              <span class="blessing-name">${esc(n)}</span>
+              <span class="cost">핵심 축복</span>
+            </div>
+            <div class="blessing-sum">1막 영혼 사부 최우선 추천</div>
           </div>
         `).join("");
       }
 
-      $("playstyleGrid").innerHTML = `
-        <div class="box"><h3>🔄 기본 딜 사이클 & 운영</h3><p>${hero.playstyle.loop}</p></div>
-        <div class="box"><h3>⚠️ 플레이 시 주의점</h3><p>${hero.playstyle.caution}</p></div>
+      // 4) 추천 로드아웃 (칩 클릭 -> 우측 도감 즉시 포커스!)
+      $("loadoutGrid").innerHTML = `
+        <div class="loadout-box">
+          <h4>추천 무기 (클릭 시 우측 도감 조회)</h4>
+          <div class="link-chips">
+            ${hero.kit.weapons.map(w => `<button type="button" class="link-chip js-jump" data-type="weapons" data-q="${esc(w)}">${esc(w)}</button>`).join("")}
+          </div>
+        </div>
+        <div class="loadout-box">
+          <h4>추천 스크롤 (클릭 시 우측 도감 조회)</h4>
+          <div class="link-chips">
+            ${hero.kit.scrolls.map(s => `<button type="button" class="link-chip js-jump" data-type="scrolls" data-q="${esc(s)}">${esc(s)}</button>`).join("")}
+          </div>
+        </div>
+        <div class="loadout-box">
+          <h4>쌍자 각인 & 운용</h4>
+          <div style="font-size:12px; color:#fde68a; font-weight:700; margin-bottom:4px;">${esc(hero.kit.gemini)}</div>
+          <div class="loadout-note">${esc(hero.kit.loop)}</div>
+        </div>
       `;
 
-      // 서브3: 추천 무기 / 쌍자 / 스크롤
-      $("heroKitGrid").innerHTML = `
-        <div class="box"><h3>🔫 추천 무기</h3><ul>${hero.kit.weapons.map(x => `<li>${x}</li>`).join("")}</ul></div>
-        <div class="box"><h3>♊ 추천 쌍자 각인</h3><ul>${hero.kit.gemini.map(x => `<li>${x}</li>`).join("")}</ul></div>
-        <div class="box"><h3>📜 핵심 스크롤</h3><ul>${hero.kit.scrolls.map(x => `<li>${x}</li>`).join("")}</ul></div>
-      `;
-    }
-
-    // =========================================================
-    // 5. 장비/쌍자/스크롤 & 모드/막별 뷰 렌더링
-    // =========================================================
-    function renderGearView() {
-      const g = state.gearData;
-      const q = state.query.trim().toLowerCase();
-
-      $("fusionGrid").innerHTML = (g.elementalFusions || []).map(f => `
-        <div class="box" style="border-top:3px solid ${f.color || "var(--gold)"};">
-          <h3>${f.nameKr}</h3>
-          <div class="pill-row" style="margin-bottom:8px;">
-            ${(f.formula || []).map(e => `<span class="pill">${e}</span>`).join(" + ")}
-          </div>
-          <p style="margin-bottom:6px;">${f.effect}</p>
-          <p style="color:var(--cyan); font-size:0.78rem;"><strong>추천:</strong> ${f.bestFor}</p>
-        </div>
-      `).join("");
-
-      $("geminiGrid").innerHTML = (g.geminiInscriptions || [])
-        .filter(x => !q || JSON.stringify(x).toLowerCase().includes(q))
-        .map(x => `
-          <div class="box">
-            <h3><span class="tier tier-${x.tier}">${x.tier}티어</span> ${x.nameKr}</h3>
-            <p style="margin-bottom:6px;"><strong>효과:</strong> ${x.rule}</p>
-            <p style="color:var(--green); font-size:0.8rem; margin-bottom:4px;"><strong>추천 조합:</strong> ${x.combo}</p>
-            <p style="color:var(--sub); font-size:0.78rem;">💡 ${x.tip}</p>
-          </div>
-        `).join("");
-
-      $("scrollGrid").innerHTML = (g.topScrolls || [])
-        .filter(s => (state.scrollTag === "all" || (s.tag || "").includes(state.scrollTag)) && (!q || JSON.stringify(s).toLowerCase().includes(q)))
-        .map(s => `
-          <div class="box">
-            <h3><span class="tier tier-${s.tier}">${s.tier}티어</span> ${s.nameKr} <span class="pill" style="margin-left:auto;">${s.tag}</span></h3>
-            <p>${s.effect}</p>
-          </div>
-        `).join("");
-
-      $("weaponGrid").innerHTML = (g.weapons || [])
-        .filter(w => !q || JSON.stringify(w).toLowerCase().includes(q))
-        .map(w => `
-          <div class="box">
-            <h3>${w.nameKr} <span class="pill" style="margin-left:auto;">${w.cat}</span></h3>
-            <p style="margin-bottom:5px;">${w.role}</p>
-            <p style="color:var(--gold); font-size:0.79rem;"><strong>쌍자 궁합:</strong> ${w.pair}</p>
-          </div>
-        `).join("");
-    }
-
-    function renderModeView() {
-      const g = state.gearData;
-      $("stageGrid").innerHTML = (g.stages || []).map(s => `
-        <div class="box">
-          <h3 style="color:var(--gold);">${s.act}</h3>
-          <p style="font-weight:700; color:var(--text); margin-bottom:5px;">목표: ${s.goal}</p>
-          <p>${s.tip}</p>
-        </div>
-      `).join("");
-
-      $("modeGrid").innerHTML = (g.modes || []).map(m => `
-        <div class="box">
-          <h3>${m.name} <span class="pill" style="margin-left:auto; color:var(--cyan);">${m.tag}</span></h3>
-          <p>${m.desc}</p>
-        </div>
-      `).join("");
-    }
-
-    // =========================================================
-    // 6. 탭 & 검색 이벤트
-    // =========================================================
-    function switchMainView(viewName) {
-      state.activeView = viewName;
-      document.querySelectorAll(".main-tab").forEach(t => t.classList.toggle("active", t.dataset.view === viewName));
-      document.querySelectorAll(".view").forEach(v => v.classList.toggle("active", v.id === `view-${viewName}`));
-    }
-
-    $("mainTabs").querySelectorAll(".main-tab").forEach(tab => {
-      tab.addEventListener("click", () => switchMainView(tab.dataset.view));
-    });
-
-    $("heroSubTabs").querySelectorAll(".sub-tab").forEach(tab => {
-      tab.addEventListener("click", () => {
-        state.activeSub = tab.dataset.sub;
-        $("heroSubTabs").querySelectorAll(".sub-tab").forEach(t => t.classList.remove("active"));
-        tab.classList.add("active");
-        ["asc", "blessing", "kit"].forEach(k => {
-          $(`sub-${k}`).style.display = k === state.activeSub ? "block" : "none";
+      $("loadoutGrid").querySelectorAll(".js-jump").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const targetTab = btn.dataset.type;
+          const q = btn.dataset.q;
+          state.dbTab = targetTab;
+          state.weaponCat = "전체";
+          state.scrollTier = "전체";
+          state.search = q;
+          $("dbSearch").value = q;
+          $("searchClear").classList.add("show");
+          syncDbTabs();
+          renderDbPanel();
         });
       });
-    });
+    }
 
-    $("scrollFilter").querySelectorAll(".qf-btn").forEach(btn => {
-      btn.addEventListener("click", () => {
-        state.scrollTag = btn.dataset.tag;
-        $("scrollFilter").querySelectorAll(".qf-btn").forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
-        renderGearView();
+    // =========================================================
+    // 7. 우측: 원소 융합 + 7대 쌍자 치트시트
+    // =========================================================
+    function renderCheatBar() {
+      const fusions = state.common.elementalFusions || DEFAULT_COMMON.elementalFusions;
+      $("fusionLine").innerHTML = fusions.map(f => `
+        <div class="f-card" style="--fc:${f.color || "#f59e0b"}">
+          <strong>${esc((f.nameKr || "").split(" ")[0])} (${(f.formula || []).join("+")})</strong>
+          <span>${esc(f.effect)}</span>
+        </div>
+      `).join("");
+
+      const geminis = state.common.geminiInscriptions || DEFAULT_COMMON.geminiInscriptions;
+      $("geminiStrip").innerHTML = geminis.map(g => `
+        <button type="button" class="g-pill ${g.id === state.activeGeminiId ? "active" : ""}" data-gid="${esc(g.id)}">
+          ${esc(g.tier)} · ${esc(g.nameKr)}
+        </button>
+      `).join("");
+
+      const active = geminis.find(g => g.id === state.activeGeminiId) || geminis[0];
+      if (active) {
+        $("geminiDetail").innerHTML = `
+          <div><strong>[${esc(active.tier)}티어] ${esc(active.nameKr)}</strong> — ${esc(active.rule)}</div>
+          <div class="g-combo">추천 조합: ${esc(active.combo)} · ${esc(active.tip)}</div>
+        `;
+      }
+
+      $("geminiStrip").querySelectorAll(".g-pill").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.activeGeminiId = btn.dataset.gid;
+          renderCheatBar();
+        });
+      });
+    }
+
+    // =========================================================
+    // 8. 우측: 통합 무기 · 스크롤 203종 · 티어표 · 막/모드 패널
+    // =========================================================
+    function syncDbTabs() {
+      $("dbTabs").querySelectorAll(".db-tab").forEach(t => {
+        t.classList.toggle("active", t.dataset.tab === state.dbTab);
+      });
+    }
+
+    function renderWeaponCard(w) {
+      const t = WEAPON_TIER[w.id];
+      const st = w.stats || {};
+      const statParts = [
+        st.dmg ? `공격 ${st.dmg}` : "",
+        st.critX ? `치명 ${st.critX}` : "",
+        st.rof ? `연사 ${st.rof}` : "",
+        st.mag ? `탄창 ${st.mag}` : "",
+        st.eleChance ? `속성 ${st.eleChance}` : "",
+        w.element && w.element !== "무속성" && w.element !== "미확인" ? `${w.element}` : ""
+      ].filter(Boolean);
+
+      return `
+        <div class="db-card">
+          <div class="db-card-head">
+            ${t ? `<span class="badge b-${t.tier}">${t.tier}</span>` : ""}
+            <span class="db-card-name">${esc(w.nameKr)}</span>
+            <span class="db-card-en">${esc(w.nameEn)}</span>
+            <span class="badge b-cat">${esc(w.category)}</span>
+          </div>
+          <div class="db-desc">${esc(w.descKr)}</div>
+          ${statParts.length ? `<div class="stat-mini">${statParts.map(x => `<span>${esc(x)}</span>`).join("")}</div>` : ""}
+          ${(t?.pair || (w.exclusiveKr && w.exclusiveKr.length)) ? `
+            <div class="db-extra">
+              ${t?.pair ? `<div class="enh">추천 쌍자: ${esc(t.pair)}</div>` : ""}
+              ${(w.exclusiveKr || []).filter(x => x && x !== "없음").map(e => `<div class="exc">전용 각인: ${esc(e)}</div>`).join("")}
+            </div>
+          ` : ""}
+        </div>
+      `;
+    }
+
+    function renderScrollCard(s) {
+      const rank = SCROLL_TIER[s.id];
+      const tierCls = s.tier === "일반" ? "b-normal" : s.tier === "레어" ? "b-rare" : s.tier === "전설" ? "b-legend" : "b-cursed";
+      return `
+        <div class="db-card">
+          <div class="db-card-head">
+            ${rank ? `<span class="badge b-${rank}">${rank}</span>` : ""}
+            <span class="db-card-name">${esc(s.nameKr)}</span>
+            <span class="db-card-en">${esc(s.nameEn)}</span>
+            <span class="badge ${tierCls}" style="margin-left:auto;">${esc(s.tier)}</span>
+          </div>
+          <div class="db-desc">${esc(s.descKr)}</div>
+          ${(s.enhancedKr || s.monsterKr) ? `
+            <div class="db-extra">
+              ${s.enhancedKr ? `<div class="enh">강화: ${esc(s.enhancedKr)}</div>` : ""}
+              ${s.monsterKr ? `<div class="mon">몬스터: ${esc(s.monsterKr)}</div>` : ""}
+            </div>
+          ` : ""}
+        </div>
+      `;
+    }
+
+    function renderDbPanel() {
+      const q = state.search.trim().toLowerCase();
+      const sub = $("subFilter");
+      const list = $("dbList");
+
+      // 검색어가 입력되어 있고 현재 탭이 tier/modes라면 무기+스크롤 통합 검색 결과 즉시 출력
+      if (q && (state.dbTab === "tier" || state.dbTab === "modes")) {
+        sub.innerHTML = `<span style="font-size:11px; color:var(--cyan);">전체 통합 검색 결과 ("${esc(state.search)}")</span>`;
+        const wHits = state.weapons.filter(w =>
+          `${w.nameKr} ${w.nameEn} ${w.category} ${w.element} ${w.descKr} ${(w.exclusiveKr || []).join(" ")}`.toLowerCase().includes(q)
+        );
+        const sHits = state.scrolls.filter(s =>
+          `${s.nameKr} ${s.nameEn} ${s.tier} ${s.descKr} ${s.enhancedKr || ""}`.toLowerCase().includes(q)
+        );
+        if (!wHits.length && !sHits.length) {
+          list.innerHTML = `<div class="db-card"><div class="db-desc">검색 결과가 없습니다.</div></div>`;
+          return;
+        }
+        list.innerHTML = [
+          ...wHits.map(renderWeaponCard),
+          ...sHits.map(renderScrollCard)
+        ].join("");
+        return;
+      }
+
+      if (state.dbTab === "tier") {
+        sub.innerHTML = `<span style="font-size:11px; color:var(--sub);">인게임 0티어(S) 핵심 무기 & 스크롤 · 위 검색창에 2글자만 쳐도 전체 278개 즉시 검색</span>`;
+        const sWeapons = state.weapons.filter(w => WEAPON_TIER[w.id]?.tier === "S");
+        const sScrolls = state.scrolls.filter(s => SCROLL_TIER[s.id] === "S");
+        list.innerHTML = `
+          <div style="font-size:11px; font-weight:800; color:var(--gold); padding:2px 2px 0;">S티어 핵심 무기 (${sWeapons.length})</div>
+          ${sWeapons.map(renderWeaponCard).join("")}
+          <div style="font-size:11px; font-weight:800; color:var(--gold); padding:6px 2px 0;">S티어 핵심 스크롤 (${sScrolls.length})</div>
+          ${sScrolls.map(renderScrollCard).join("")}
+        `;
+        return;
+      }
+
+      if (state.dbTab === "weapons") {
+        const cats = ["전체", "S/A추천", "라이플", "서브머신건", "피스톨", "샷건", "스나이퍼", "런쳐", "인젝터", "근거리 무기", "마법 지팡이"];
+        sub.innerHTML = cats.map(c => `<button type="button" class="sf-btn ${state.weaponCat === c ? "active" : ""}" data-cat="${esc(c)}">${esc(c)}</button>`).join("");
+        sub.querySelectorAll(".sf-btn").forEach(b => {
+          b.addEventListener("click", () => {
+            state.weaponCat = b.dataset.cat;
+            renderDbPanel();
+          });
+        });
+
+        const filtered = state.weapons.filter(w => {
+          const okCat = state.weaponCat === "전체"
+            || (state.weaponCat === "S/A추천" ? Boolean(WEAPON_TIER[w.id]) : w.category === state.weaponCat);
+          const okQ = !q || `${w.nameKr} ${w.nameEn} ${w.category} ${w.element} ${w.descKr} ${(w.exclusiveKr || []).join(" ")}`.toLowerCase().includes(q);
+          return okCat && okQ;
+        });
+
+        list.innerHTML = filtered.length
+          ? filtered.map(renderWeaponCard).join("")
+          : `<div class="db-card"><div class="db-desc">조건에 맞는 무기가 없습니다.</div></div>`;
+        return;
+      }
+
+      if (state.dbTab === "scrolls") {
+        const tiers = ["전체", "S/A추천", "일반", "레어", "전설", "저주"];
+        sub.innerHTML = tiers.map(t => `<button type="button" class="sf-btn ${state.scrollTier === t ? "active" : ""}" data-st="${esc(t)}">${esc(t)}</button>`).join("");
+        sub.querySelectorAll(".sf-btn").forEach(b => {
+          b.addEventListener("click", () => {
+            state.scrollTier = b.dataset.st;
+            renderDbPanel();
+          });
+        });
+
+        const filtered = state.scrolls.filter(s => {
+          const okT = state.scrollTier === "전체"
+            || (state.scrollTier === "S/A추천" ? Boolean(SCROLL_TIER[s.id]) : s.tier === state.scrollTier);
+          const okQ = !q || `${s.nameKr} ${s.nameEn} ${s.tier} ${s.descKr} ${s.enhancedKr || ""} ${s.monsterKr || ""}`.toLowerCase().includes(q);
+          return okT && okQ;
+        });
+
+        list.innerHTML = filtered.length
+          ? filtered.map(renderScrollCard).join("")
+          : `<div class="db-card"><div class="db-desc">조건에 맞는 스크롤이 없습니다.</div></div>`;
+        return;
+      }
+
+      if (state.dbTab === "modes") {
+        sub.innerHTML = "";
+        const stages = state.common.stages || DEFAULT_COMMON.stages;
+        const modes = state.common.modes || DEFAULT_COMMON.modes;
+        list.innerHTML = `
+          <div style="font-size:11px; font-weight:800; color:var(--gold); padding:2px 2px 0;">스테이지 (1~5막) 체크포인트</div>
+          ${stages.map(st => `
+            <div class="db-card">
+              <div class="db-card-head">
+                <span class="db-card-name" style="color:var(--gold)">${esc(st.act)}</span>
+                <span class="badge b-cat">${esc(st.goal)}</span>
+              </div>
+              <div class="db-desc">${esc(st.tip)}</div>
+            </div>
+          `).join("")}
+          <div style="font-size:11px; font-weight:800; color:var(--cyan); padding:6px 2px 0;">난이도 · 영계의 꿈 · 특수 모드</div>
+          ${modes.map(m => `
+            <div class="db-card">
+              <div class="db-card-head">
+                <span class="db-card-name">${esc(m.name)}</span>
+                <span class="badge b-A" style="margin-left:auto;">${esc(m.tag)}</span>
+              </div>
+              <div class="db-desc">${esc(m.desc)}</div>
+            </div>
+          `).join("")}
+        `;
+      }
+    }
+
+    // =========================================================
+    // 9. 이벤트 바인딩 & 초기화
+    // =========================================================
+    $("dbTabs").querySelectorAll(".db-tab").forEach(tab => {
+      tab.addEventListener("click", () => {
+        state.dbTab = tab.dataset.tab;
+        syncDbTabs();
+        renderDbPanel();
       });
     });
 
-    $("globalSearch").addEventListener("input", e => {
-      state.query = e.target.value;
-      const q = state.query.trim().toLowerCase();
-      // 영웅 이름 검색 시 바로 해당 영웅 전환
-      const matchedHero = q && HEROES.find(h => h.nameKr.toLowerCase().includes(q) || h.nameEn.toLowerCase().includes(q));
-      if (matchedHero && state.activeView === "hero") {
-        state.activeHeroId = matchedHero.id;
-        state.activePresetId = null;
-        renderHeroStrip();
-        renderHeroView();
-      }
-      renderGearView();
+    $("dbSearch").addEventListener("input", e => {
+      state.search = e.target.value;
+      $("searchClear").classList.toggle("show", Boolean(state.search));
+      renderDbPanel();
+    });
+
+    $("searchClear").addEventListener("click", () => {
+      state.search = "";
+      $("dbSearch").value = "";
+      $("searchClear").classList.remove("show");
+      renderDbPanel();
+      $("dbSearch").focus();
     });
 
     document.addEventListener("keydown", e => {
-      if (e.key === "/" && document.activeElement !== $("globalSearch")) {
+      if (e.key === "/" && document.activeElement !== $("dbSearch")) {
         e.preventDefault();
-        $("globalSearch").focus();
+        $("dbSearch").focus();
+        $("dbSearch").select();
+      } else if (e.key === "Escape" && document.activeElement === $("dbSearch")) {
+        state.search = "";
+        $("dbSearch").value = "";
+        $("searchClear").classList.remove("show");
+        $("dbSearch").blur();
+        renderDbPanel();
       }
     });
 
-    // 초기화
     renderHeroStrip();
-    renderHeroView();
-    loadCommonGear();
+    renderHeroPane();
+    renderCheatBar();
+    loadAllDatabases();
   </script>
 </body>
 </html>
