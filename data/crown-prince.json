@@ -1,391 +1,286 @@
 {
   "hero": {
-    "id": "crown-prince",
-    "nameKr": "프린스",
-    "nameEn": "Crown Prince",
-    "titleKr": "太子",
-    "role": "원소 융합 · 확정 부식 · 광역 속박 CC",
-    "unlockReq": "기본 해금",
+    "id": "tao",
+    "nameKr": "피치",
+    "nameEn": "Tao",
+    "titleKr": "桃 (복숭아)",
+    "role": "고연사·다탄환 시너지 · 비검 난사 · 꽃 날리기 표식 연쇄",
+    "unlockReq": "영혼 정수 400 (또는 DLC)",
     "baseStats": {
-      "health": "65 ~ 90",
-      "shields": "65 ~ 120",
-      "shieldRate": "10%/s",
-      "shieldDelay": "3 s",
-      "movementSpeed": 5.0
+      "health": "50 ~ 75",
+      "shields": "80 ~ 105",
+      "shieldRate": "8%/s",
+      "shieldDelay": "3.5 s",
+      "movementSpeed": 5.2
     },
     "skills": {
       "primary": {
-        "nameEn": "Energy Orb",
-        "nameKr": "에너지 오브",
-        "role": "전방 광역 2초 속박 (재능 적용 시 쿨타임 13초)"
+        "nameEn": "Swords Out",
+        "nameKr": "검 날리기",
+        "role": "검의 마음 스택당 3개 비검 사출 (스택 2~6, 탄약 15발당 +1)"
       },
       "secondary": {
-        "nameEn": "Smoke Grenade",
-        "nameKr": "연막탄",
-        "role": "3초 산성 장판 · 확정 부식 상태이상 부여 (기본 3개)"
+        "nameEn": "Fatal Bloom",
+        "nameKr": "꽃 날리기",
+        "role": "6m 폭발 + 6초 표식 부여 · 12회 피격 시 추가 폭발 (기본 3개)"
       }
     }
   },
   "ascensions": {
-    "원소": [
+    "꽃의 희생": [
       {
-        "nameEn": "Wildfire",
-        "nameKr": "기름 붓기",
+        "nameEn": "Glowing Bloom",
+        "nameKr": "눈부신 꽃",
         "maxLv": 3,
-        "summaryKr": "속성 적 처치/타격 시 6초간 공속 +40/50/60% (3렙 타격 발동)",
-        "descKr": "속성 상태이상에 걸린 적을 처치/처치/타격 시 6초간 공격속도가 40/50/60% 증가합니다. (3레벨부터 타격 시에도 발동해 보스전 유지 가능)",
-        "descEn": "After killing .. killing .. hitting an enemy affected by any Elemental Effect, +40% .. +50% .. +60% RoF for 6s."
+        "summaryKr": "꽃 날리기 기초딜 +100/200/300% · 3렙 추가딜 요구 타격 -2회",
+        "descKr": "꽃 날리기의 기초 대미지가 100/200/300% 증가합니다. 3레벨 추가 효과: 꽃 날리기의 추가 피해 발동에 필요한 공격 회수가 2회 감소합니다.",
+        "descEn": "+100% .. +200% .. +300% Fatal Bloom base DMG. -2 hits required to trigger Fatal Bloom additional DMG."
       },
       {
-        "nameEn": "Elemental Rage",
-        "nameKr": "정령의 분노",
+        "nameEn": "Cursed Mark",
+        "nameKr": "혼의 속박",
         "maxLv": 3,
-        "summaryKr": "속성 상태이상 적 공격 시 모든 대미지 +30/60/120%",
-        "descKr": "속성 상태이상에 걸린 적 공격 시 대미지가 30/60/120% 증가합니다. 무속성 무기나 스킬에도 적용되는 핵심 딜 각성입니다.",
-        "descEn": "+30% .. +60% .. +120% DMG to enemies under any Elemental Effect."
+        "summaryKr": "표식 적 이속 -30/50/70% · 공격력 -30/45/60%",
+        "descKr": "꽃 날리기 표식이 붙은 적의 이동속도가 30/50/70%, 공격력이 30/45/60% 감소합니다.",
+        "descEn": "Reduce enemy's movement speed by 30% .. 50% .. 70% and DMG dealt by 30% .. 45% .. 60% when marked by Fatal Bloom."
       },
       {
-        "nameEn": "Energy Echo",
-        "nameKr": "포스 여운",
+        "nameEn": "Flower Chain",
+        "nameKr": "만개한 꽃",
+        "maxLv": 3,
+        "summaryKr": "표식 적 타격 시 15m 내 2/4/5명 동일 피해+표식 · 2회 타격 0/50/100%",
+        "descKr": "꽃 날리기 표식이 붙은 적 공격 시 대상 반경 15m 내 2/4/5명의 적에게 동일한 피해를 주고 표식을 붙입니다. 0/50/100% 확률로 2회 피해를 줍니다.",
+        "descEn": "Hitting a marked enemy deals 100% Base Weapon DMG to up to 2 .. 3 .. 4 other enemies within 15m, with 0% .. 30% .. 100% chance to hit twice, and marks them."
+      },
+      {
+        "nameEn": "No Escape",
+        "nameKr": "검과 아침 꽃",
         "maxLv": 1,
-        "summaryKr": "에너지 오브 적중 적에게 주무기 속성 피해 + 100% 상태이상",
-        "descKr": "에너지 오브가 주 무기의 원소 속성 피해를 주며 반드시 원소 상태이상을 발생시킵니다. (최대 1레벨)",
-        "descEn": "Energy Orb applies the same Elemental Effect as your weapon to all enemies it hits at a 100% chance."
+        "summaryKr": "표식 적 받는 피해 +20% · 비검이 표식 적 자동 추적",
+        "descKr": "꽃 날리기 표식이 붙은 적에게 주는 피해량이 20% 증가하고, 검 날리기로 발사하는 비검이 표식이 붙은 적에게 날아갑니다. (최대 1레벨)",
+        "descEn": "Enemies marked by Fatal Bloom take +20% DMG, and flying swords summoned by Swords Out home in on marked enemies."
       },
       {
-        "nameEn": "Pyrodominance",
-        "nameKr": "화염 지배",
+        "nameEn": "Mark Chaser",
+        "nameKr": "흩날리는 꽃",
         "maxLv": 3,
-        "summaryKr": "화염 딜 +40/80/120% · 3렙 화상/폭발 피해 2배",
-        "descKr": "화염 대미지가 40/80/120% 증가합니다. 3레벨 추가 효과: 화상 상태이상과 폭발(부식+화염) 혼합 상태이상의 피해량이 2배 증가합니다.",
-        "descEn": "+40% .. +80% .. +120% Fire DMG, and double the DMG caused by Burning Effect and Combustion Effect."
+        "summaryKr": "미표식 적 표식 부여 시 8/8/10초간 무·스킬딜 +10/20/30% (최대 40/80/150%)",
+        "descKr": "꽃 날리기 표식이 없던 적에게 표식을 적용할 때마다 8/8/10초간 무기 및 스킬 대미지가 10/20/30%씩, 최대 40/80/150%까지 증가합니다.",
+        "descEn": "Each time Fatal Bloom marks an unmarked enemy, increase weapon DMG and skill DMG by +10% .. +20% .. +30% for 8s .. 8s .. 10s, up to +40% .. +80% .. +150%."
       },
       {
-        "nameEn": "Electrodominance",
-        "nameKr": "전기 지배",
+        "nameEn": "Blade of Bloom",
+        "nameKr": "꽃을 뒤따르는 검",
         "maxLv": 3,
-        "summaryKr": "전기 딜 +40/80/120% · 3렙 감전 적 무기딜 +120%",
-        "descKr": "전기 대미지가 40/80/120% 증가합니다. 3레벨 추가 효과: 감전 상태이상에 걸린 적 공격 시 무기 대미지가 120% 증가합니다.",
-        "descEn": "+40% .. +80% .. +120% Lightning DMG, and +120% Weapon DMG against enemies under Shock Effect."
-      },
-      {
-        "nameEn": "Acidominance",
-        "nameKr": "산성 지배",
-        "maxLv": 3,
-        "summaryKr": "부식 딜 +40/80/120% · 3렙 치명타 시 연막탄 자동 폭발(3초 쿨)",
-        "descKr": "부식 대미지가 40/80/120% 증가합니다. 3레벨 추가 효과: 치명타 피해를 받은 적의 위치에 연막탄 1개를 자동 폭발시킵니다(적당 쿨타임 3초).",
-        "descEn": "+40% .. +80% .. +120% Corrosion DMG, and critical hits against an enemy will create a toxic cloud equivalent to a detonated smoke grenade (once every 3s)."
+        "summaryKr": "표식 부여 시 검의 마음 스택 비례 1/2/2.5배 비검 소환",
+        "descKr": "적에게 꽃 날리기 표식을 붙이면 현재/현재/최대 검의 마음 스택 기준 비검 수의 1/2/2.5배만큼 비검을 생성해 표식 적에게 피해를 줍니다.",
+        "descEn": "After casting Fatal Bloom on an enemy, summon flying swords equal to 100% .. 200% .. 250% of current/current/maximum Blade Heart stacks."
       }
     ],
-    "연막": [
+    "검의 단련": [
       {
-        "nameEn": "Backpack Expansion",
-        "nameKr": "가방 확장",
+        "nameEn": "Empathy with Sword",
+        "nameKr": "인검합일",
         "maxLv": 3,
-        "summaryKr": "연막탄 최대 소지량 +4/8/12 · 3렙 2개 소모당 1개 반환",
-        "descKr": "연막탄의 최대 소지량이 4/8/12개 증가합니다. 3레벨 추가 효과: 연막탄을 2개 소모할 때마다 연막탄을 1개씩 획득합니다.",
-        "descEn": "+4 .. +8 .. +12 Smoke Grenade Capacity. Recover 1 grenade for every 2 grenades thrown."
+        "summaryKr": "피격 시 10% 확률 비검 1자루 발사 · 비검딜 +0/50/100% (3렙 전공격)",
+        "descKr": "무기 공격으로 피해를 줄 때마다 10% 확률로 비검을 1자루 발사하며 비검 피해가 0/50/100% 증가합니다. 3레벨 추가 효과: 무기 공격을 포함한 모든 공격에도 발동합니다.",
+        "descEn": "When dealing weapon/any DMG, 10% chance to summon a flying sword with +0% .. +50% .. +100% skill DMG."
       },
       {
-        "nameEn": "Hex Smoke",
-        "nameKr": "저주의 안개",
+        "nameEn": "Sword Enthusiast",
+        "nameKr": "검의 활력",
         "maxLv": 3,
-        "summaryKr": "피격 적 공격력 -40/50/60% · 받는 피해 +20/40/60%",
-        "descKr": "연막탄에 피격된 적은 4/4/20초간 공격력이 40/50/60% 감소하고 받는 피해량이 20/40/60% 증가합니다. 아군 전체 딜이 오르는 곱연산 디버프입니다.",
-        "descEn": "Enemies hit by Smoke Grenades deal -40% .. -50% .. -60% damage and take +20% .. +40% .. +60% damage for 6 .. 6 .. 20 seconds."
+        "summaryKr": "비검 생성당 8/8/10초간 무·스킬딜 +1.5/2.5/4% (3렙 럭키샷 +2%)",
+        "descKr": "비검이 생성될 때마다 8/8/10초간 무기 및 스킬 대미지가 1.5/2.5/4%씩 증가합니다. 3레벨 추가 효과: 생성당 럭키샷 확률도 2%씩 증가합니다.",
+        "descEn": "For every flying sword summoned, increase weapon DMG and skill DMG by +1.5% .. +2.5% .. +4% and lucky shot chance by +2%."
       },
       {
-        "nameEn": "Elemental Shield",
-        "nameKr": "원소 방패",
+        "nameEn": "Warlike Blade",
+        "nameKr": "무기의 의지",
         "maxLv": 3,
-        "summaryKr": "연막탄 사용 시 최대 실드 +30/60/90 · 3렙 상태이상 면역",
-        "descKr": "연막탄 사용 시 6/6/20초간 실드 최대치가 30/60/90 증가합니다. 3레벨 추가 효과: 지속시간 동안 자신에게 적용된 모든 상태이상 효과가 무효가 됩니다.",
-        "descEn": "After using the Smoke Grenade, +30 .. +60 .. +90 max shield and immunity to Elemental Effects for 6s .. 6s .. 20s."
+        "summaryKr": "탄약 10발당 3초간 공속·정확도 +10/15/20% (최대 3/3/5중첩) · 탄약 반환",
+        "descKr": "탄약을 10발 소모할 때마다 3초간 사격 속도와 정확도가 10/15/20%씩(최대 3/3/5중첩) 증가하고, 5/10/15% 확률로 소모 탄약을 반환합니다.",
+        "descEn": "For every 10 ammo consumed, for 3s, +10% .. +15% .. +20% RoF and accuracy, and 5% .. 10% .. 15% chance to recover ammo (up to 3 .. 3 .. 5 stacks)."
       },
       {
-        "nameEn": "Toxic Smoke",
-        "nameKr": "극독 연무",
-        "maxLv": 3,
-        "summaryKr": "연막탄 기초 딜 +300/400/500% · 3렙 초당 +100%p 누적",
-        "descKr": "연막탄의 기초 대미지가 300/400/500% 증가합니다. 3레벨 추가 효과: 연막탄 폭발 후 지속 중인 매 초마다 피해량이 100%p씩 추가로 증가합니다.",
-        "descEn": "Smoke Grenades deal +300% .. +400% .. +500% base DMG and gain +100% base DMG per second after detonation."
-      },
-      {
-        "nameEn": "Acidic Explosion",
-        "nameKr": "산성 폭발",
+        "nameEn": "Swordsman",
+        "nameKr": "검의 신",
         "maxLv": 1,
-        "summaryKr": "연막탄 영향 일반몹 사망 시 주변에 연막탄 1회분 총합 폭발",
-        "descKr": "연막탄의 영향을 받은 일반 몬스터는 사망 후 폭발하여 주위 적에게 연막탄 1회분의 총합 피해량과 동일한 피해를 줍니다. (최대 1레벨)",
-        "descEn": "Enemies affected by your grenades become volatile and will explode after being defeated."
+        "summaryKr": "보유 검의 마음 1스택당 무기 및 스킬 대미지 +8%",
+        "descKr": "현재 보유 중인 검의 마음 스택 수당 무기 및 스킬 대미지가 8%씩 증가합니다. (최대 1레벨)",
+        "descEn": "For every stack of Blade Heart you own, increase weapon DMG and skill DMG by +8%."
       },
       {
-        "nameEn": "Smoke Genius",
-        "nameKr": "연기 마스터",
+        "nameEn": "Sword Guard",
+        "nameKr": "굳건한 검",
         "maxLv": 3,
-        "summaryKr": "연막탄 지속 +1/2/3초 · 피해 틱 간격 -20/30/50%",
-        "descKr": "연막탄의 지속시간이 1/2/3초 증가하고 피해 발동 간격이 20/30/50% 감소합니다. 극독 연무와 곱연산으로 작동해 총합 딜이 폭증합니다.",
-        "descEn": "Smoke Grenades last for 1 .. 2 .. 3 more seconds, and damage interval is decreased by 20% .. 30% .. 50%."
+        "summaryKr": "비검 생성당 실드 +2/3/4 회복 & 최대실드 +2/3/4 · 20중첩 시 회복속도 +50%",
+        "descKr": "비검이 생성될 때마다 실드를 2/3/4 회복하고 6/7/8초간 최대 실드가 2/3/4 증가합니다. 20회 이상 중첩 시 실드 회복 속도가 50% 증가합니다.",
+        "descEn": "For every flying sword summoned, recover 2 .. 3 .. 4 shield and +2 .. 3 .. 4 max shield for 6s .. 7s .. 8s; +50% recharge speed above 20 stacks."
+      },
+      {
+        "nameEn": "Ammo Extractor",
+        "nameKr": "이화접목",
+        "maxLv": 3,
+        "summaryKr": "처치 시 탄창 50/75/100% 회복 · 회복탄 사용 중 무기딜 +40/50/100%",
+        "descKr": "적을 처치하면 현재 무기의 탄창 탄약을 50/75/100% 즉시 회복하고, 회복된 탄약을 사용하는 동안 무기 대미지가 40/50/100% 증가합니다.",
+        "descEn": "Killing an enemy instantly recovers 50% .. 75% .. 100% ammo to magazine and increases subsequent weapon DMG by +40% .. +50% .. +100%."
       }
     ],
-    "도력": [
+    "검의 비": [
       {
-        "nameEn": "Chained Duration",
-        "nameKr": "강력한 속박",
+        "nameEn": "Sword Shadow",
+        "nameKr": "검의 그림자",
         "maxLv": 3,
-        "summaryKr": "오브 속박 지속 +2/4/6초 · 3렙 오브 쿨타임 -30%",
-        "descKr": "에너지 오브의 속박 지속시간이 2/4/6초 증가합니다. 3레벨 추가 효과: 에너지 오브의 쿨타임이 30% 감소합니다.",
-        "descEn": "Energy Orb freezes enemies for 2 .. 4 .. 6 more seconds, and -30% cooldown time."
+        "summaryKr": "검 날리기 비검 수 스택당 +1/2/3개 추가 (3렙 시 2배)",
+        "descKr": "검 날리기로 발사하는 비검의 개수가 검의 마음 스택 하나당 1/2/3개씩 증가합니다.",
+        "descEn": "Each stack of Blade Heart summons 1 .. 2 .. 3 additional flying swords with Swords Out."
       },
       {
-        "nameEn": "Blinding Sphere",
-        "nameKr": "거대 구슬",
+        "nameEn": "Epic Swordcraft",
+        "nameKr": "어둠 속의 검",
         "maxLv": 3,
-        "summaryKr": "폭발 범위 +2/4/6m · 장애물 무시 · 3렙 피격 적당 딜 +50%",
-        "descKr": "에너지 오브 폭발이 지형과 장애물을 무시하며 폭발 범위가 2/4/6m 증가합니다. 3레벨 추가 효과: 피격된 적 1명당 해당 오브 피해량이 50%씩 증가합니다.",
-        "descEn": "Explosion radius for Energy Orb is increased by +2m .. +4m .. +6m, freeze effect and DMG will bypass barriers. +50% Skill DMG for each target it hits."
+        "summaryKr": "비검 기초 대미지 +100/200/300%",
+        "descKr": "비검의 기초 대미지가 100/200/300% 증가합니다.",
+        "descEn": "+100% .. +200% .. +300% Flying Sword base DMG."
       },
       {
-        "nameEn": "Power Source",
-        "nameKr": "힘의 원천",
+        "nameEn": "Amplified Sword",
+        "nameKr": "쪼개지는 검",
         "maxLv": 3,
-        "summaryKr": "에너지 오브 최대 소지량 +1/2/5개",
-        "descKr": "에너지 오브의 최대 소지량이 1/2/5개 증가합니다. (최대 3레벨)",
-        "descEn": "Energy Orb gains 1 .. 2 .. 5 more charges."
+        "summaryKr": "1/1/1.5초 내 연속 비검 피격당 해당 적 비검딜 +4/7/10% 누적",
+        "descKr": "비검 피해를 받은 적이 1/1/1.5초 내에 다음 비검 피해를 받을 때마다 해당 적에게 가하는 비검 피해가 4/7/10%씩 누적 증가합니다(해당 시전 종료 시 초기화).",
+        "descEn": "After hitting an enemy with a flying sword, enemy takes +4% .. +7% .. +10% DMG from flying swords within 1s .. 1s .. 1.5s (stacked)."
       },
       {
-        "nameEn": "Energy Bolt",
-        "nameKr": "오브 응축",
+        "nameEn": "Sword Defense",
+        "nameKr": "대지의 검",
         "maxLv": 3,
-        "summaryKr": "오브 기초 딜 +200/400/600% · 레벨별 2~4회 다중 폭발",
-        "descKr": "에너지 오브 기초 대미지가 200/400/600% 증가하며 50% 확률로 2회 폭발합니다. 2레벨 35% 3회 폭발, 3레벨 15% 4회 폭발 확률이 추가됩니다.",
-        "descEn": "Energy Orb deals +200% .. +400% .. +600% damage. 50% chance to explode twice. 20% .. 35% chance to explode 3 times. 15% chance to explode 4 times."
+        "summaryKr": "비검 발사 중 받피감 30/50/70% · 3렙 발사 중 체력 1 미만 불사",
+        "descKr": "검 날리기로 비검을 발사하는 동안 받는 대미지가 30/50/70% 감소합니다. 3레벨 추가 효과: 발사 중 체력이 1 미만으로 떨어지지 않습니다.",
+        "descEn": "+15% .. +20% .. +25% DMG Resistance and HP will not drop below 1 while casting Swords Out."
       },
       {
-        "nameEn": "Energy Blade",
+        "nameEn": "Furious Wave",
         "nameKr": "빛의 검",
-        "maxLv": 3,
-        "summaryKr": "오브 후 다음 무기 1회 딜 +300/400/500% · 주변 광역 50/75/100%",
-        "descKr": "에너지 오브 시전 후 다음 1회의 무기 대미지가 300/400/500% 증가하고 대상 주위 적에게 50/75/100%의 광역 피해를 줍니다.",
-        "descEn": "After casting Energy Orb, +300% .. +400% .. +500% weapon DMG on the next hit and deal +50% .. +75% .. +100% DMG to enemies adjacent to initial target."
+        "maxLv": 1,
+        "summaryKr": "비검 40% 확률 2배딜 · 표식 적 추가 20% 확률 3배딜",
+        "descKr": "비검이 40% 확률로 2배 피해를 주고, 꽃 날리기 표식이 붙은 적에게는 추가로 20% 확률로 3배 피해를 줍니다. (최대 1레벨)",
+        "descEn": "Flying sword has 40% chance to deal double DMG, and additional 20% chance to deal 3x DMG when hitting marked enemies."
       },
       {
-        "nameEn": "Advanced Shield",
-        "nameKr": "고급 방패",
-        "maxLv": 1,
-        "summaryKr": "오브 후 6초간 실드 회복속도 +60% · 중단 불가 · 회복간격 -60%",
-        "descKr": "에너지 오브 시전 후 6초간 실드 회복속도가 60% 증가하고 피격 시 회복이 중단되지 않으며 실드 회복간격이 60% 감소합니다. (최대 1레벨)",
-        "descEn": "After casting Energy Orb, 60% Shield recharge speed, -60% Shield recharge delay, and Shield recovery won't be interrupted for 6 seconds."
+        "nameEn": "Luminous Heart",
+        "nameKr": "밝은 검의 마음",
+        "maxLv": 3,
+        "summaryKr": "검의 마음 최소/최대 스택 +1/2/3 · 3렙 획득 요구 탄약 -5",
+        "descKr": "검의 마음의 최소, 최대 스택이 1/2/3씩 증가합니다. 3레벨 추가 효과: 스택 획득에 필요한 탄약 소모량이 5 감소합니다.",
+        "descEn": "Blade Heart base stack +1 .. +2 .. +3, max stack +1 .. +2 .. +3. Ammo consumption required -5 at Lv.3."
       }
     ]
   },
   "spiritualBlessings": [
     {
-      "nameEn": "Splinter Orb",
-      "nameKr": "분열의 마법구슬",
-      "cost": 60,
-      "summaryKr": "오브 부채꼴 2개 추가 발사 · 적중 적 1명당 쿨타임 -1초",
-      "descKr": "에너지 오브 시전 시 부채꼴 범위로 오브 2개를 추가로 발사하며, 폭발에 적중당한 적 1명당 에너지 오브 쿨타임이 1초씩 감소합니다. 오브 응축 다중 폭발에도 중복 적용됩니다.",
-      "descEn": "When casting Energy Orb, an additional energy orb will be launched respectively to the left and right of the main one at the same time. -1s Energy Orb cooldown for every enemy hit."
+      "nameEn": "Blossom Enthusiast",
+      "nameKr": "만천 날린 꽃",
+      "cost": 150,
+      "summaryKr": "미표식 적 사격 시 표식 부여 · 추가딜 요구 타격 -6회",
+      "descKr": "꽃 날리기 표식이 없는 적에게 사격 시 대상에게 표식을 생성하고, 꽃 날리기 추가 피해 발동에 필요한 공격 회수가 6회 감소합니다. (눈부신 꽃 3렙과 합치면 4타마다 추가 폭발)",
+      "descEn": "Hitting an unmarked enemy will mark them with Fatal Bloom. -6 hits required to trigger Fatal Bloom additional DMG."
     },
     {
-      "nameEn": "Smogbound Zone",
-      "nameKr": "자욱한 연막",
+      "nameEn": "Ice Blade",
+      "nameKr": "골극비검",
+      "cost": 150,
+      "summaryKr": "비검당 엘리트/보스 고정딜(인원×5000) · 일반몹 현재체력 10%",
+      "descKr": "비검이 엘리트·보스에게 (참여 인원 × 5000) 고정 추가 피해를 주고, 일반 몬스터에게는 현재 체력의 10% 추가 피해를 줍니다. 1~2막에서 압도적이며 후반·다인팟에서는 효율이 낮아집니다.",
+      "descEn": "Flying Swords deal an additional 10% of current HP as True DMG; Elites/Bosses up to (5000 * squad size) True DMG."
+    },
+    {
+      "nameEn": "SwordMastery",
+      "nameKr": "검술 전공",
+      "cost": 90,
+      "summaryKr": "비검 발사 중 공속 +50% · 스택 2개당 최대 3스택 추가 축적",
+      "descKr": "검 날리기로 비검을 발사하는 동안 무기 공격속도가 50% 증가하고, 스택 2개 쌓일 때마다 재시전 전까지 최대 3스택을 추가로 쌓을 수 있습니다(쿨타임 중에도 스택 충전).",
+      "descEn": "+50% RoF while using Swords Out, +1 extra stack of Blade Heart (up to 3) for next Swords Out; gain stacks even on CD."
+    },
+    {
+      "nameEn": "ThornyBloom",
+      "nameKr": "비꽃의 가시",
       "cost": 120,
-      "summaryKr": "연막 범위 +40% · 지속 +5초 · 피감 20% · 적 속성방어 -50%/확률 2배",
-      "descKr": "연막탄 범위가 40%, 지속시간이 5초 증가합니다. 연막 내부 아군은 받는 피해 20% 감소, 연막 안 적은 속성 방어력 50% 감소 및 속성 발동 확률이 2배(+100%)가 됩니다.",
-      "descEn": "+40% Smoke Grenade effective range, +5s duration; +20% DMG Resistance inside smoke; enemies inside take +50% Elemental DMG and +100% elemental effect chance."
-    },
-    {
-      "nameEn": "Elemental Maestro",
-      "nameKr": "속성 대사",
-      "cost": 150,
-      "summaryKr": "방어 상성 역상성 삭제 · 2속성 동시 피증 +60% / 3속성 +90%",
-      "descKr": "적의 방어 타입(실드/갑옷/체력)에 따른 속성 역상성(-25%)이 삭제되며, 2개 속성 피해를 동시에 입으면 누적 피해 +60%, 3개 속성 동시 피해 시 +90% 곱연산 상승합니다.",
-      "descEn": "Elemental DMG won't get affected by defense type resistance. +60% DMG to enemies in 2 types of elemental effect. +90% DMG to enemies in 3 types."
-    },
-    {
-      "nameEn": "Elemental Orb",
-      "nameKr": "원소의 마법 구슬",
-      "cost": 150,
-      "summaryKr": "무기 타격 시 원소 구슬 발사(쿨 3초) · 최대 25스택(속성딜 +125%)",
-      "descKr": "무기로 피해를 줄 때마다 원소의 마법 구슬이 발생합니다(기본 쿨 3초, 재장전 시 화염→부식→전기 순환). 상태이상 적 처치/엘리트 타격 시 10초간 속성 딜 +5%·쿨감 -0.1초(최대 25스택).",
-      "descEn": "Dealing Weapon DMG creates an Elemental Orb (CD: 3s, element rotates on reload). Up to 25 stacks granting +125% Elemental DMG and -2.5s CD."
+      "summaryKr": "꽃 날리기 사용당 기초딜 +160% (최대 10스택) · 표식 만료/갱신 시 2회 추가타",
+      "descKr": "30초간 꽃 날리기 사용마다 기초 피해량이 160% 증가(최대 10스택). 표식이 사라지거나 갱신될 때 표식 기간 중 비검 피격 횟수 배율로 꽃 날리기 피해를 2회 추가로 입힙니다.",
+      "descEn": "+160% base DMG of Fatal Bloom per use for 30s (up to 10 stacks); strikes twice on mark end/refresh scaled by sword hits."
     }
   ],
   "builds": [
     {
-      "id": "fusion",
-      "name": "1. 원소 융합 · 무기 빌드",
-      "tagline": "연막탄(부식) + 화염/전기 무기로 폭발·독기·조종 3융합을 동시에 터뜨리는 만능 주력 빌드",
+      "id": "swords-out",
+      "name": "1. 검 날리기 · 비검 빌드",
+      "tagline": "초고연사 무기로 검의 마음 스택을 채워 비검 폭격을 퍼붓고 검의 활력 스택을 쌓는 주력 빌드",
       "blessingsPriority": [
-        { "rank": 1, "nameEn": "Elemental Maestro", "reason": "역상성 삭제 + 2~3속성 동시 피격 시 +60%/+90% 곱연산 딜 핵심" },
-        { "rank": 2, "nameEn": "Elemental Orb", "reason": "사격만으로 원소 구슬 자동 투하 · 재장전 순환으로 3속성 유지" },
-        { "rank": 3, "nameEn": "Smogbound Zone", "reason": "연막 내 적 속성 방어력 -50% 및 상태이상 확정 발동 보조" }
+        { "rank": 1, "nameEn": "Ice Blade", "reason": "1~2막 초반 구간을 비검 고정딜로 손쉽게 돌파(후반·다인팟은 효율 하락 주의)" },
+        { "rank": 2, "nameEn": "SwordMastery", "reason": "비검 발사 중 공속 +50% · 쿨타임 중에도 스택 적립 및 최대 +3 추가 스택" },
+        { "rank": 3, "nameEn": "Blossom Enthusiast", "reason": "표식 적 추가딜(+20%) 및 비검 표식 추적·다수 적 폭딜 보조" }
       ],
       "ascensionPriority": [
-        { "rank": 1, "nameEn": "Pyrodominance", "target": "3렙 핵심", "reason": "화염 딜 +120% 및 3렙 시 화상·폭발(부식+화염) 피해 2배" },
-        { "rank": 1, "nameEn": "Elemental Rage", "target": "3렙 핵심", "reason": "상태이상 적 대상 모든 피해 +120% 증가" },
-        { "rank": 1, "nameEn": "Hex Smoke", "target": "1~3렙", "reason": "연막 맞은 적 공격력 -60% & 받는 피해 +60% 곱연산 디버프" },
-        { "rank": 2, "nameEn": "Electrodominance", "target": "3렙 시너지", "reason": "전기 무기/속성 공유 사용 시 감전 적 무기딜 +120%" },
-        { "rank": 2, "nameEn": "Acidominance", "target": "3렙 시너지", "reason": "치명타마다 적 위치에 연막탄 자동 투하(Q 안 던져도 부식 유지)" },
-        { "rank": 2, "nameEn": "Wildfire", "target": "3렙 시너지", "reason": "3렙 달성 시 처치 없이 타격만으로 공속 +60% 상시 유지" },
-        { "rank": 3, "nameEn": "Elemental Shield", "target": "생존/유틸", "reason": "연막 사용 시 실드 +90 및 3렙 상태이상 면역" },
-        { "rank": 3, "nameEn": "Chained Duration", "target": "1렙 유틸", "reason": "엘리트·위험 패턴 끊기용 속박 시간 보강" }
+        { "rank": 1, "nameEn": "Luminous Heart", "target": "3렙 필수", "reason": "검의 마음 최소·최대 스택 +3 및 3렙 스택 요구 탄약 -5로 비검 수 폭증" },
+        { "rank": 1, "nameEn": "Sword Shadow", "target": "3렙 필수", "reason": "스택당 비검 +3개(3렙 시 발사량 2배) · 검의 활력 중첩 속도 극대화" },
+        { "rank": 1, "nameEn": "Sword Enthusiast", "target": "3렙 핵심", "reason": "생성된 비검 수당 무·스킬딜 +4%(3렙 럭키샷 +2%) 곱연산/중첩 딜 핵심" },
+        { "rank": 2, "nameEn": "Warlike Blade", "target": "3렙 시너지", "reason": "탄약 10발 소모당 공속·정확도 +20%(최대 5중첩) 및 탄약 반환으로 스택 수급 가속" },
+        { "rank": 2, "nameEn": "Swordsman", "target": "1렙 핵심", "reason": "검의 마음 스택당 무·스킬딜 +8% (최대 1레벨 고효율)" },
+        { "rank": 2, "nameEn": "No Escape", "target": "1렙 핵심", "reason": "표식 적 받는 피해 +20% 및 비검 표식 유도" },
+        { "rank": 3, "nameEn": "Sword Guard", "target": "생존/탱크마법사", "reason": "비검 수만큼 실드 회복·최대실드 증가로 물몸 생존 보완" },
+        { "rank": 3, "nameEn": "Ammo Extractor", "target": "탄약 유지", "reason": "처치 시 탄창 회복 + 회복탄 무기딜 증가" }
       ],
       "weaponLoadouts": [
         {
           "tier": "S",
-          "gemini": "속성 공유",
-          "mainWeapons": ["썬더 건틀릿", "레이저 건틀릿", "불꽃 비늘", "데몬 로어"],
-          "subWeapons": ["무너지는 신선", "플로잉 라이트", "짐새의 망령"],
-          "why": "근접 속성 무기의 높은 확률(50%)을 건틀릿·연사총에 복사해 스왑 없이 폭발·독기·조종 3융합 동시 발동"
-        },
-        {
-          "tier": "A",
           "gemini": "포자",
-          "mainWeapons": ["레인보우", "레이저 건틀릿", "썬더 건틀릿", "엔젤릭 아우라"],
+          "mainWeapons": ["엔젤릭 아우라", "레인보우", "레이저 건틀릿"],
           "subWeapons": ["청란", "지옥", "와일드 헌터", "헤지호그"],
-          "why": "초고연사 주무기 + 다탄환 샷건 보조로 30스택 포자 추가타를 쏟아붓는 에임 프리 보스 폭딜"
+          "why": "초고연사 무기로 검의 마음 스택과 포자 30스택 추가타를 동시에 쌓아 잡몹·보스 모두 녹이는 조합"
         },
         {
-          "tier": "B",
+          "tier": "A",
           "gemini": "치명타 배율 공유",
-          "mainWeapons": ["데몬 로어", "불꽃 비늘", "철기사"],
+          "mainWeapons": ["데몬 로어", "메스", "엔젤릭 아우라"],
           "subWeapons": ["스트라이크 윙", "뇌찰"],
-          "why": "스트라이크 윙(5.0x)·뇌찰(4.5x) 치명타 배율을 연사 주무기에 합산해 보스 약점 극딜"
-        }
-      ],
-      "weaponTiers": {
-        "S": ["썬더 건틀릿", "레이저 건틀릿", "불꽃 비늘", "데몬 로어", "무너지는 신선", "플로잉 라이트"],
-        "A": ["레인보우", "엔젤릭 아우라", "쌍두사", "파이어 드래곤", "청란", "지옥", "짐새의 망령"],
-        "B": ["율령", "베놈 아우라", "플레임 불렛", "스트라이크 윙", "뇌찰", "방사능 건틀릿"]
-      },
-      "scrollTiers": {
-        "S": ["정령의 힘", "정령의 구속", "원소 탄창", "불굴의 육체", "고급 탄약고", "아홉 고양이", "양날의 검", "어장과 웅장"],
-        "A": ["속성 집중", "정령의 성물", "정령의 큐브", "전기 코일", "화염 고리", "산성 영역", "두배의 환희", "신의 걸음", "추진장치", "황금 수탉"],
-        "B": ["정령의 번뇌", "정령의 선물", "화염 조각", "전기 조각", "산성 조각", "활력 충만", "타조 기사"]
-      },
-      "steps": [
-        "1. 교전 시작: 적 발밑에 연막탄(Q)을 깔아 부식 + 저주의 안개 디버프 부여",
-        "2. 3융합 폭딜: 속성 공유 건틀릿·화염/전기 무기로 폭발(광역) + 독기(체력 비례) 동시 발동",
-        "3. 보스·위험 대응: 돌진 엘리트는 오브(E) 속박, 공중/해상 보스(비룡·규룡·UFO)는 주무기 사격 집중"
-      ]
-    },
-    {
-      "id": "smoke",
-      "name": "2. 극독 연막탄 · Q 빌드",
-      "tagline": "연막탄 지속시간과 틱 간격을 압축해 독장판 하나로 맵 전체를 녹이는 스킬 몰빵 빌드",
-      "blessingsPriority": [
-        { "rank": 1, "nameEn": "Smogbound Zone", "reason": "범위 +40% · 지속 +5초(틱 수 폭증) · 적 속성 방어력 -50% 핵심" },
-        { "rank": 2, "nameEn": "Elemental Maestro", "reason": "실드·갑옷 적에게도 부식 100% 적용 + 다중 원소 피증 +60%/+90%" },
-        { "rank": 3, "nameEn": "Elemental Orb", "reason": "연막 위에 화염·전기 구슬을 자동 투하해 폭발·독기 자동 발동" }
-      ],
-      "ascensionPriority": [
-        { "rank": 1, "nameEn": "Toxic Smoke", "target": "3렙 필수", "reason": "기초딜 +500% 및 3렙 시 매 초마다 피해 +100%p 누적 증가" },
-        { "rank": 1, "nameEn": "Smoke Genius", "target": "3렙 필수", "reason": "지속 +3초 & 틱 간격 -50% — 극독 연무와 곱연산으로 총합 딜 폭증" },
-        { "rank": 1, "nameEn": "Acidominance", "target": "3렙 핵심", "reason": "부식 딜 +120% 및 치명타마다 연막탄 자동 추가 폭발" },
-        { "rank": 2, "nameEn": "Hex Smoke", "target": "1~3렙", "reason": "연막 안 적 받는 피해 +60% · 공격력 -60% 생존/딜 동시 확보" },
-        { "rank": 2, "nameEn": "Elemental Rage", "target": "1~3렙", "reason": "부식 상태 적에게 연막탄 틱 대미지 +120% 추가 증폭" },
-        { "rank": 2, "nameEn": "Acidic Explosion", "target": "1렙 마스터", "reason": "잡몹 사망 시 연막탄 1회분 총합 피해로 연쇄 폭발(필드 정리 0티어)" },
-        { "rank": 3, "nameEn": "Backpack Expansion", "target": "유틸", "reason": "연막 소지량 +12 & 3렙 시 2개당 1개 반환으로 무한 투척" },
-        { "rank": 3, "nameEn": "Elemental Shield", "target": "생존", "reason": "연막 난사 중 실드 +90 & 상태이상 면역" }
-      ],
-      "weaponLoadouts": [
-        {
-          "tier": "S",
-          "gemini": "속성 공유",
-          "mainWeapons": ["썬더 건틀릿", "레이저 건틀릿", "엔젤릭 아우라"],
-          "subWeapons": ["무너지는 신선", "플로잉 라이트", "짐새의 망령"],
-          "why": "연막을 던진 뒤 약점을 긁어 산성 지배 3렙 연막 자동 생성 + 화염·전기로 폭발·독기 동시 트리거"
-        },
-        {
-          "tier": "A",
-          "gemini": "포자",
-          "mainWeapons": ["레인보우", "엔젤릭 아우라"],
-          "subWeapons": ["청란", "헤지호그"],
-          "why": "연막이 닿지 않는 공중·해상 보스(비룡/규룡/UFO) 구간을 안전하게 밀기 위한 보조 화력 세팅"
+          "why": "높은 연사·치명타 효율의 SMG에 고배율 저격 치명타를 더해 단일 보스 화력을 끌어올림"
         },
         {
           "tier": "B",
-          "gemini": "무기 스킬 자원 공유",
-          "mainWeapons": ["봉황 울음소리", "불꽃 비늘", "율령"],
-          "subWeapons": ["혼천의", "두루미 주문"],
-          "why": "각인 칸이 많은 지팡이·무기를 양손에 들고 '신성한 에너지' 스크롤로 연막 스킬 딜을 극대화"
+          "gemini": "탄창 공유",
+          "mainWeapons": ["데몬 로어", "하마왕"],
+          "subWeapons": ["엔젤릭 아우라"],
+          "why": "대용량 탄창과 데몬 로어 스택으로 사격 유지력을 늘리는 세팅"
         }
       ],
       "weaponTiers": {
-        "S": ["썬더 건틀릿", "레이저 건틀릿", "무너지는 신선", "플로잉 라이트", "봉황 울음소리"],
-        "A": ["엔젤릭 아우라", "레인보우", "불꽃 비늘", "짐새의 망령", "혼천의"],
-        "B": ["율령", "청란", "헤지호그", "두루미 주문", "방사능 건틀릿"]
+        "S": ["엔젤릭 아우라", "레인보우", "레이저 건틀릿", "데몬 로어", "메스"],
+        "A": ["청란", "지옥", "일루전", "와일드 헌터", "하마왕"],
+        "B": ["헤지호그", "썬더 건틀릿", "스트라이크 윙", "뇌찰"]
       },
       "scrollTiers": {
-        "S": ["영혼 성서", "두배의 환희", "정령의 힘", "불굴의 육체", "제비 뽑기", "역량고갈", "서프라이즈 보너스", "신성한 에너지"],
-        "A": ["속성 집중", "정령의 성물", "탱크 마법사", "기습 공격", "마법차단 총알", "효율적 사격", "넘쳐나는 물", "교차화력", "아홉 고양이"],
-        "B": ["산성 조각", "산성 영역", "저장 짚신", "티끌 모아 태산", "서프라이즈", "합리적인 소비"]
+        "S": ["아홉 고양이", "불굴의 육체", "강인한 육체", "거인 학살자", "폭발성 탄환", "흐르는 시간", "교차화력"],
+        "A": ["제네시스", "총알 은행", "마법 탄창", "순리 역행", "개량 탄창", "추진장치", "고급 런닝화", "실버 메달"],
+        "B": ["난폭한 장갑", "퍼스트 샷", "허세쟁이", "방사능 건틀릿"]
       },
       "steps": [
-        "1. 바닥 착탄 조준: 연막탄은 적 몸에 맞으면 튕기므로 반드시 발밑 바닥·벽에 맞춰 장판 전개",
-        "2. 3렙 시너지 극대화: 극독 연무 3렙 + 연기 마스터 3렙 + 자욱한 연막 조합 시 총합 딜 폭증",
-        "3. 공중 보스 대응: 2막 비룡·3막 규룡·4막 UFO는 치명타 연사로 산성 지배 3렙 또는 주무기로 처리"
+        "1. 표식 & 스택 축적: 꽃 날리기(Q)를 묻힌 뒤 고연사 무기로 사격해 검의 마음 스택을 채웁니다(사격만 해도 스택 충전).",
+        "2. 비검(E) 사출: 스택이 충분히 쌓였을 때 검 날리기(E)를 써 다수의 비검을 날리고 검의 활력 스택을 누적합니다.",
+        "3. 탄약·생존 주의: 탄 소모가 매우 빠르므로 이화접목·탄 효율 스크롤과 실드/생존 옵션을 챙기세요(탄 무효화 스크롤은 스택 수급 감소)."
       ]
     },
     {
-      "id": "orb",
-      "name": "3. 무한 속박 · E 오브 빌드",
-      "tagline": "분열 마법구슬 3연발로 쿨타임을 즉시 초기화하며 적을 영구 속박·폭파하는 빌드",
+      "id": "fatal-bloom",
+      "name": "2. 꽃 날리기 · 표식 폭발 빌드",
+      "tagline": "다탄환·연사 타격 횟수로 꽃 날리기 표식의 12회 추가 폭발을 빠르게 터뜨리는 Q 스킬 빌드",
       "blessingsPriority": [
-        { "rank": 1, "nameEn": "Splinter Orb", "reason": "오브 3갈래 발사 + 적중 적 1명당 쿨 -1초 (빌드 핵심 출발점)" },
-        { "rank": 2, "nameEn": "Elemental Maestro", "reason": "포스 여운 오브 속성 피해의 역상성 삭제 + 다중 속성 피증" },
-        { "rank": 3, "nameEn": "Elemental Orb", "reason": "오브 사이사이에 원소 구슬 추가로 2~3속성 동시 피증 충족" }
+        { "rank": 1, "nameEn": "Blossom Enthusiast", "reason": "사격만으로 미표식 적 표식 부여 + 추가딜 요구 타격 -6회 (눈부신 꽃 3렙 시 4타마다 폭발)" },
+        { "rank": 2, "nameEn": "ThornyBloom", "reason": "꽃 날리기 사용당 기초딜 +160% (최대 10스택) 및 표식 만료/갱신 시 2회 추가타" },
+        { "rank": 3, "nameEn": "Ice Blade", "reason": "비검 연계 시 엘리트·보스 고정딜 및 일반몹 10% 추가 피해 보조" }
       ],
       "ascensionPriority": [
-        { "rank": 1, "nameEn": "Energy Bolt", "target": "3렙 필수", "reason": "기초딜 +600% 및 다중 폭발 — 추가 폭발마다 분열 마법구슬 쿨감 중복 적용" },
-        { "rank": 1, "nameEn": "Chained Duration", "target": "3렙 필수", "reason": "속박 시간 +6초 및 3렙 쿨타임 -30%로 무한 속박 사이클 완성" },
-        { "rank": 1, "nameEn": "Blinding Sphere", "target": "1~3렙", "reason": "폭발 범위 +6m & 벽 관통 — 다수 적중 시 쿨타임 즉시 초기화" },
-        { "rank": 2, "nameEn": "Power Source", "target": "1~3렙", "reason": "오브 최대 소지량 +5개로 보스전·소수 적 상대 시 연속 난사" },
-        { "rank": 2, "nameEn": "Energy Echo", "target": "1렙 마스터", "reason": "오브에 주무기 속성 피해를 100% 실어 원소 각성·융합과 연결" },
-        { "rank": 2, "nameEn": "Elemental Rage", "target": "1~3렙", "reason": "상태이상 적 대상 오브 폭발 피해 +120% 증가" },
-        { "rank": 3, "nameEn": "Advanced Shield", "target": "1렙 생존", "reason": "오브 난사 중 6초간 실드 초고속 회복 및 중단 면역" },
-        { "rank": 3, "nameEn": "Hex Smoke", "target": "보스 디버프", "reason": "엘리트·보스 속박 내성 구간에 연막탄으로 받피증 +60% 보완" }
-      ],
-      "weaponLoadouts": [
-        {
-          "tier": "S",
-          "gemini": "속성 공유",
-          "mainWeapons": ["율령", "썬더 건틀릿", "불꽃 비늘"],
-          "subWeapons": ["무너지는 신선", "플로잉 라이트"],
-          "why": "'포스 여운' 1렙 적용 시 오브가 주무기 속성을 따라가므로 율령·속성 공유로 광역 원소 융합"
-        },
-        {
-          "tier": "A",
-          "gemini": "무기 스킬 자원 공유",
-          "mainWeapons": ["봉황 울음소리", "혼천의", "두루미 주문"],
-          "subWeapons": ["요괴 결박", "율령"],
-          "why": "스킬 피해를 입힐수록 자동 충전되는 지팡이 무기군과 오브 난사의 궁합이 최상"
-        },
-        {
-          "tier": "B",
-          "gemini": "포자",
-          "mainWeapons": ["레인보우", "레이저 건틀릿"],
-          "subWeapons": ["청란", "지옥"],
-          "why": "단일 보스전에서 오브 쿨타임이 잠시 비는 구간을 보완하는 안정적 총기 화력"
-        }
-      ],
-      "weaponTiers": {
-        "S": ["율령", "봉황 울음소리", "혼천의", "썬더 건틀릿", "불꽃 비늘"],
-        "A": ["두루미 주문", "무너지는 신선", "플로잉 라이트", "요괴 결박", "레인보우"],
-        "B": ["레이저 건틀릿", "데몬 로어", "청란", "아크"]
-      },
-      "scrollTiers": {
-        "S": ["영혼 성서", "마법 시계", "흐르는 시간", "해묵은 모래시계", "에너지 저장", "서프라이즈 보너스", "신성한 에너지", "불굴의 육체"],
-        "A": ["정령의 힘", "탱크 마법사", "기습 공격", "마법차단 총알", "광란의 시간", "마지막 라운드", "골드 메달", "아홉 고양이"],
-        "B": ["저장 짚신", "티끌 모아 태산", "교차화력", "원망한 성질", "합리적인 소비"]
-      },
-      "steps": [
-        "1. 무한 쿨초기화: 적 2명 이상 뭉친 곳에 분열 마법구슬(E) 투사 → 다중 폭발로 쿨타임 즉시 초기화",
-        "2. 연막 1개 병행: 오브 사이에 연막탄(Q)을 섞어 부식 융합 + 정령의 분노 피증 동시 발동",
-        "3. 보스 내성 주의: 엘리트·보스는 연속 속박 시 내성이 생기므로 풀리는 타이밍에 연막·사격 병행"
-      ]
-    }
-  ]
-}
+        { "rank": 1, "nameEn": "Glowing Bloom", "target": "3렙 필수", "reason": "꽃 날리기 기초딜 +300% 및 3렙 시 추가 피해 요구 타격 -2회" },
+        { "rank": 1, "nameEn": "No Escape", "target": "1렙 핵심", "reason": "표식 적 받는 피해 +20% 및 비검 표식 추적" },
+        { "rank": 1, "nameEn": "Mark Chaser", "target": "3렙 주력", "
