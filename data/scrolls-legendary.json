@@ -3,6 +3,15 @@
   "count": 38,
   "scrolls": [
     {
+      "id": "unfettered-will",
+      "nameKr": "자유로운 의지",
+      "nameEn": "Unfettered Will",
+      "tier": "전설",
+      "descKr": "보유 중인 동전 100개당 무기 대미지가 +2%씩 증가한다.",
+      "enhancedKr": "동전 보유량에 비례한 무기 대미지 증가 효율이 강화된다.",
+      "monsterKr": ""
+    },
+    {
       "id": "deflection-shield",
       "nameKr": "휘어진 방패",
       "nameEn": "Deflection Shield",
