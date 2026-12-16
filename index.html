@@ -475,12 +475,12 @@
     }
 
     const HEROES = [
-      { id: "crown-prince", nameKr: "프린스", nameEn: "Crown Prince", type: "기본", color: "#4ade80", hasJson: true, role: "원소 융합 · 확정 부식 · 광역 속박 CC", stats: ["체력 65~90", "실드 65~120", "이속 5.0"] },
-      { id: "ao-bai", nameKr: "아오 바이", nameEn: "Ao Bai", type: "기본", color: "#f97316", hasJson: false, role: "쌍수 화력 · 폭발 특화 · 탄약 난사", stats: ["체력 100~125", "실드 40~65", "이속 5.0"] },
-      { id: "qing-yan", nameKr: "세이엔", nameEn: "Qing Yan", type: "기본", color: "#cbd5e1", hasJson: false, role: "도약 돌진 · 갑옷 회복 · 근접 폭딜", stats: ["체력 70~95", "갑옷 70~120", "이속 5.5"] },
-      { id: "lei-luo", nameKr: "레이 루오", nameEn: "Lei Luo", type: "기본", color: "#38bdf8", hasJson: false, role: "초장거리 저격 · 연쇄 번개 누커", stats: ["체력 55~80", "실드 80~130", "이속 5.5"] },
+    { id: "crown-prince", nameKr: "프린스", nameEn: "Crown Prince", type: "기본", color: "#4ade80", hasJson: true, role: "원소 융합 · 확정 부식 · 광역 속박 CC", stats: ["체력 65~90", "실드 65~120", "이속 5.0"] },
+      { id: "ao-bai", nameKr: "아오 바이", nameEn: "Ao Bai", type: "기본", color: "#f97316", hasJson: true, role: "쌍수 화력 · 폭발 특화 · 탄약 난사", stats: ["체력 100~125", "실드 40~65", "이속 5.0"] },
+      { id: "qing-yan", nameKr: "세이엔", nameEn: "Qing Yan", type: "기본", color: "#cbd5e1", hasJson: true, role: "도약 돌진 · 갑옷 회복 · 근접 폭딜", stats: ["체력 70~95", "갑옷 70~120", "이속 5.5"] },
+      { id: "lei-luo", nameKr: "레이 루오", nameEn: "Lei Luo", type: "기본", color: "#38bdf8", hasJson: true, role: "초장거리 저격 · 연쇄 번개 누커", stats: ["체력 55~80", "실드 80~130", "이속 5.5"] },
       { id: "tao", nameKr: "피치", nameEn: "Tao", type: "기본", color: "#f472b6", hasJson: true, role: "고연사·다탄환 시너지 · 비검 난사 · 꽃 날리기 표식 연쇄", stats: ["체력 50~75", "실드 80~105", "이속 5.2"] },
-      { id: "qian-sui", nameKr: "천세", nameEn: "Qian Sui", type: "기본", color: "#2dd4bf", hasJson: false, role: "전면 방패 무적 · 이속 비례 펀치", stats: ["체력 80~105", "실드 50~95", "이속 5.5"] },
+      { id: "qian-sui", nameKr: "천세", nameEn: "Qian Sui", type: "기본", color: "#2dd4bf", hasJson: true, role: "전면 방패 무적 · 이속 비례 펀치", stats: ["체력 80~105", "실드 50~95", "이속 5.5"] }, 
       { id: "xing-zhe", nameKr: "행자", nameEn: "Xing Zhe", type: "DLC", color: "#f59e0b", hasJson: false, role: "무기 스냅샷 영혼 일격 · 무기 자동 강화", stats: ["체력 70~95", "실드 65~110", "이속 5.3"] },
       { id: "li", nameKr: "리", nameEn: "Li", type: "DLC", color: "#ef4444", hasJson: false, role: "화염 운석 · 영혼 불꽃 광역 소각", stats: ["체력 65~90", "실드 65~110", "이속 5.2"] },
       { id: "zi-xiao", nameKr: "아울", nameEn: "Zi Xiao", type: "DLC", color: "#a855f7", hasJson: false, role: "전설 스크롤 시너지 · 점성술 카드", stats: ["체력 60~85", "실드 75~120", "이속 5.2"] },
@@ -628,7 +628,7 @@
 
     async function renderHeroPane() {
       const hero = HEROES.find(h => h.id === state.heroId) || HEROES[0];
-      const json = hero.hasJson ? await getHeroJson(hero.id) : null;
+      const json = await getHeroJson(hero.id);
       const builds = json?.builds || [];
       if (builds.length && !builds.some(b => b.id === state.buildId)) {
         state.buildId = builds[0].id;
