@@ -4,7 +4,8 @@
     "nameKr": "프린스",
     "nameEn": "Crown Prince",
     "titleKr": "太子",
-    "unlockReq": "기본 해금 (Always available)",
+    "role": "원소 융합 · 확정 부식 · 광역 속박 CC",
+    "unlockReq": "기본 해금",
     "baseStats": {
       "health": "65 ~ 90",
       "shields": "65 ~ 120",
@@ -16,12 +17,12 @@
       "primary": {
         "nameEn": "Energy Orb",
         "nameKr": "에너지 오브",
-        "role": "속박 및 빙결 제어 (쿨타임 15초)"
+        "role": "전방 광역 2초 속박 (재능 적용 시 쿨타임 13초)"
       },
       "secondary": {
         "nameEn": "Smoke Grenade",
         "nameKr": "연막탄",
-        "role": "부식 상태이상 부여 및 원소 융합 연계 (소지량 3개)"
+        "role": "3초 산성 장판 · 확정 부식 상태이상 부여 (기본 3개)"
       }
     }
   },
@@ -30,108 +31,123 @@
       {
         "nameEn": "Wildfire",
         "nameKr": "기름 붓기",
-        "summaryKr": "속성 상태이상 적 처치/타격 시 6초간 공속 +40/50/60%",
-        "descKr": "속성 상태이상에 걸린 적을 처치/처치/타격 시 6초간 공격속도가 40/50/60% 증가합니다. (최대 3레벨)",
-        "descEn": "After killing .. killing .. hitting an enemy affected by any Elemental Effect, +40% .. +50% .. +60% RoF for 6s ."
+        "maxLv": 3,
+        "summaryKr": "속성 적 처치/타격 시 6초간 공속 +40/50/60% (3렙 타격 발동)",
+        "descKr": "속성 상태이상에 걸린 적을 처치/처치/타격 시 6초간 공격속도가 40/50/60% 증가합니다. (3레벨부터 타격 시에도 발동해 보스전 유지 가능)",
+        "descEn": "After killing .. killing .. hitting an enemy affected by any Elemental Effect, +40% .. +50% .. +60% RoF for 6s."
       },
       {
         "nameEn": "Elemental Rage",
         "nameKr": "정령의 분노",
-        "summaryKr": "속성 상태이상 적 공격 시 대미지 +30/60/120%",
-        "descKr": "속성 상태이상에 걸린 적 공격 시 대미지가 30/60/120% 증가합니다. (최대 3레벨)",
+        "maxLv": 3,
+        "summaryKr": "속성 상태이상 적 공격 시 모든 대미지 +30/60/120%",
+        "descKr": "속성 상태이상에 걸린 적 공격 시 대미지가 30/60/120% 증가합니다. 무속성 무기나 스킬에도 적용되는 핵심 딜 각성입니다.",
         "descEn": "+30% .. +60% .. +120% DMG to enemies under any Elemental Effect."
       },
       {
         "nameEn": "Energy Echo",
         "nameKr": "포스 여운",
-        "summaryKr": "에너지 오브 적중 적에게 무기 속성 피해 및 상태이상 부여",
+        "maxLv": 1,
+        "summaryKr": "에너지 오브 적중 적에게 주무기 속성 피해 + 100% 상태이상",
         "descKr": "에너지 오브가 주 무기의 원소 속성 피해를 주며 반드시 원소 상태이상을 발생시킵니다. (최대 1레벨)",
         "descEn": "Energy Orb applies the same Elemental Effect as your weapon to all enemies it hits at a 100% chance."
       },
       {
         "nameEn": "Pyrodominance",
         "nameKr": "화염 지배",
+        "maxLv": 3,
         "summaryKr": "화염 딜 +40/80/120% · 3렙 화상/폭발 피해 2배",
-        "descKr": "화염 대미지가 40/80/120% 증가합니다. 3레벨 추가 효과: 화상 상태이상과 폭발 혼합 상태이상의 피해량이 2배 증가합니다.",
-        "descEn": "+40% .. +80% .. +120% Fire DMG , and double the DMG caused by Burning Effect and Combustion Effect ."
+        "descKr": "화염 대미지가 40/80/120% 증가합니다. 3레벨 추가 효과: 화상 상태이상과 폭발(부식+화염) 혼합 상태이상의 피해량이 2배 증가합니다.",
+        "descEn": "+40% .. +80% .. +120% Fire DMG, and double the DMG caused by Burning Effect and Combustion Effect."
       },
       {
         "nameEn": "Electrodominance",
         "nameKr": "전기 지배",
+        "maxLv": 3,
         "summaryKr": "전기 딜 +40/80/120% · 3렙 감전 적 무기딜 +120%",
         "descKr": "전기 대미지가 40/80/120% 증가합니다. 3레벨 추가 효과: 감전 상태이상에 걸린 적 공격 시 무기 대미지가 120% 증가합니다.",
-        "descEn": "+40% .. +80% .. +120% Lightning DMG , and +120% Weapon DMG against enemies under Shock Effect ."
+        "descEn": "+40% .. +80% .. +120% Lightning DMG, and +120% Weapon DMG against enemies under Shock Effect."
       },
       {
         "nameEn": "Acidominance",
         "nameKr": "산성 지배",
-        "summaryKr": "부식 딜 +40/80/120% · 3렙 치명타 시 연막탄 폭발(적당 3초 쿨)",
-        "descKr": "부식 대미지가 40/80/120% 증가합니다. 3레벨 추가 효과: 치명타 피해를 받은 적의 위치에 연막탄 1개를 폭발시킵니다(각 적마다 쿨타임 3초).",
-        "descEn": "+40% .. +80% .. +120% Corrosion DMG , and critical hits against an enemy will create a toxic cloud equivalent to an detonated smoke grenade (up to once every 3 seconds)."
+        "maxLv": 3,
+        "summaryKr": "부식 딜 +40/80/120% · 3렙 치명타 시 연막탄 자동 폭발(3초 쿨)",
+        "descKr": "부식 대미지가 40/80/120% 증가합니다. 3레벨 추가 효과: 치명타 피해를 받은 적의 위치에 연막탄 1개를 자동 폭발시킵니다(적당 쿨타임 3초).",
+        "descEn": "+40% .. +80% .. +120% Corrosion DMG, and critical hits against an enemy will create a toxic cloud equivalent to a detonated smoke grenade (once every 3s)."
       }
     ],
     "연막": [
       {
         "nameEn": "Backpack Expansion",
         "nameKr": "가방 확장",
-        "summaryKr": "연막탄 최대 소지량 +4/8/12 · 3렙 2개 소모당 1개 획득",
+        "maxLv": 3,
+        "summaryKr": "연막탄 최대 소지량 +4/8/12 · 3렙 2개 소모당 1개 반환",
         "descKr": "연막탄의 최대 소지량이 4/8/12개 증가합니다. 3레벨 추가 효과: 연막탄을 2개 소모할 때마다 연막탄을 1개씩 획득합니다.",
         "descEn": "+4 .. +8 .. +12 Smoke Grenade Capacity. Recover 1 grenade for every 2 grenades thrown."
       },
       {
         "nameEn": "Hex Smoke",
         "nameKr": "저주의 안개",
-        "summaryKr": "피격 적 공깎 -40/50/60% · 받는 피해 +20/40/60%",
-        "descKr": "연막탄에 피격된 적은 4/4/20초간 공격력이 40/50/60% 감소하고 받는 피해량이 20/40/60% 증가합니다.",
+        "maxLv": 3,
+        "summaryKr": "피격 적 공격력 -40/50/60% · 받는 피해 +20/40/60%",
+        "descKr": "연막탄에 피격된 적은 4/4/20초간 공격력이 40/50/60% 감소하고 받는 피해량이 20/40/60% 증가합니다. 아군 전체 딜이 오르는 곱연산 디버프입니다.",
         "descEn": "Enemies hit by Smoke Grenades deal -40% .. -50% .. -60% damage and take +20% .. +40% .. +60% damage for 6 .. 6 .. 20 seconds."
       },
       {
         "nameEn": "Elemental Shield",
         "nameKr": "원소 방패",
-        "summaryKr": "연막탄 사용 시 최대 실드 +30/60/90 · 3렙 상태이상 무효",
+        "maxLv": 3,
+        "summaryKr": "연막탄 사용 시 최대 실드 +30/60/90 · 3렙 상태이상 면역",
         "descKr": "연막탄 사용 시 6/6/20초간 실드 최대치가 30/60/90 증가합니다. 3레벨 추가 효과: 지속시간 동안 자신에게 적용된 모든 상태이상 효과가 무효가 됩니다.",
-        "descEn": "After using the Smoke Grenade, +30 .. +60 .. +90 max shield and immunity to Elemental Effects for 6s .. 6s .. 20s ."
+        "descEn": "After using the Smoke Grenade, +30 .. +60 .. +90 max shield and immunity to Elemental Effects for 6s .. 6s .. 20s."
       },
       {
         "nameEn": "Toxic Smoke",
         "nameKr": "극독 연무",
-        "summaryKr": "연막탄 기초 딜 +300/400/500% · 3렙 초당 +100%p 추가",
+        "maxLv": 3,
+        "summaryKr": "연막탄 기초 딜 +300/400/500% · 3렙 초당 +100%p 누적",
         "descKr": "연막탄의 기초 대미지가 300/400/500% 증가합니다. 3레벨 추가 효과: 연막탄 폭발 후 지속 중인 매 초마다 피해량이 100%p씩 추가로 증가합니다.",
-        "descEn": "Smoke Grenades deal +300% .. +400% .. +500% base DMG and gain +100% base DMG per second after detonation ."
+        "descEn": "Smoke Grenades deal +300% .. +400% .. +500% base DMG and gain +100% base DMG per second after detonation."
       },
       {
         "nameEn": "Acidic Explosion",
         "nameKr": "산성 폭발",
-        "summaryKr": "연막탄 영향 받은 일반몹 사망 시 주변에 연막탄 1회분 폭발",
+        "maxLv": 1,
+        "summaryKr": "연막탄 영향 일반몹 사망 시 주변에 연막탄 1회분 총합 폭발",
         "descKr": "연막탄의 영향을 받은 일반 몬스터는 사망 후 폭발하여 주위 적에게 연막탄 1회분의 총합 피해량과 동일한 피해를 줍니다. (최대 1레벨)",
         "descEn": "Enemies affected by your grenades become volatile and will explode after being defeated."
       },
       {
         "nameEn": "Smoke Genius",
         "nameKr": "연기 마스터",
-        "summaryKr": "연막탄 지속 +1/2/3초 · 피해 발동 간격 -20/30/50%",
-        "descKr": "연막탄의 지속시간이 1/2/3초 증가하고 피해 발동 간격이 20/30/50% 감소합니다. (최대 3레벨)",
-        "descEn": "Smoke Grenades last for 1 .. 2 .. 3 more seconds, and damage interval is decreased by 20% .. 30% .. 50% ."
+        "maxLv": 3,
+        "summaryKr": "연막탄 지속 +1/2/3초 · 피해 틱 간격 -20/30/50%",
+        "descKr": "연막탄의 지속시간이 1/2/3초 증가하고 피해 발동 간격이 20/30/50% 감소합니다. 극독 연무와 곱연산으로 작동해 총합 딜이 폭증합니다.",
+        "descEn": "Smoke Grenades last for 1 .. 2 .. 3 more seconds, and damage interval is decreased by 20% .. 30% .. 50%."
       }
     ],
     "도력": [
       {
         "nameEn": "Chained Duration",
         "nameKr": "강력한 속박",
+        "maxLv": 3,
         "summaryKr": "오브 속박 지속 +2/4/6초 · 3렙 오브 쿨타임 -30%",
         "descKr": "에너지 오브의 속박 지속시간이 2/4/6초 증가합니다. 3레벨 추가 효과: 에너지 오브의 쿨타임이 30% 감소합니다.",
-        "descEn": "Energy Orb freezes enemies for 2 .. 4 .. 6 more seconds , and -30% cooldown time ."
+        "descEn": "Energy Orb freezes enemies for 2 .. 4 .. 6 more seconds, and -30% cooldown time."
       },
       {
         "nameEn": "Blinding Sphere",
         "nameKr": "거대 구슬",
-        "summaryKr": "폭발 범위 +2/4/6m · 지형/장애물 무시 · 3렙 피격 적당 딜 +50%",
-        "descKr": "에너지 오브 폭발이 지형과 장애물을 무시하며 폭발 범위가 2/4/6m 증가합니다. 3레벨 추가 효과: 폭발에 피격된 적 1명당 해당 오브 피해량이 50%씩 증가합니다.",
-        "descEn": "Explosion radius for Energy Orb is increased by +2m .. +4m .. +6m , freeze effect and DMG will bypass barriers. +50% Skill DMG for each target it hits."
+        "maxLv": 3,
+        "summaryKr": "폭발 범위 +2/4/6m · 장애물 무시 · 3렙 피격 적당 딜 +50%",
+        "descKr": "에너지 오브 폭발이 지형과 장애물을 무시하며 폭발 범위가 2/4/6m 증가합니다. 3레벨 추가 효과: 피격된 적 1명당 해당 오브 피해량이 50%씩 증가합니다.",
+        "descEn": "Explosion radius for Energy Orb is increased by +2m .. +4m .. +6m, freeze effect and DMG will bypass barriers. +50% Skill DMG for each target it hits."
       },
       {
         "nameEn": "Power Source",
         "nameKr": "힘의 원천",
+        "maxLv": 3,
         "summaryKr": "에너지 오브 최대 소지량 +1/2/5개",
         "descKr": "에너지 오브의 최대 소지량이 1/2/5개 증가합니다. (최대 3레벨)",
         "descEn": "Energy Orb gains 1 .. 2 .. 5 more charges."
@@ -139,13 +155,15 @@
       {
         "nameEn": "Energy Bolt",
         "nameKr": "오브 응축",
-        "summaryKr": "오브 기초 딜 +200/400/600% · 레벨별 다중 폭발 확률 추가",
+        "maxLv": 3,
+        "summaryKr": "오브 기초 딜 +200/400/600% · 레벨별 2~4회 다중 폭발",
         "descKr": "에너지 오브 기초 대미지가 200/400/600% 증가하며 50% 확률로 2회 폭발합니다. 2레벨 35% 3회 폭발, 3레벨 15% 4회 폭발 확률이 추가됩니다.",
         "descEn": "Energy Orb deals +200% .. +400% .. +600% damage. 50% chance to explode twice. 20% .. 35% chance to explode 3 times. 15% chance to explode 4 times."
       },
       {
         "nameEn": "Energy Blade",
         "nameKr": "빛의 검",
+        "maxLv": 3,
         "summaryKr": "오브 후 다음 무기 1회 딜 +300/400/500% · 주변 광역 50/75/100%",
         "descKr": "에너지 오브 시전 후 다음 1회의 무기 대미지가 300/400/500% 증가하고 대상 주위 적에게 50/75/100%의 광역 피해를 줍니다.",
         "descEn": "After casting Energy Orb, +300% .. +400% .. +500% weapon DMG on the next hit and deal +50% .. +75% .. +100% DMG to enemies adjacent to initial target."
@@ -153,8 +171,9 @@
       {
         "nameEn": "Advanced Shield",
         "nameKr": "고급 방패",
-        "summaryKr": "오브 후 6초간 실드 회복속도 +60% · 회복간격 -60%",
-        "descKr": "에너지 오브 시전 후 6초간 실드 회복속도가 60% 증가하고 회복이 중단되지 않으며 실드 회복간격이 60% 감소합니다. (최대 1레벨)",
+        "maxLv": 1,
+        "summaryKr": "오브 후 6초간 실드 회복속도 +60% · 중단 불가 · 회복간격 -60%",
+        "descKr": "에너지 오브 시전 후 6초간 실드 회복속도가 60% 증가하고 피격 시 회복이 중단되지 않으며 실드 회복간격이 60% 감소합니다. (최대 1레벨)",
         "descEn": "After casting Energy Orb, 60% Shield recharge speed, -60% Shield recharge delay, and Shield recovery won't be interrupted for 6 seconds."
       }
     ]
@@ -164,33 +183,167 @@
       "nameEn": "Splinter Orb",
       "nameKr": "분열의 마법구슬",
       "cost": 60,
-      "summaryKr": "부채꼴 2개 추가 발사 · 적중 적 1명당 오브 쿨 -1초",
-      "descKr": "에너지 오브 시전 시 부채꼴 범위로 오브 2개를 추가로 발사하며, 폭발에 적중당한 적 1명당 에너지 오브 쿨타임이 1초씩 감소합니다.",
-      "descEn": "When casting Energy Orb, an additional energy orb will be launched respectively to the left and right of the main one at the same time. -1s Energy Orb cooldown for every enemy hit by an Energy Orb."
+      "summaryKr": "오브 부채꼴 2개 추가 발사 · 적중 적 1명당 쿨타임 -1초",
+      "descKr": "에너지 오브 시전 시 부채꼴 범위로 오브 2개를 추가로 발사하며, 폭발에 적중당한 적 1명당 에너지 오브 쿨타임이 1초씩 감소합니다. 오브 응축 다중 폭발에도 중복 적용됩니다.",
+      "descEn": "When casting Energy Orb, an additional energy orb will be launched respectively to the left and right of the main one at the same time. -1s Energy Orb cooldown for every enemy hit."
     },
     {
       "nameEn": "Smogbound Zone",
       "nameKr": "자욱한 연막",
       "cost": 60,
-      "summaryKr": "연막 범위 +40% · 지속 +5초 · 피감 20% · 속성방어 -50%/확률 2배",
-      "descKr": "연막탄 범위가 40%, 지속시간이 5초 증가합니다. 연막 내부 아군은 받는 피해 20% 감소, 연막 안 적은 속성 방어력 50% 감소 및 속성 발동 확률이 2배가 됩니다.",
-      "descEn": "+40% Smoke Grenade effective range, +5s duration; +20% DMG Resistance when you or your teammate is in the area of a smoke grenade. +50% Elemental DMG taken and +100% elemental effect chance of enemies when they are in the area of smoke grenade."
+      "summaryKr": "연막 범위 +40% · 지속 +5초 · 피감 20% · 적 속성방어 -50%/확률 2배",
+      "descKr": "연막탄 범위가 40%, 지속시간이 5초 증가합니다. 연막 내부 아군은 받는 피해 20% 감소, 연막 안 적은 속성 방어력 50% 감소 및 속성 발동 확률이 2배(+100%)가 됩니다.",
+      "descEn": "+40% Smoke Grenade effective range, +5s duration; +20% DMG Resistance inside smoke; enemies inside take +50% Elemental DMG and +100% elemental effect chance."
     },
     {
       "nameEn": "Elemental Maestro",
       "nameKr": "속성 대사",
       "cost": 150,
-      "summaryKr": "속성 저항 삭제 · 동시 2속성 피증 +60% / 3속성 +90%",
-      "descKr": "적의 특정 속성 저항 특성이 삭제되며, 2개 속성 피해를 동시에 받으면 누적 피해량 +60%, 3개 속성 동시 피해 시 +90% 상승합니다.",
-      "descEn": "Elemental DMG won't get affected by the defense type. +60% DMG to enemies in 2 types of elemental effect. +90% DMG to enemies in 3 types of elemental effect."
+      "summaryKr": "방어 상성 역상성 삭제 · 2속성 동시 피증 +60% / 3속성 +90%",
+      "descKr": "적의 방어 타입(실드/갑옷/체력)에 따른 속성 역상성(-25%)이 삭제되며, 2개 속성 피해를 동시에 입으면 누적 피해 +60%, 3개 속성 동시 피해 시 +90% 곱연산 상승합니다.",
+      "descEn": "Elemental DMG won't get affected by defense type resistance. +60% DMG to enemies in 2 types of elemental effect. +90% DMG to enemies in 3 types."
     },
     {
       "nameEn": "Elemental Orb",
       "nameKr": "원소의 마법 구슬",
       "cost": 150,
-      "summaryKr": "무기 피격 시 원소 구슬 생성(쿨 3초) · 최대 25스택 강화",
-      "descKr": "무기로 적에게 피해를 줄 때마다 원소의 마법 구슬이 발생합니다(쿨타임 3초, 재장전 시 속성 변경). 상태이상 일반몹 처치나 엘리트/보스 공격 시 10초간 속성 딜 +5%·쿨감 -0.1초(최대 25스택).",
-      "descEn": "Dealing Weapon DMG will create an Elemental Orb (CD: 3s). The type of elemental orb changes when reloading. -0.1s CD for Elemental Orb and +5% Elemental DMG for 10s when defeating a normal enemy affected by an Elemental Effect, or inflicting an Elemental Effect on an Elite/Boss monster. (up to 25 stacks)."
+      "summaryKr": "무기 타격 시 원소 구슬 발사(쿨 3초) · 최대 25스택(속성딜 +125%)",
+      "descKr": "무기로 피해를 줄 때마다 원소의 마법 구슬이 발생합니다(기본 쿨 3초, 재장전 시 화염→부식→전기 순환). 상태이상 적 처치/엘리트 타격 시 10초간 속성 딜 +5%·쿨감 -0.1초(최대 25스택).",
+      "descEn": "Dealing Weapon DMG creates an Elemental Orb (CD: 3s, element rotates on reload). Up to 25 stacks granting +125% Elemental DMG and -2.5s CD."
+    }
+  ],
+  "builds": [
+    {
+      "id": "fusion",
+      "name": "1. 원소 융합 · 무기 빌드 (만능 주력)",
+      "tagline": "연막탄(부식) + 화염/전기 무기로 폭발·독기·조종 3융합을 동시에 터뜨리는 안정성 1위 빌드",
+      "blessingsPriority": [
+        { "rank": 1, "nameEn": "Elemental Maestro", "reason": "실드/갑옷 역상성 제거 + 2~3속성 동시 피격 시 +60%/+90% 곱연산 딜 핵심" },
+        { "rank": 2, "nameEn": "Elemental Orb", "reason": "사격만으로 원소 구슬 자동 투하 · 재장전 순환으로 혼자서도 3속성 유지" },
+        { "rank": 3, "nameEn": "Smogbound Zone", "reason": "연막 내 적 속성 방어력 -50% 및 상태이상 확정 발동 보조" }
+      ],
+      "ascensionPriority": [
+        { "rank": 1, "nameEn": "Pyrodominance", "target": "3렙 핵심", "reason": "화염 딜 +120% 및 3렙 시 화상·폭발(부식+화염) 피해 2배" },
+        { "rank": 1, "nameEn": "Elemental Rage", "target": "3렙 핵심", "reason": "상태이상 적 대상 모든 피해 +120% 증가" },
+        { "rank": 1, "nameEn": "Hex Smoke", "target": "1~3렙", "reason": "연막 맞은 적 공격력 -60% & 받는 피해 +60% 곱연산 디버프" },
+        { "rank": 2, "nameEn": "Electrodominance", "target": "3렙 시너지", "reason": "전기 무기/속성 공유 사용 시 감전 적 무기딜 +120%" },
+        { "rank": 2, "nameEn": "Acidominance", "target": "3렙 시너지", "reason": "치명타마다 적 위치에 연막탄 자동 투하(Q 안 던져도 부식 유지)" },
+        { "rank": 2, "nameEn": "Wildfire", "target": "3렙 시너지", "reason": "3렙 달성 시 처치 없이 타격만으로 공속 +60% 상시 유지" },
+        { "rank": 3, "nameEn": "Elemental Shield", "target": "생존/유틸", "reason": "연막 사용 시 실드 +90 및 3렙 상태이상 면역" },
+        { "rank": 3, "nameEn": "Chained Duration", "target": "1렙 유틸", "reason": "엘리트·위험 패턴 끊기용 속박 시간 보강" }
+      ],
+      "weaponLoadouts": [
+        {
+          "gemini": "속성 공유 (종결 1순위)",
+          "mainWeapons": ["썬더 건틀릿", "레이저 건틀릿", "불꽃 비늘", "데몬 로어"],
+          "subWeapons": ["무너지는 신선", "플로잉 라이트", "짐새의 망령"],
+          "why": "근접 속성 무기의 높은 상태이상 확률(50%)을 무반동 건틀릿·연사총에 복사해 스왑 없이 폭발·독기·조종 3융합을 동시에 발동"
+        },
+        {
+          "gemini": "포자 (에임 프리 · 보스 폭딜)",
+          "mainWeapons": ["레인보우", "레이저 건틀릿", "썬더 건틀릿", "엔젤릭 아우라"],
+          "subWeapons": ["청란", "지옥", "와일드 헌터", "헤지호그"],
+          "why": "초고연사 주무기 + 다탄환 샷건 보조로 30스택 포자 고정/무기 추가타를 쏟아붓는 조합"
+        },
+        {
+          "gemini": "치명타 배율 공유 (단발 보스 극딜)",
+          "mainWeapons": ["데몬 로어", "불꽃 비늘", "철기사"],
+          "subWeapons": ["스트라이크 윙", "뇌찰"],
+          "why": "스트라이크 윙(5.0x)·뇌찰(4.5x)의 높은 치명타 배율을 연사 주무기에 합산해 보스 약점 극딜"
+        }
+      ],
+      "scrollTiers": {
+        "S": ["정령의 힘", "정령의 구속", "원소 탄창", "불굴의 육체", "고급 탄약고", "아홉 고양이", "양날의 검", "어장과 웅장"],
+        "A": ["속성 집중", "정령의 성물", "정령의 큐브", "전기 코일", "화염 고리", "산성 영역", "두배의 환희", "신의 걸음", "추진장치", "황금 수탉"],
+        "B": ["정령의 번뇌", "정령의 선물", "화염 조각", "전기 조각", "산성 조각", "활력 충만", "타조 기사"]
+      },
+      "steps": [
+        "1단계 (교전 시작): 적 무리 발밑에 연막탄(Q)을 먼저 깔아 부식 + 저주의 안개(공깎/받피증) 디버프를 적용합니다.",
+        "2단계 (3융합 폭딜): 화염·전기 무기(또는 속성 공유 건틀릿)로 사격해 폭발(광역)과 독기(체력 비례)를 동시에 터뜨립니다.",
+        "3단계 (위험 제어 & 보스): 돌진 엘리트는 에너지 오브(E)로 묶고, 공중·해상 보스(비룡/규룡/UFO)는 연막이 안 닿으므로 주무기 사격과 원소의 마법 구슬로 밀어냅니다."
+      ]
+    },
+    {
+      "id": "smoke",
+      "name": "2. 극독 연막탄 · Q 스킬 몰빵 빌드",
+      "tagline": "연막탄 지속시간과 틱 간격을 압축해 독장판 하나로 맵 전체를 녹이는 스킬 빌드",
+      "blessingsPriority": [
+        { "rank": 1, "nameEn": "Smogbound Zone", "reason": "연막 범위 +40% · 지속 +5초(틱 수 폭증) · 적 속성 방어력 -50% 핵심" },
+        { "rank": 2, "nameEn": "Elemental Maestro", "reason": "실드·갑옷 적에게도 부식 피해 100% 적용 + 다중 원소 피증 +60%/+90%" },
+        { "rank": 3, "nameEn": "Elemental Orb", "reason": "연막 장판 위에 화염·전기 구슬을 자동 투하해 폭발·독기 융합 자동 트리거" }
+      ],
+      "ascensionPriority": [
+        { "rank": 1, "nameEn": "Toxic Smoke", "target": "3렙 필수", "reason": "기초딜 +500% 및 3렙 시 매 초마다 피해 +100%p 누적 증가" },
+        { "rank": 1, "nameEn": "Smoke Genius", "target": "3렙 필수", "reason": "지속 +3초 & 틱 간격 -50% — 극독 연무와 곱연산으로 총합 딜 폭증" },
+        { "rank": 1, "nameEn": "Acidominance", "target": "3렙 핵심", "reason": "부식 딜 +120% 및 치명타마다 연막탄 자동 추가 폭발" },
+        { "rank": 2, "nameEn": "Hex Smoke", "target": "1~3렙", "reason": "연막 안 적 받는 피해 +60% · 공격력 -60% 생존/딜 동시 확보" },
+        { "rank": 2, "nameEn": "Elemental Rage", "target": "1~3렙", "reason": "부식 상태 적에게 연막탄 틱 대미지 +120% 추가 증폭" },
+        { "rank": 2, "nameEn": "Acidic Explosion", "target": "1렙 마스터", "reason": "잡몹 사망 시 연막탄 1회분 총합 피해로 연쇄 폭발(필드 정리 0티어)" },
+        { "rank": 3, "nameEn": "Backpack Expansion", "target": "유틸", "reason": "연막 소지량 +12 & 3렙 시 2개당 1개 반환으로 무한 투척" },
+        { "rank": 3, "nameEn": "Elemental Shield", "target": "생존", "reason": "연막 난사 중 실드 +90 & 상태이상 면역" }
+      ],
+      "weaponLoadouts": [
+        {
+          "gemini": "속성 공유 (연막 자동 투하 + 융합 트리거)",
+          "mainWeapons": ["썬더 건틀릿", "레이저 건틀릿", "엔젤릭 아우라"],
+          "subWeapons": ["무너지는 신선", "짐새의 망령"],
+          "why": "연막을 던진 뒤 약점을 긁어 산성 지배 3렙 연막을 자동 추가 생성하고 화염·전기로 폭발·독기 동시 발동"
+        },
+        {
+          "gemini": "무기 스킬 자원 공유 (각인 셔틀 · 스킬 딜 증폭)",
+          "mainWeapons": ["불꽃 비늘", "율령"],
+          "subWeapons": ["플로잉 라이트", "청란"],
+          "why": "각인 칸이 꽉 찬 무기를 양손에 들고 '신성한 에너지' 스크롤로 연막탄 스킬 피해량을 극대화하는 세팅"
+        }
+      ],
+      "scrollTiers": {
+        "S": ["영혼 성서", "두배의 환희", "정령의 힘", "불굴의 육체", "제비 뽑기", "역량고갈", "서프라이즈 보너스", "신성한 에너지"],
+        "A": ["속성 집중", "정령의 성물", "탱크 마법사", "기습 공격", "마법차단 총알", "효율적 사격", "넘쳐나는 물", "교차화력", "아홉 고양이"],
+        "B": ["산성 조각", "산성 영역", "저장 짚신", "티끌 모아 태산", "서프라이즈", "합리적인 소비"]
+      },
+      "steps": [
+        "1단계 (바닥 착탄 조준): 연막탄은 적 몸에 맞으면 튕기므로 반드시 적 발밑 바닥이나 벽·천장에 맞춰 장판을 까세요.",
+        "2단계 (중첩 & 3렙 시너지): 극독 연무 3렙 + 연기 마스터 3렙이 갖춰지면 연막 1개당 틱당 피해가 기하급수적으로 불어납니다.",
+        "3단계 (공중 보스 대응): 2막 비룡·3막 규룡·4막 UFO는 바닥 연막이 안 닿으므로 치명타 연사로 산성 지배 3렙을 터뜨리거나 주무기로 보조하세요."
+      ]
+    },
+    {
+      "id": "orb",
+      "name": "3. 무한 속박 · 에너지 오브 (E) 빌드",
+      "tagline": "분열 마법구슬 3연발로 쿨타임을 즉시 초기화하며 적을 영구 속박·폭파하는 빌드",
+      "blessingsPriority": [
+        { "rank": 1, "nameEn": "Splinter Orb", "reason": "오브 3갈래 발사 + 피격 적 1명당 쿨타임 -1초 (이 빌드의 출발점이자 핵심)" },
+        { "rank": 2, "nameEn": "Elemental Maestro", "reason": "포스 여운으로 입히는 오브 속성 피해의 역상성 삭제 + 다중 속성 피증" },
+        { "rank": 3, "nameEn": "Elemental Orb", "reason": "오브 사이사이에 원소 구슬 추가로 2~3속성 동시 피증 조건 충족" }
+      ],
+      "ascensionPriority": [
+        { "rank": 1, "nameEn": "Energy Bolt", "target": "3렙 필수", "reason": "기초딜 +600% 및 다중 폭발 — 추가 폭발마다 분열 마법구슬 쿨감이 중복 적용됨" },
+        { "rank": 1, "nameEn": "Chained Duration", "target": "3렙 필수", "reason": "속박 시간 +6초 및 3렙 쿨타임 -30%로 무한 속박 사이클 완성" },
+        { "rank": 1, "nameEn": "Blinding Sphere", "target": "1~3렙", "reason": "폭발 범위 +6m & 벽 관통 — 다수 적중 시 분열 마법구슬 쿨타임 즉시 초기화" },
+        { "rank": 2, "nameEn": "Power Source", "target": "1~3렙", "reason": "오브 최대 소지량 +5개로 보스전·소수 적 상대 시 연속 난사 가능" },
+        { "rank": 2, "nameEn": "Energy Echo", "target": "1렙 마스터", "reason": "오브에 주무기 속성 피해를 100% 실어 원소 각성·융합과 연결" },
+        { "rank": 2, "nameEn": "Elemental Rage", "target": "1~3렙", "reason": "상태이상 적 대상 오브 폭발 피해 +120% 증가" },
+        { "rank": 3, "nameEn": "Advanced Shield", "target": "1렙 생존", "reason": "오브 난사 중 6초간 실드 초고속 회복 및 중단 면역" },
+        { "rank": 3, "nameEn": "Hex Smoke", "target": "보스 디버프", "reason": "엘리트·보스 속박 내성 구간에 연막탄으로 받피증 +60% 보완" }
+      ],
+      "weaponLoadouts": [
+        {
+          "gemini": "속성 공유 / 자원 공유 (율령 속성 전환 오브)",
+          "mainWeapons": ["율령", "썬더 건틀릿", "불꽃 비늘"],
+          "subWeapons": ["무너지는 신선", "플로잉 라이트"],
+          "why": "'포스 여운' 1렙을 찍으면 에너지 오브가 주무기 속성을 따라가므로 율령으로 화염/부식/전기를 바꿔가며 오브를 쏠 수 있음"
+        }
+      ],
+      "scrollTiers": {
+        "S": ["영혼 성서", "마법 시계", "흐르는 시간", "해묵은 모래시계", "에너지 저장", "서프라이즈 보너스", "신성한 에너지", "불굴의 육체"],
+        "A": ["정령의 힘", "탱크 마법사", "기습 공격", "마법차단 총알", "광란의 시간", "마지막 라운드", "골드 메달", "아홉 고양이"],
+        "B": ["저장 짚신", "티끌 모아 태산", "교차화력", "원망한 성질", "합리적인 소비"]
+      },
+      "steps": [
+        "1단계 (무한 쿨초기화): 적이 2명 이상 뭉친 곳에 분열 마법구슬(E)을 쏘면 오브 응축 다중 폭발과 겹쳐 쿨타임이 즉시 초기화됩니다.",
+        "2단계 (연막 병행): 오브를 쏘는 중간에 연막탄(Q)을 1개 섞어 두면 부식 + 다른 원소 융합과 정령의 분노 피증이 동시에 터집니다.",
+        "3단계 (보스전 내성 주의): 엘리트·보스는 연속 속박 시 점차 면역 내성이 생기므로 속박이 풀리는 타이밍에 연막탄 받피증과 주무기 사격을 함께 넣으세요."
+      ]
     }
   ]
 }
