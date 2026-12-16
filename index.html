@@ -12,7 +12,7 @@
       --bg-base: #090d16;
       --bg-surface: #111827;
       --bg-elevated: #1a2335;
-      --bg-glass: rgba(9, 13, 22, 0.85);
+      --bg-glass: rgba(9, 13, 22, 0.86);
       --border: rgba(148, 163, 184, 0.14);
       --text-primary: #f8fafc;
       --text-secondary: #94a3b8;
@@ -26,7 +26,7 @@
       --lightning: #38bdf8;
       --radius-lg: 14px;
       --radius-md: 10px;
-      --max-w: 1200px;
+      --max-w: 1280px;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -36,11 +36,11 @@
       font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
       background-color: var(--bg-base);
       color: var(--text-primary);
-      line-height: 1.55;
+      line-height: 1.5;
       min-height: 100vh;
       background-image:
-        radial-gradient(circle at 18% 0%, rgba(245, 158, 11, 0.11), transparent 42%),
-        radial-gradient(circle at 85% 10%, rgba(56, 189, 248, 0.09), transparent 38%);
+        radial-gradient(circle at 18% 0%, rgba(245, 158, 11, 0.1), transparent 42%),
+        radial-gradient(circle at 85% 10%, rgba(56, 189, 248, 0.08), transparent 38%);
     }
 
     a { color: inherit; text-decoration: none; }
@@ -58,37 +58,36 @@
       max-width: var(--max-w);
       margin: 0 auto;
       padding: 0 20px;
-      height: 64px;
+      height: 60px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 14px;
     }
 
     .brand {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 9px;
       font-weight: 800;
-      font-size: 1.15rem;
-      letter-spacing: -0.02em;
+      font-size: 1.1rem;
       flex-shrink: 0;
     }
 
     .brand-mark {
-      width: 32px;
-      height: 32px;
-      border-radius: 9px;
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
       background: linear-gradient(135deg, #f59e0b, #ea580c);
       display: grid;
       place-items: center;
       color: #090d16;
       font-weight: 900;
-      font-size: 0.95rem;
+      font-size: 0.9rem;
     }
 
     .brand span.sub {
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       font-weight: 700;
       color: var(--accent);
       background: var(--accent-glow);
@@ -97,212 +96,121 @@
       border-radius: 999px;
     }
 
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-
+    .nav-links { display: flex; align-items: center; gap: 4px; }
     .nav-link {
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 600;
       color: var(--text-secondary);
-      padding: 7px 12px;
+      padding: 6px 11px;
       border-radius: 8px;
     }
+    .nav-link:hover { color: var(--text-primary); background: rgba(255, 255, 255, 0.06); }
 
-    .nav-link:hover {
-      color: var(--text-primary);
-      background: rgba(255, 255, 255, 0.06);
-    }
-
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .nav-search {
-      position: relative;
-      display: flex;
-      align-items: center;
-    }
-
+    .nav-actions { display: flex; align-items: center; gap: 8px; }
+    .nav-search { position: relative; display: flex; align-items: center; }
     .nav-search input {
       background: var(--bg-surface);
       border: 1px solid var(--border);
       color: var(--text-primary);
-      padding: 7px 34px 7px 12px;
+      padding: 6px 32px 6px 11px;
       border-radius: 8px;
-      font-size: 0.86rem;
-      width: 210px;
+      font-size: 0.85rem;
+      width: 195px;
       outline: none;
     }
-
-    .nav-search input:focus {
-      border-color: var(--accent);
-      width: 245px;
-    }
-
+    .nav-search input:focus { border-color: var(--accent); width: 230px; }
     .nav-search kbd {
       position: absolute;
       right: 8px;
-      font-size: 0.7rem;
+      font-size: 0.68rem;
       font-family: inherit;
       color: var(--text-muted);
       background: rgba(255, 255, 255, 0.06);
       border: 1px solid var(--border);
-      padding: 1px 6px;
+      padding: 1px 5px;
       border-radius: 4px;
       pointer-events: none;
     }
 
     .gh-btn {
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       font-weight: 600;
       color: var(--text-secondary);
       background: var(--bg-surface);
       border: 1px solid var(--border);
-      padding: 7px 12px;
+      padding: 6px 11px;
       border-radius: 8px;
       white-space: nowrap;
     }
+    .gh-btn:hover { color: var(--text-primary); border-color: rgba(255, 255, 255, 0.25); }
 
-    .gh-btn:hover {
-      color: var(--text-primary);
-      border-color: rgba(255, 255, 255, 0.25);
-    }
-
-    .hero-banner {
+    .section {
       max-width: var(--max-w);
       margin: 28px auto 0;
       padding: 0 20px;
     }
 
-    .banner-box {
-      position: relative;
-      overflow: hidden;
-      background: linear-gradient(135deg, #131c2e 0%, #0d1322 65%, #191522 100%);
+    /* 컴팩트 상단 헤더 */
+    .compact-hero {
+      background: linear-gradient(135deg, #131c2e 0%, #0d1322 70%, #181524 100%);
       border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 34px 32px;
+      border-radius: 16px;
+      padding: 20px 24px;
       display: flex;
       justify-content: space-between;
-      align-items: flex-end;
-      flex-wrap: wrap;
-      gap: 24px;
-    }
-
-    .banner-content {
-      max-width: 640px;
-    }
-
-    .status-pill {
-      display: inline-flex;
       align-items: center;
-      gap: 7px;
-      font-size: 0.78rem;
-      font-weight: 700;
-      color: var(--accent);
-      background: rgba(245, 158, 11, 0.12);
-      border: 1px solid rgba(245, 158, 11, 0.3);
-      padding: 4px 11px;
-      border-radius: 999px;
-      margin-bottom: 14px;
-    }
-
-    .status-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--accent);
-    }
-
-    .banner-content h1 {
-      font-size: 2rem;
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      line-height: 1.25;
-      margin-bottom: 10px;
-    }
-
-    .banner-content h1 span {
-      background: linear-gradient(90deg, #fbbf24, #f97316);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    .banner-content p {
-      color: var(--text-secondary);
-      font-size: 0.96rem;
-    }
-
-    .banner-stats {
-      display: flex;
-      gap: 12px;
       flex-wrap: wrap;
+      gap: 16px;
     }
 
-    .stat-card {
-      background: rgba(9, 13, 22, 0.65);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 12px 18px;
-      min-width: 112px;
-    }
-
-    .stat-val {
-      font-size: 1.35rem;
+    .compact-hero h1 {
+      font-size: 1.45rem;
       font-weight: 800;
+      letter-spacing: -0.02em;
     }
 
-    .stat-label {
-      font-size: 0.76rem;
-      color: var(--text-muted);
-      margin-top: 2px;
-    }
+    .compact-hero h1 span { color: var(--accent); }
+    .compact-hero p { font-size: 0.86rem; color: var(--text-secondary); margin-top: 3px; }
 
-    .section {
-      max-width: var(--max-w);
-      margin: 40px auto 0;
-      padding: 0 20px;
+    .mini-stats { display: flex; gap: 10px; flex-wrap: wrap; }
+    .mini-stat {
+      background: rgba(9, 13, 22, 0.7);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 14px;
+      text-align: center;
+      min-width: 92px;
     }
+    .mini-stat strong { display: block; font-size: 1.05rem; font-weight: 800; }
+    .mini-stat span { font-size: 0.72rem; color: var(--text-muted); }
 
     .section-head {
       display: flex;
       justify-content: space-between;
-      align-items: flex-end;
+      align-items: center;
       flex-wrap: wrap;
-      gap: 14px;
-      margin-bottom: 18px;
+      gap: 10px;
+      margin-bottom: 12px;
     }
 
-    .section-title h2 {
-      font-size: 1.35rem;
-      font-weight: 800;
-    }
-
-    .section-title p {
-      font-size: 0.86rem;
-      color: var(--text-secondary);
-      margin-top: 3px;
-    }
+    .section-head h2 { font-size: 1.2rem; font-weight: 800; }
+    .section-head p { font-size: 0.82rem; color: var(--text-secondary); }
 
     .filter-bar {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 6px;
       align-items: center;
-      margin-bottom: 18px;
+      margin-bottom: 14px;
     }
 
     .chip {
       background: var(--bg-surface);
       color: var(--text-secondary);
       border: 1px solid var(--border);
-      padding: 7px 13px;
+      padding: 6px 12px;
       border-radius: 8px;
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       font-weight: 600;
       cursor: pointer;
     }
@@ -314,158 +222,124 @@
       font-weight: 700;
     }
 
-    .divider-v {
-      width: 1px;
-      height: 20px;
-      background: var(--border);
-      margin: 0 4px;
-    }
+    .divider-v { width: 1px; height: 18px; background: var(--border); margin: 0 2px; }
 
+    /* 영웅 로스터 */
     .hero-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
-      gap: 16px;
+      grid-template-columns: repeat(auto-fill, minmax(245px, 1fr));
+      gap: 12px;
     }
 
     .hero-card {
       background: var(--bg-surface);
       border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 18px;
+      border-radius: var(--radius-md);
+      padding: 14px;
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 10px;
       position: relative;
       overflow: hidden;
-      transition: transform 0.18s ease, border-color 0.2s ease, background 0.2s ease;
+      transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
     }
 
     .hero-card::after {
       content: "";
       position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
+      top: 0; left: 0; right: 0;
       height: 3px;
       background: var(--hero-color, var(--accent));
     }
 
     .hero-card:hover {
-      transform: translateY(-4px);
+      transform: translateY(-2px);
       background: var(--bg-elevated);
-      border-color: rgba(245, 158, 11, 0.45);
+      border-color: rgba(245, 158, 11, 0.4);
     }
 
-    .card-header {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
-
+    .card-header { display: flex; align-items: center; gap: 11px; }
     .avatar-wrap {
-      width: 62px;
-      height: 62px;
-      border-radius: 12px;
+      width: 48px; height: 48px;
+      border-radius: 10px;
       background: #090d16;
       border: 1px solid var(--border);
       overflow: hidden;
       flex-shrink: 0;
     }
+    .avatar-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
-    .avatar-wrap img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .hero-meta { flex: 1; min-width: 0; }
-    .hero-name-row { display: flex; align-items: center; gap: 7px; }
-    .hero-name-row h3 { font-size: 1.08rem; font-weight: 800; }
+    .hero-name-row { display: flex; align-items: center; gap: 6px; }
+    .hero-name-row h3 { font-size: 1rem; font-weight: 800; }
 
     .type-badge {
-      font-size: 0.68rem;
+      font-size: 0.66rem;
       font-weight: 700;
-      padding: 2px 6px;
+      padding: 1px 6px;
       border-radius: 5px;
       background: rgba(56, 189, 248, 0.14);
       color: var(--cyan);
     }
+    .type-badge.base { background: rgba(245, 158, 11, 0.14); color: var(--accent); }
 
-    .type-badge.base {
-      background: rgba(245, 158, 11, 0.14);
-      color: var(--accent);
-    }
+    .hero-en { font-size: 0.74rem; color: var(--text-muted); display: block; }
+    .role-text { font-size: 0.75rem; color: var(--text-secondary); margin-top: 2px; }
 
-    .hero-en { font-size: 0.78rem; color: var(--text-muted); display: block; }
-    .role-text { font-size: 0.78rem; color: var(--text-secondary); margin-top: 4px; }
-
-    .build-list { display: flex; flex-wrap: wrap; gap: 6px; }
+    .build-list { display: flex; flex-wrap: wrap; gap: 5px; }
     .build-pill {
-      font-size: 0.75rem;
+      font-size: 0.72rem;
       font-weight: 600;
       color: #cbd5e1;
       background: rgba(9, 13, 22, 0.75);
       border: 1px solid var(--border);
-      padding: 4px 9px;
+      padding: 3px 8px;
       border-radius: 6px;
     }
 
     .card-footer {
       margin-top: auto;
-      padding-top: 10px;
+      padding-top: 8px;
       border-top: 1px solid rgba(148, 163, 184, 0.1);
       display: flex;
-      gap: 8px;
+      gap: 6px;
     }
 
     .btn-card {
       flex: 1;
       text-align: center;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 700;
-      padding: 8px 10px;
+      padding: 7px 9px;
       border-radius: 8px;
       cursor: pointer;
       border: 1px solid var(--border);
       background: rgba(255, 255, 255, 0.04);
       color: var(--text-primary);
     }
-
     .btn-card:hover { background: rgba(255, 255, 255, 0.1); }
-
     .btn-card.primary {
       background: rgba(245, 158, 11, 0.14);
       border-color: rgba(245, 158, 11, 0.35);
       color: var(--accent);
     }
-
-    .btn-card.primary:hover {
-      background: var(--accent);
-      color: #090d16;
-    }
-
     .btn-card.ready {
-      background: rgba(74, 222, 128, 0.14);
-      border-color: rgba(74, 222, 128, 0.38);
+      background: rgba(74, 222, 128, 0.15);
+      border-color: rgba(74, 222, 128, 0.4);
       color: var(--green);
     }
+    .btn-card.ready:hover { background: var(--green); color: #090d16; }
 
-    .btn-card.ready:hover {
-      background: var(--green);
-      color: #090d16;
-    }
-
-    /* JSON 상세 공략 패널 */
+    /* =========================================================
+       영웅 상세 패널: 좌·중·우 3열 각성 + 요약/자세히 + 축복 시야 확보
+       ========================================================= */
     .detail-panel {
       display: none;
-      margin-top: 22px;
+      margin-top: 20px;
       background: var(--bg-surface);
       border: 1px solid rgba(74, 222, 128, 0.35);
-      border-radius: 18px;
-      padding: 24px;
+      border-radius: 16px;
+      padding: 20px;
     }
-
     .detail-panel.open { display: block; }
 
     .detail-top {
@@ -473,90 +347,263 @@
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 14px;
-      padding-bottom: 18px;
+      gap: 12px;
+      padding-bottom: 14px;
       border-bottom: 1px solid var(--border);
-      margin-bottom: 20px;
+      margin-bottom: 14px;
     }
 
-    .detail-subgrid {
+    .detail-bar-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .skills-strip {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 14px;
-      margin-top: 12px;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 10px;
+      margin-bottom: 18px;
     }
 
-    .mini-card {
+    .skill-pill-card {
       background: rgba(9, 13, 22, 0.65);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 15px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .mini-head {
+      border-radius: 10px;
+      padding: 10px 12px;
       display: flex;
       align-items: center;
       gap: 10px;
     }
 
-    .mini-icon {
-      width: 40px;
-      height: 40px;
-      border-radius: 9px;
+    .skill-icon {
+      width: 36px; height: 36px;
+      border-radius: 8px;
       background: #111827;
       border: 1px solid var(--border);
       overflow: hidden;
       flex-shrink: 0;
     }
+    .skill-icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
-    .mini-icon img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
+    .sub-heading-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin: 18px 0 10px;
+    }
+    .sub-heading-row h3 { font-size: 1.05rem; font-weight: 800; }
+
+    /* 좌·중·우 3열 각성 보드 */
+    .asc-tri-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      align-items: start;
     }
 
+    .asc-column {
+      background: rgba(9, 13, 22, 0.55);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+    }
+
+    .asc-col-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+    }
+
+    .asc-col-title {
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: var(--accent);
+    }
+
+    .asc-col-count {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      background: rgba(255, 255, 255, 0.05);
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+
+    .asc-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    /* 각성 아이템 (요약 우선, 클릭 시 자세히 펼침) */
+    .asc-node {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 11px;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s, box-shadow 0.15s;
+    }
+
+    .asc-node:hover {
+      background: var(--bg-elevated);
+      border-color: rgba(148, 163, 184, 0.35);
+    }
+
+    /* 나중에 빌드 프리셋 버튼 누를 때 불 켜지는 스타일 */
+    .asc-node.is-lit, .blessing-compact.is-lit {
+      border-color: #fbbf24;
+      background: rgba(245, 158, 11, 0.14);
+      box-shadow: 0 0 0 1px rgba(251, 191, 36, 0.45), 0 0 18px rgba(245, 158, 11, 0.25);
+    }
+
+    .node-top {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .node-icon {
+      width: 34px; height: 34px;
+      border-radius: 8px;
+      background: #090d16;
+      border: 1px solid var(--border);
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+    .node-icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    .node-title-wrap { flex: 1; min-width: 0; }
+    .node-name { font-size: 0.88rem; font-weight: 800; line-height: 1.25; }
+    .node-summary {
+      font-size: 0.78rem;
+      color: var(--cyan);
+      font-weight: 600;
+      margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .detail-toggle-btn {
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      padding: 3px 7px;
+      border-radius: 6px;
+      flex-shrink: 0;
+    }
+
+    .node-full-desc {
+      display: none;
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed rgba(148, 163, 184, 0.18);
+      font-size: 0.8rem;
+      color: #cbd5e1;
+      line-height: 1.45;
+    }
+
+    .asc-node.expanded .node-summary { white-space: normal; }
+    .asc-node.expanded .node-full-desc { display: block; }
+
+    /* 영혼의 축복: 시야 덜 가리는 컴팩트 그리드 + 접기 */
+    .blessings-wrap.collapsed .blessings-grid { display: none; }
+
+    .blessings-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 10px;
+    }
+
+    .blessing-compact {
+      background: rgba(9, 13, 22, 0.65);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      cursor: pointer;
+    }
+
+    .blessing-compact:hover { border-color: rgba(148, 163, 184, 0.35); }
+
+    .cost-tag {
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: rgba(245, 158, 11, 0.12);
+      padding: 2px 7px;
+      border-radius: 6px;
+      flex-shrink: 0;
+    }
+
+    .blessing-detail {
+      display: none;
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed rgba(148, 163, 184, 0.18);
+      font-size: 0.79rem;
+      color: #cbd5e1;
+    }
+
+    .blessing-compact.expanded .blessing-detail { display: block; }
+    .blessing-note {
+      margin-top: 6px;
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+      background: rgba(17, 24, 39, 0.8);
+      padding: 6px 8px;
+      border-radius: 6px;
+    }
+
+    /* 원소 융합 */
     .fusion-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 12px;
     }
 
     .fusion-card {
       background: var(--bg-surface);
       border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 20px;
+      border-radius: var(--radius-md);
+      padding: 15px;
     }
 
     .fusion-formula {
       display: flex;
       align-items: center;
-      gap: 8px;
-      margin-bottom: 12px;
-      font-size: 0.8rem;
+      gap: 6px;
+      margin-bottom: 8px;
+      font-size: 0.76rem;
       font-weight: 700;
     }
 
-    .el-tag { padding: 3px 9px; border-radius: 6px; }
+    .el-tag { padding: 2px 8px; border-radius: 5px; }
     .el-fire { background: rgba(249, 115, 22, 0.16); color: var(--fire); }
     .el-lightning { background: rgba(56, 189, 248, 0.16); color: var(--lightning); }
     .el-corrosion { background: rgba(74, 222, 128, 0.16); color: var(--corrosion); }
 
-    .fusion-card h3 { font-size: 1.08rem; font-weight: 800; margin-bottom: 6px; }
-    .fusion-card p { font-size: 0.86rem; color: var(--text-secondary); margin-bottom: 10px; }
+    .fusion-card h3 { font-size: 0.98rem; font-weight: 800; margin-bottom: 4px; }
+    .fusion-card p { font-size: 0.82rem; color: var(--text-secondary); margin-bottom: 8px; }
     .fusion-tip {
-      font-size: 0.78rem;
+      font-size: 0.75rem;
       color: #cbd5e1;
       background: rgba(9, 13, 22, 0.6);
       border-left: 3px solid var(--accent);
-      padding: 8px 10px;
+      padding: 6px 9px;
       border-radius: 0 6px 6px 0;
     }
 
+    /* 모달 */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -568,71 +615,56 @@
       padding: 20px;
       z-index: 200;
     }
-
     .modal-backdrop.open { display: flex; }
-
     .modal {
       background: var(--bg-surface);
       border: 1px solid rgba(148, 163, 184, 0.25);
-      border-radius: 16px;
-      max-width: 520px;
+      border-radius: 14px;
+      max-width: 480px;
       width: 100%;
-      padding: 24px;
+      padding: 20px;
     }
-
-    .modal-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 12px;
-      margin-bottom: 16px;
-    }
-
+    .modal-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 12px; }
     .modal-close {
       background: transparent;
       border: 1px solid var(--border);
       color: var(--text-secondary);
-      width: 32px;
-      height: 32px;
+      width: 30px; height: 30px;
       border-radius: 8px;
       cursor: pointer;
     }
-
     .modal-box {
       background: rgba(9, 13, 22, 0.65);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 14px;
-      margin-bottom: 12px;
+      padding: 12px;
+      margin-bottom: 10px;
     }
-
-    .modal-box h4 {
-      font-size: 0.78rem;
-      color: var(--accent);
-      margin-bottom: 6px;
-    }
+    .modal-box h4 { font-size: 0.75rem; color: var(--accent); margin-bottom: 4px; }
+    .modal-box p { font-size: 0.85rem; color: #e2e8f0; }
 
     footer {
       max-width: var(--max-w);
-      margin: 64px auto 0;
-      padding: 26px 20px 44px;
+      margin: 48px auto 0;
+      padding: 22px 20px 36px;
       border-top: 1px solid var(--border);
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 14px;
+      gap: 12px;
       color: var(--text-muted);
-      font-size: 0.83rem;
+      font-size: 0.8rem;
     }
+    .footer-links { display: flex; gap: 14px; }
 
-    .footer-links { display: flex; gap: 16px; }
+    @media (max-width: 960px) {
+      .asc-tri-grid { grid-template-columns: 1fr; }
+    }
 
     @media (max-width: 768px) {
       .nav-links { display: none; }
-      .nav-search input { width: 150px; }
-      .banner-box { padding: 24px 20px; }
-      .banner-content h1 { font-size: 1.55rem; }
+      .nav-search input { width: 145px; }
     }
   </style>
 </head>
@@ -662,40 +694,24 @@
     </div>
   </nav>
 
-  <section class="hero-banner">
-    <div class="banner-box">
-      <div class="banner-content">
-        <div class="status-pill">
-          <span class="status-dot"></span>
-          GUNFIRE REBORN · JSON 데이터 연동 공략집
-        </div>
-        <h1>플레이 중에 바로 여는<br /><span>건파이어 리본</span> 빌드 공략집</h1>
-        <p>저장소에 쌓아 둔 영웅별 JSON 데이터(스탯·스킬·각성·영혼의 축복)를 바로 불러와 확인합니다.</p>
+  <section class="section">
+    <div class="compact-hero">
+      <div>
+        <h1><span>건파이어 리본</span> 빌드 공략집</h1>
+        <p>각성 3분할 한눈 보기 · 핵심 요약 우선 · 클릭해서 원문 상세 확인</p>
       </div>
-
-      <div class="banner-stats">
-        <div class="stat-card">
-          <div class="stat-val">14</div>
-          <div class="stat-label">전체 영웅</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-val" id="statDataReady">1 / 14</div>
-          <div class="stat-label">JSON 연동 영웅</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-val">3종</div>
-          <div class="stat-label">원소 융합 공식</div>
-        </div>
+      <div class="mini-stats">
+        <div class="mini-stat"><strong>14</strong><span>전체 영웅</span></div>
+        <div class="mini-stat"><strong id="statDataReady">1 / 14</strong><span>JSON 연동</span></div>
+        <div class="mini-stat"><strong>3종</strong><span>원소 융합</span></div>
       </div>
     </div>
   </section>
 
   <main class="section" id="heroes">
     <div class="section-head">
-      <div class="section-title">
-        <h2>영웅별 빌드 가이드</h2>
-        <p>JSON 데이터가 연결된 영웅은 <strong>데이터 공략 보기</strong>를 누르면 아래에 상세 정보가 열립니다.</p>
-      </div>
+      <h2>영웅 로스터</h2>
+      <p>JSON 연동 영웅은 <strong>데이터 공략 보기</strong>를 누르면 아래에 3열 각성 보드가 열립니다.</p>
     </div>
 
     <div class="filter-bar">
@@ -712,36 +728,46 @@
 
     <div class="hero-grid" id="heroGrid"></div>
 
-    <!-- JSON 데이터 기반 상세 뷰 -->
+    <!-- 영웅 상세 패널 -->
     <section class="detail-panel" id="detailPanel" aria-live="polite">
       <div class="detail-top">
         <div>
-          <h2 id="dTitle" style="font-size:1.45rem; font-weight:800;"></h2>
-          <p id="dSub" style="font-size:0.86rem; color:var(--text-secondary); margin-top:4px;"></p>
+          <h2 id="dTitle" style="font-size:1.35rem; font-weight:800;"></h2>
+          <p id="dSub" style="font-size:0.82rem; color:var(--text-secondary); margin-top:2px;"></p>
         </div>
-        <button type="button" class="btn-card" id="dClose" style="flex:0 0 auto; padding:8px 14px;">닫기 ✕</button>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button type="button" class="btn-card" id="toggleAllAscDetails" style="flex:0 0 auto;">각성 전체 펼치기/접기</button>
+          <button type="button" class="btn-card" id="dClose" style="flex:0 0 auto;">닫기 ✕</button>
+        </div>
       </div>
 
-      <div id="dStats" class="build-list" style="margin-bottom:18px;"></div>
+      <div id="dStats" class="build-list" style="margin-bottom:12px;"></div>
+      <div id="dSkills" class="skills-strip"></div>
 
-      <h3 style="font-size:1.05rem; font-weight:800; margin-bottom:8px;">⚡ 스킬</h3>
-      <div id="dSkills" class="detail-subgrid" style="margin-bottom:20px;"></div>
+      <!-- 좌·중·우 3열 각성 트리 -->
+      <div class="sub-heading-row">
+        <h3>✨ 각성 트리 (좌·중·우 3분할 · 요약 보기)</h3>
+        <span style="font-size:0.76rem; color:var(--text-muted);">카드를 누르면 원문 상세가 열립니다</span>
+      </div>
+      <div class="asc-tri-grid" id="dAscTriGrid"></div>
 
-      <h3 style="font-size:1.05rem; font-weight:800; margin-bottom:8px;">✨ 각성 (Ascensions)</h3>
-      <div id="dAscTabs" class="filter-bar" style="margin-bottom:12px;"></div>
-      <div id="dAscList" class="detail-subgrid" style="margin-bottom:20px;"></div>
-
-      <h3 style="font-size:1.05rem; font-weight:800; margin-bottom:8px;">🔮 고유 영혼의 축복 (Spiritual Blessings)</h3>
-      <div id="dBlessings" class="detail-subgrid"></div>
+      <!-- 고유 영혼의 축복 (컴팩트 & 접기 가능) -->
+      <div class="blessings-wrap collapsed" id="blessingsWrap">
+        <div class="sub-heading-row">
+          <h3>🔮 고유 영혼의 축복 (Spiritual Blessings)</h3>
+          <button type="button" class="btn-card" id="toggleBlessingsSection" style="flex:0 0 auto; padding:5px 11px;">
+            축복 목록 펼치기 ▾
+          </button>
+        </div>
+        <div class="blessings-grid" id="dBlessings"></div>
+      </div>
     </section>
   </main>
 
   <section class="section" id="elements">
     <div class="section-head">
-      <div class="section-title">
-        <h2>원소 융합 치트시트 (Elemental Fusion)</h2>
-        <p>무기 쌍둥이 각인(원소 공유)이나 스킬 조합으로 챙기는 3대 상태이상 시너지입니다.</p>
-      </div>
+      <h2>원소 융합 치트시트</h2>
+      <p>무기 쌍둥이 각인(원소 공유) 및 스킬 연계 요약</p>
     </div>
 
     <div class="fusion-grid">
@@ -749,33 +775,33 @@
         <div class="fusion-formula">
           <span class="el-tag el-corrosion">부식</span> +
           <span class="el-tag el-fire">화염</span> =
-          <span style="color:#fbbf24;">폭발 (Combustion)</span>
+          <span style="color:#fbbf24;">폭발</span>
         </div>
-        <h3>💥 광역 폭발 폭딜</h3>
-        <p>부식과 화염 상태이상이 겹치면 즉시 주변에 강력한 폭발 피해를 줍니다.</p>
-        <div class="fusion-tip">추천 조합: 태자(연기 수류탄 + 화염 무기), 리(화염 스킬 + 부식 무기)</div>
+        <h3>💥 광역 폭발</h3>
+        <p>부식 + 화염 동시 부여 시 주변 폭발 피해</p>
+        <div class="fusion-tip">태자(연기 수류탄 + 화염 무기), 리</div>
       </div>
 
       <div class="fusion-card">
         <div class="fusion-formula">
           <span class="el-tag el-corrosion">부식</span> +
           <span class="el-tag el-lightning">전격</span> =
-          <span style="color:#a855f7;">독기 (Miasma)</span>
+          <span style="color:#a855f7;">독기</span>
         </div>
-        <h3>☠️ 체력 비례 중첩 도트딜</h3>
-        <p>적 최대 체력 비례 고정 피해를 입히며 고난도에서 핵심 딜링 역할을 합니다.</p>
-        <div class="fusion-tip">추천 조합: 태자, 뇌락, 고속 연사 무기 + 쌍둥이 원소 공유</div>
+        <h3>☠️ 체력 비례 도트딜</h3>
+        <p>최대 체력 비례 중첩 고정 피해 · 고난도 핵심</p>
+        <div class="fusion-tip">태자, 뇌락, 연사 무기 + 원소 공유</div>
       </div>
 
       <div class="fusion-card">
         <div class="fusion-formula">
           <span class="el-tag el-fire">화염</span> +
           <span class="el-tag el-lightning">전격</span> =
-          <span style="color:#38bdf8;">조종 (Manipulation)</span>
+          <span style="color:#38bdf8;">조종</span>
         </div>
         <h3>🌀 아군화 & 어그로 분산</h3>
-        <p>혼란 상태가 된 적이 주변 몬스터를 공격해 생존과 어그로 분산을 돕습니다.</p>
-        <div class="fusion-tip">추천 상황: 엘리트 웨이브, 원거리 저격·스나이퍼 빌드 보조</div>
+        <p>혼란 상태 적이 주변 몬스터 공격</p>
+        <div class="fusion-tip">엘리트 웨이브, 원거리·저격 빌드 생존</div>
       </div>
     </div>
   </section>
@@ -784,286 +810,116 @@
     <div class="modal">
       <div class="modal-head">
         <div>
-          <h3 id="mName" style="font-size:1.25rem; font-weight:800;"></h3>
-          <span id="mSub" style="font-size:0.82rem; color:var(--text-muted);"></span>
+          <h3 id="mName" style="font-size:1.2rem; font-weight:800;"></h3>
+          <span id="mSub" style="font-size:0.8rem; color:var(--text-muted);"></span>
         </div>
         <button class="modal-close" id="modalClose" aria-label="닫기">✕</button>
       </div>
       <div class="modal-box">
-        <h4>핵심 플레이 스타일</h4>
+        <h4>핵심 플레이</h4>
         <p id="mSummary"></p>
       </div>
       <div class="modal-box">
-        <h4>대표 메타 빌드</h4>
+        <h4>대표 빌드</h4>
         <p id="mBuilds"></p>
       </div>
       <div class="modal-box">
-        <h4>추천 팁</h4>
+        <h4>시작 팁</h4>
         <p id="mTip"></p>
       </div>
-      <div style="display:flex; gap:10px; margin-top:14px;">
-        <a id="mWikiLink" class="btn-card primary" href="#" target="_blank" rel="noopener">위키 원문 보기 ↗</a>
+      <div style="margin-top:12px;">
+        <a id="mWikiLink" class="btn-card primary" style="display:block;" href="#" target="_blank" rel="noopener">위키 원문 보기 ↗</a>
       </div>
     </div>
   </div>
 
   <footer>
     <div>
-      <strong style="color:var(--text-primary);">GFR.GG</strong> · Hosted on GitHub Pages (<a href="https://github.com/ppibyeo11/GunfireReborn" target="_blank" rel="noopener" style="color:var(--accent);">ppibyeo11/GunfireReborn</a>)
+      <strong style="color:var(--text-primary);">GFR.GG</strong> · GitHub Pages (<a href="https://github.com/ppibyeo11/GunfireReborn" target="_blank" rel="noopener" style="color:var(--accent);">ppibyeo11/GunfireReborn</a>)
     </div>
     <div class="footer-links">
-      <a href="#heroes">영웅 목록</a>
+      <a href="#heroes">영웅 로스터</a>
       <a href="#elements">원소 융합</a>
       <a href="https://gunfirereborn.fandom.com/wiki/Gunfire_Reborn_Wiki" target="_blank" rel="noopener">Fandom Wiki</a>
     </div>
   </footer>
 
   <script>
-    // 저장소 data/ 폴더에 JSON을 추가할 때마다 hasJson: true 로 바꾸세요!
     const HEROES_DATA = [
-      {
-        id: "crown-prince",
-        nameKr: "태자",
-        nameEn: "Crown Prince",
-        wikiSlug: "Crown_Prince",
-        imgFile: "Crown_Prince_Icon_Square.png",
-        imgAltFile: "Crown_Prince_Icon.png",
-        type: "base",
-        role: "스킬",
-        roleLabel: "원소 융합 · CC 제어",
-        color: "#4ade80",
-        builds: ["원소 융합", "연기 수류탄", "에너지 오브"],
-        summary: "부식 연기 수류탄과 속박 오브로 원소 융합(독기·폭발)을 쉽게 터뜨리는 기본 영웅.",
-        tip: "화염 또는 전격 속성의 연사 무기를 들면 초반부터 폭발/독기 딜로 쾌적하게 진행할 수 있습니다.",
-        hasJson: true
-      },
-      {
-        id: "ao-bai",
-        nameKr: "오백",
-        nameEn: "Ao Bai",
-        wikiSlug: "Ao_Bai",
-        imgFile: "Ao_Bai_Icon_Square.png",
-        imgAltFile: "Ao_Bai_Icon.png",
-        type: "base",
-        role: "무기",
-        roleLabel: "쌍수 화력 · 폭발 특화",
-        color: "#f97316",
-        builds: ["쌍수 폭발", "무한 탄창", "수류탄 폭격"],
-        summary: "양손에 무기를 동시에 들고 탄약을 쏟아붓는 화력 탱커.",
-        tip: "쌍수 유지 시간 증가 각성과 폭발 범위/피해 각성을 우선 챙기세요.",
-        hasJson: false
-      },
-      {
-        id: "qing-yan",
-        nameKr: "청연",
-        nameEn: "Qing Yan",
-        wikiSlug: "Qing_Yan",
-        imgFile: "Qing_Yan_Icon_Square.png",
-        imgAltFile: "Qing_Yan_square.png",
-        type: "base",
-        role: "근접",
-        roleLabel: "돌진 브루저 · 갑옷 회복",
-        color: "#cbd5e1",
-        builds: ["도약 강타", "참격 극딜", "근접 샷건"],
-        summary: "도약 강타로 진입해 갑옷을 회복하며 찍어 누르는 돌진형 영웅.",
-        tip: "도약 쿨타임 초기화 및 명중 시 갑옷 회복 각성이 핵심입니다.",
-        hasJson: false
-      },
-      {
-        id: "lei-luo",
-        nameKr: "뇌락",
-        nameEn: "Lei Luo",
-        wikiSlug: "Lei_Luo",
-        imgFile: "Lei_Luo_Icon_Square.png",
-        imgAltFile: "Lei_Luo_Icon.png",
-        type: "base",
-        role: "무기",
-        roleLabel: "초장거리 저격 · 전격 누커",
-        color: "#38bdf8",
-        builds: ["저격 한방", "연쇄 번개", "천둥 소환"],
-        summary: "치명타 배율과 첫 발 극딜에 특화된 저격수 및 번개 스킬 빌드를 모두 소화합니다.",
-        tip: "저격 빌드면 치명타 배율, 스킬 빌드면 천둥 쿨감과 연쇄 번개 각성에 집중하세요.",
-        hasJson: false
-      },
-      {
-        id: "tao",
-        nameKr: "도",
-        nameEn: "Tao",
-        wikiSlug: "Tao",
-        imgFile: "Tao_Icon_Square.png",
-        imgAltFile: "Tao_Icon.png",
-        type: "base",
-        role: "무기",
-        roleLabel: "고속 연사 · 비검 스택",
-        color: "#f472b6",
-        builds: ["비검 난무", "만개 폭발", "연사 기관단총"],
-        summary: "빠른 탄약 소모로 비검 스택을 쌓고 만개 표식을 터뜨리는 연사 특화 딜러.",
-        tip: "연사 속도가 빠른 무기와 탄약 수급 스크롤 시너지가 좋습니다.",
-        hasJson: false
-      },
-      {
-        id: "qian-sui",
-        nameKr: "천세",
-        nameEn: "Qian Sui",
-        wikiSlug: "Qian_Sui",
-        imgFile: "Qian_Sui_Icon_Square.png",
-        imgAltFile: "Qian_Sui_Icon.png",
-        type: "base",
-        role: "근접",
-        roleLabel: "전면 방패 · 기동 타격",
-        color: "#2dd4bf",
-        builds: ["펀치 극딜", "질주 박치기", "조수의 방패"],
-        summary: "조수의 방패로 전면 공격을 막아내며 빠른 이속과 펀치로 싸우는 근접 탱커.",
-        tip: "이동 속도가 공격력과 연결되므로 이속 스크롤 효율이 높습니다.",
-        hasJson: false
-      },
-      {
-        id: "xing-zhe",
-        nameKr: "행자",
-        nameEn: "Xing Zhe",
-        wikiSlug: "Xing_Zhe",
-        imgFile: "Xing_Zhe_Icon_Square.png",
-        imgAltFile: "Xing_Zhe_Icon.png",
-        type: "dlc",
-        role: "스킬",
-        roleLabel: "무기 스냅샷 · 분신 타격",
-        color: "#f59e0b",
-        builds: ["영혼 일격", "무기 레벨업", "분신 휩쓸기"],
-        summary: "무기 공격력을 반영한 영혼 일격과 분신 타격으로 폭딜을 넣는 DLC 영웅.",
-        tip: "깡공이 높은 무기와 스킬 피해 증폭 조합이 잘 맞습니다.",
-        hasJson: false
-      },
-      {
-        id: "li",
-        nameKr: "리",
-        nameEn: "Li",
-        wikiSlug: "Li",
-        imgFile: "Li_Icon_Square.png",
-        imgAltFile: "Li_Icon.png",
-        type: "dlc",
-        role: "스킬",
-        roleLabel: "화염 광역 누커",
-        color: "#ef4444",
-        builds: ["화염 운석", "영혼 불꽃", "광역 소각"],
-        summary: "에너지를 채워 화염 운석과 불꽃 여우로 광역 폭딜을 넣는 딜러.",
-        tip: "에너지 회복 속도와 화염 운석 범위·차지 강화 각성을 먼저 챙기세요.",
-        hasJson: false
-      },
-      {
-        id: "zi-xiao",
-        nameKr: "자소",
-        nameEn: "Zi Xiao",
-        wikiSlug: "Zi_Xiao",
-        imgFile: "Zi_Xiao_Icon_Square.png",
-        imgAltFile: "Zi_Xiao_Icon.png",
-        type: "dlc",
-        role: "소환",
-        roleLabel: "스크롤 시너지 · 점성술",
-        color: "#a855f7",
-        builds: ["점성술 카드", "스크롤 극대화", "별빛 폭발"],
-        summary: "보유 오컬트 스크롤의 등급과 개수에 비례해 강해지는 점성술사.",
-        tip: "스크롤 리롤 및 등급 상승 기믹을 적극 활용하세요.",
-        hasJson: false
-      },
-      {
-        id: "nona",
-        nameKr: "노나",
-        nameEn: "Nona",
-        wikiSlug: "Nona",
-        imgFile: "Nona_Icon_Square.png",
-        imgAltFile: "Nona_Icon.png",
-        type: "dlc",
-        role: "소환",
-        roleLabel: "메카 소환 · 화력 지원",
-        color: "#fb923c",
-        builds: ["철익 메카", "미사일 폭격", "권총 연사"],
-        summary: "로봇 동료 '철익'과 함께 싸우며 자가 부활 기능까지 갖춘 안정성 높은 영웅.",
-        tip: "화력 모드 미사일 폭격 또는 근접 탱킹+권총 치명타 빌드를 선택하세요.",
-        hasJson: false
-      },
-      {
-        id: "lyn",
-        nameKr: "린",
-        nameEn: "Lyn",
-        wikiSlug: "Lyn",
-        imgFile: "Lyn_Icon_Square.png",
-        imgAltFile: "Lyn_Icon.png",
-        type: "dlc",
-        role: "무기",
-        roleLabel: "약점 노출 · 서리 처형",
-        color: "#67e8f9",
-        builds: ["서리 처형", "약점 간파", "빙결 폭발"],
-        summary: "약점과 서리 표식을 부여해 치명타와 처형을 노리는 기동형 딜러.",
-        tip: "처형 임계치 증가 각성과 약점 명중 시 서리 폭발 연계를 노리세요.",
-        hasJson: false
-      },
-      {
-        id: "momo",
-        nameKr: "모모",
-        nameEn: "Momo",
-        wikiSlug: "Momo",
-        imgFile: "Momo_Icon_Square.png",
-        imgAltFile: "Momo_Icon.png",
-        type: "dlc",
-        role: "스킬",
-        roleLabel: "수묵 영역 · 지속 장판",
-        color: "#94a3b8",
-        builds: ["수묵 영역", "영혼 잉크", "도트 장판"],
-        summary: "수묵 영역과 잉크 스택으로 광역 지속 피해를 주는 영웅.",
-        tip: "영역 지속시간과 잉크 충전 속도를 챙기면 운영이 편해집니다.",
-        hasJson: false
-      },
-      {
-        id: "cang-jue",
-        nameKr: "창결",
-        nameEn: "Cang Jue",
-        wikiSlug: "Cang_Jue",
-        imgFile: "Cang_Jue_Icon_Square.png",
-        imgAltFile: "Cang_Jue_Icon.png",
-        type: "dlc",
-        role: "근접",
-        roleLabel: "변신 격투 · 폭딜 브루저",
-        color: "#eab308",
-        builds: ["변신 격투", "기운 방출", "근접 폭딜"],
-        summary: "게이지를 모아 변신한 뒤 근접 콤보와 기운 폭발로 제압하는 브루저.",
-        tip: "변신 유지력과 콤보 연계 각성을 중심으로 맞추세요.",
-        hasJson: false
-      },
-      {
-        id: "yoyo",
-        nameKr: "요요",
-        nameEn: "Yoyo",
-        wikiSlug: "Yoyo",
-        imgFile: "Yoyo_Icon_Square.png",
-        imgAltFile: "Yoyo_Icon.png",
-        type: "dlc",
-        role: "소환",
-        roleLabel: "자연 소환 · 원소 순환",
-        color: "#86efac",
-        builds: ["자연 소환", "원소 순환", "지팡이 마법"],
-        summary: "자연 정령과 지팡이 마법을 활용해 다채로운 원소·소환 시너지를 내는 영웅.",
-        tip: "지팡이 무기군 및 소환수 강화 각성을 조합해 보세요.",
-        hasJson: false
-      }
+      { id: "crown-prince", nameKr: "태자", nameEn: "Crown Prince", wikiSlug: "Crown_Prince", imgFile: "Crown_Prince_Icon_Square.png", imgAltFile: "Crown_Prince_Icon.png", type: "base", role: "스킬", roleLabel: "원소 융합 · CC", color: "#4ade80", builds: ["원소 융합", "연기 수류탄", "에너지 오브"], summary: "부식 수류탄과 속박 오브로 원소 융합(독기·폭발)을 쉽게 터뜨리는 올라운더.", tip: "화염 또는 전격 연사 무기로 초반부터 융합 딜을 뽑으세요.", hasJson: true },
+      { id: "ao-bai", nameKr: "오백", nameEn: "Ao Bai", wikiSlug: "Ao_Bai", imgFile: "Ao_Bai_Icon_Square.png", imgAltFile: "Ao_Bai_Icon.png", type: "base", role: "무기", roleLabel: "쌍수 화력 · 폭발", color: "#f97316", builds: ["쌍수 폭발", "무한 탄창", "수류탄 폭격"], summary: "양손 무기 난사와 폭발·수류탄 화력에 특화된 딜러.", tip: "쌍수 유지와 폭발 범위·피해 각성을 우선 챙기세요.", hasJson: false },
+      { id: "qing-yan", nameKr: "청연", nameEn: "Qing Yan", wikiSlug: "Qing_Yan", imgFile: "Qing_Yan_Icon_Square.png", imgAltFile: "Qing_Yan_square.png", type: "base", role: "근접", roleLabel: "도약 강타 · 갑옷 회복", color: "#cbd5e1", builds: ["도약 강타", "참격 극딜", "근접 샷건"], summary: "도약으로 진입해 갑옷을 회복하며 찍어 누르는 근접 돌진형.", tip: "도약 쿨감과 갑옷 수급 각성이 생존의 핵심입니다.", hasJson: false },
+      { id: "lei-luo", nameKr: "뇌락", nameEn: "Lei Luo", wikiSlug: "Lei_Luo", imgFile: "Lei_Luo_Icon_Square.png", imgAltFile: "Lei_Luo_Icon.png", type: "base", role: "무기", roleLabel: "저격 치명타 · 전격", color: "#38bdf8", builds: ["저격 한방", "연쇄 번개", "천둥 소환"], summary: "치명타 배율 저격과 번개 스킬 누킹을 모두 활용하는 딜러.", tip: "저격은 치명타 배율, 스킬은 천둥·번개 각성에 집중하세요.", hasJson: false },
+      { id: "tao", nameKr: "도", nameEn: "Tao", wikiSlug: "Tao", imgFile: "Tao_Icon_Square.png", imgAltFile: "Tao_Icon.png", type: "base", role: "무기", roleLabel: "고속 연사 · 비검", color: "#f472b6", builds: ["비검 난무", "만개 폭발", "연사 기관단총"], summary: "빠른 연사로 비검 스택을 쌓고 만개를 터뜨리는 연사 딜러.", tip: "연사 무기 및 탄약 수급 스크롤과 궁합이 좋습니다.", hasJson: false },
+      { id: "qian-sui", nameKr: "천세", nameEn: "Qian Sui", wikiSlug: "Qian_Sui", imgFile: "Qian_Sui_Icon_Square.png", imgAltFile: "Qian_Sui_Icon.png", type: "base", role: "근접", roleLabel: "조수 방패 · 펀치", color: "#2dd4bf", builds: ["펀치 극딜", "질주 박치기", "조수의 방패"], summary: "전면 방패 방어와 높은 이속·펀치 화력으로 싸우는 브루저.", tip: "이동 속도가 공격력에 기여하므로 이속 스크롤이 핵심입니다.", hasJson: false },
+      { id: "xing-zhe", nameKr: "행자", nameEn: "Xing Zhe", wikiSlug: "Xing_Zhe", imgFile: "Xing_Zhe_Icon_Square.png", imgAltFile: "Xing_Zhe_Icon.png", type: "dlc", role: "스킬", roleLabel: "무기 스냅샷 · 분신", color: "#f59e0b", builds: ["영혼 일격", "무기 레벨업", "분신 휩쓸기"], summary: "무기 공격력을 반영한 영혼 일격과 분신 타격 중심 딜러.", tip: "깡공이 높은 무기와 스킬 피해 증폭을 조합하세요.", hasJson: false },
+      { id: "li", nameKr: "리", nameEn: "Li", wikiSlug: "Li", imgFile: "Li_Icon_Square.png", imgAltFile: "Li_Icon.png", type: "dlc", role: "스킬", roleLabel: "화염 광역 누커", color: "#ef4444", builds: ["화염 운석", "영혼 불꽃", "광역 소각"], summary: "화염 운석과 불꽃 스킬로 광역 소각 폭딜을 넣는 영웅.", tip: "에너지 수급과 화염 운석 강화 각성을 먼저 집으세요.", hasJson: false },
+      { id: "zi-xiao", nameKr: "자소", nameEn: "Zi Xiao", wikiSlug: "Zi_Xiao", imgFile: "Zi_Xiao_Icon_Square.png", imgAltFile: "Zi_Xiao_Icon.png", type: "dlc", role: "소환", roleLabel: "스크롤 시너지 · 점성술", color: "#a855f7", builds: ["점성술 카드", "스크롤 극대화", "별빛 폭발"], summary: "오컬트 스크롤 개수·등급에 비례해 강해지는 점성술사.", tip: "스크롤 리롤·등급 상승 기믹을 적극 활용하세요.", hasJson: false },
+      { id: "nona", nameKr: "노나", nameEn: "Nona", wikiSlug: "Nona", imgFile: "Nona_Icon_Square.png", imgAltFile: "Nona_Icon.png", type: "dlc", role: "소환", roleLabel: "철익 메카 · 자가부활", color: "#fb923c", builds: ["철익 메카", "미사일 폭격", "권총 연사"], summary: "로봇 동료 '철익'과 함께 싸우며 자가 부활이 가능한 영웅.", tip: "미사일 화력 또는 근접 방어+권총 빌드를 선택하세요.", hasJson: false },
+      { id: "lyn", nameKr: "린", nameEn: "Lyn", wikiSlug: "Lyn", imgFile: "Lyn_Icon_Square.png", imgAltFile: "Lyn_Icon.png", type: "dlc", role: "무기", roleLabel: "약점 노출 · 서리 처형", color: "#67e8f9", builds: ["서리 처형", "약점 간파", "빙결 폭발"], summary: "약점 노출과 서리 표식으로 치명타·처형을 노리는 기동 딜러.", tip: "처형 조건 강화와 약점 적중 서리 폭발을 노리세요.", hasJson: false },
+      { id: "momo", nameKr: "모모", nameEn: "Momo", wikiSlug: "Momo", imgFile: "Momo_Icon_Square.png", imgAltFile: "Momo_Icon.png", type: "dlc", role: "스킬", roleLabel: "수묵 영역 · 장판", color: "#94a3b8", builds: ["수묵 영역", "영혼 잉크", "도트 장판"], summary: "수묵 영역 장판과 잉크 스택으로 광역 지속 딜을 넣습니다.", tip: "영역 유지시간과 잉크 수급 속도를 챙기면 편합니다.", hasJson: false },
+      { id: "cang-jue", nameKr: "창결", nameEn: "Cang Jue", wikiSlug: "Cang_Jue", imgFile: "Cang_Jue_Icon_Square.png", imgAltFile: "Cang_Jue_Icon.png", type: "dlc", role: "근접", roleLabel: "변신 격투 · 폭딜", color: "#eab308", builds: ["변신 격투", "기운 방출", "근접 폭딜"], summary: "게이지를 모아 변신한 뒤 근접 콤보와 기운 폭발로 제압합니다.", tip: "변신 유지와 콤보 연계 각성을 중심으로 맞추세요.", hasJson: false },
+      { id: "yoyo", nameKr: "요요", nameEn: "Yoyo", wikiSlug: "Yoyo", imgFile: "Yoyo_Icon_Square.png", imgAltFile: "Yoyo_Icon.png", type: "dlc", role: "소환", roleLabel: "자연 소환 · 원소 순환", color: "#86efac", builds: ["자연 소환", "원소 순환", "지팡이 마법"], summary: "자연 정령과 지팡이 마법으로 원소·소환 시너지를 냅니다.", tip: "지팡이 무기군 및 소환수 강화 각성을 조합해 보세요.", hasJson: false }
     ];
+
+    // 각성 설명을 한눈에 들어오게 줄이는 핵심 요약 규칙
+    function summarizeAscension(item) {
+      const name = (item.nameEn || "").toLowerCase();
+      const desc = (item.descEn || "").toLowerCase();
+
+      if (name.includes("wildfire")) return "원소 상태이상 적 타격/처치 시 연사력 +40~60%";
+      if (name.includes("elemental rage")) return "원소 상태이상 적 대상 피해 +30~120%";
+      if (name.includes("energy echo")) return "에너지 오브 명중 시 무기 원소 100% 부여";
+      if (name.includes("pyrodominance")) return "화염 피해 +40~120% · 연소/폭발 피해 2배";
+      if (name.includes("electrodominance")) return "전격 피해 +40~120% · 감전 적 무기딜 +120%";
+      if (name.includes("acidominance")) return "부식 피해 +40~120% · 치명타 시 독구름 생성";
+
+      if (name.includes("backpack expansion")) return "연기 수류탄 최대 +4~12 · 2개 투척당 1개 회복";
+      if (name.includes("hex smoke")) return "피격 적 공깎 40~60% · 받는 피해 +20~60%";
+      if (name.includes("elemental shield")) return "수류탄 사용 시 최대 보호막 +30~90 · 원소 면역";
+      if (name.includes("toxic smoke")) return "수류탄 기본딜 +300~500% · 초당 +100% 증가";
+      if (name.includes("acidic explosion")) return "수류탄 맞은 적 처치 시 폭발";
+      if (name.includes("smoke genius")) return "수류탄 지속 +1~3초 · 타격 주기 단축";
+
+      if (name.includes("chained duration")) return "빙결 지속 +2~6초 · 오브 쿨타임 -30%";
+      if (name.includes("blinding sphere")) return "오브 폭발 반경 +2~6m · 방벽 관통 · 적중당 딜 증가";
+      if (name.includes("power source")) return "에너지 오브 충전 횟수 +1~5회";
+      if (name.includes("energy bolt")) return "오브 딜 +200~600% · 다중 폭발 확률";
+      if (name.includes("energy blade")) return "오브 사용 후 다음 무기 타격 +300~500% 및 광역";
+      if (name.includes("advanced shield")) return "오브 사용 시 보호막 회복속도 +60% · 지연 -60%";
+
+      if (desc.includes("cooldown")) return "쿨타임 감소 및 회전율 강화";
+      if (desc.includes("shield")) return "보호막 생존력 및 회복 강화";
+      return (item.descEn || "").split(".")[0].slice(0, 48);
+    }
+
+    function summarizeBlessing(b) {
+      const name = (b.nameEn || "").toLowerCase();
+      if (name.includes("splinter")) return "오브 좌우 추가 발사 · 적중당 오브 쿨 -1초";
+      if (name.includes("smogbound")) return "연막 범위/지속 증가 · 연막 내 피해감소 & 원소확률 +100%";
+      if (name.includes("elemental maestro")) return "원소 상성 불리 완화 · 다중 원소 적 추가딜(최대 +90%)";
+      if (name.includes("elemental orb")) return "공격 시 원소 구슬 생성 · 스택당 원소딜/쿨감 강화";
+      return (b.descEn || "").split(".")[0].slice(0, 52);
+    }
 
     const grid = document.getElementById("heroGrid");
     const searchInput = document.getElementById("searchInput");
     const chips = document.querySelectorAll(".chip");
     const statDataReady = document.getElementById("statDataReady");
 
-    // 상세 패널 요소
     const detailPanel = document.getElementById("detailPanel");
     const dClose = document.getElementById("dClose");
+    const toggleAllAscDetails = document.getElementById("toggleAllAscDetails");
+    const blessingsWrap = document.getElementById("blessingsWrap");
+    const toggleBlessingsSection = document.getElementById("toggleBlessingsSection");
+
     const dTitle = document.getElementById("dTitle");
     const dSub = document.getElementById("dSub");
     const dStats = document.getElementById("dStats");
     const dSkills = document.getElementById("dSkills");
-    const dAscTabs = document.getElementById("dAscTabs");
-    const dAscList = document.getElementById("dAscList");
+    const dAscTriGrid = document.getElementById("dAscTriGrid");
     const dBlessings = document.getElementById("dBlessings");
 
-    // 모달 요소
     const backdrop = document.getElementById("modalBackdrop");
     const modalClose = document.getElementById("modalClose");
     const mName = document.getElementById("mName");
@@ -1073,7 +929,7 @@
     const mTip = document.getElementById("mTip");
     const mWikiLink = document.getElementById("mWikiLink");
 
-    const state = { type: "all", role: "all", query: "" };
+    const state = { type: "all", role: "all", query: "", allAscExpanded: false };
     const readyCount = HEROES_DATA.filter(h => h.hasJson).length;
     statDataReady.textContent = `${readyCount} / ${HEROES_DATA.length}`;
 
@@ -1098,109 +954,137 @@
       });
     }
 
+    // 추후 공략 프리셋에서 특정 각성/축복 ID 배열을 넘기면 불을 켜는 헬퍼
+    window.GFR_HIGHLIGHT_BUILDS = function(litIds = []) {
+      const set = new Set(litIds);
+      document.querySelectorAll("[data-build-id]").forEach(el => {
+        el.classList.toggle("is-lit", set.has(el.dataset.buildId));
+      });
+    };
+
     async function loadHeroJson(hero) {
       try {
         const res = await fetch(`./data/${hero.id}.json`);
-        if (!res.ok) throw new Error(`data/${hero.id}.json 파일을 불러오지 못했습니다.`);
+        if (!res.ok) throw new Error(`data/${hero.id}.json을 불러오지 못했습니다.`);
         const json = await res.json();
 
         const h = json.hero || {};
         const stats = h.baseStats || {};
-        dTitle.textContent = `${h.nameKr || hero.nameKr} (${h.nameEn || hero.nameEn}) — JSON 데이터 공략`;
+        state.allAscExpanded = false;
+        toggleAllAscDetails.textContent = "각성 전체 펼치기/접기";
+
+        dTitle.textContent = `${h.nameKr || hero.nameKr} (${h.nameEn || hero.nameEn})`;
         dSub.textContent = `${h.titleKr ? h.titleKr + " · " : ""}${h.unlockReq || ""}`;
 
         dStats.innerHTML = [
-          `체력: ${stats.health ?? "-"}`,
-          `보호막: ${stats.shields ?? "-"}`,
-          `회복속도: ${stats.shieldRate ?? "-"}`,
-          `회복지연: ${stats.shieldDelay ?? "-"}`,
-          `이동속도: ${stats.movementSpeed ?? "-"}`
+          `체력 ${stats.health ?? "-"}`,
+          `보호막 ${stats.shields ?? "-"}`,
+          `회복속도 ${stats.shieldRate ?? "-"}`,
+          `지연 ${stats.shieldDelay ?? "-"}`,
+          `이속 ${stats.movementSpeed ?? "-"}`
         ].map(t => `<span class="build-pill">${t}</span>`).join("");
 
-        // 스킬
+        // 스킬 요약 스트립
         dSkills.innerHTML = "";
         [
           { label: "주 스킬", info: h.skills?.primary },
           { label: "보조 스킬", info: h.skills?.secondary }
         ].filter(x => x.info).forEach(({ label, info }) => {
           const el = document.createElement("div");
-          el.className = "mini-card";
+          el.className = "skill-pill-card";
           el.innerHTML = `
-            <div class="mini-head">
-              <div class="mini-icon"><img alt="${info.nameEn}" /></div>
-              <div>
-                <div style="font-weight:800;">${info.nameKr || info.nameEn}</div>
-                <div style="font-size:0.75rem; color:var(--text-muted);">${label} · ${info.nameEn}</div>
-              </div>
+            <div class="skill-icon"><img alt="${info.nameEn}" /></div>
+            <div>
+              <div style="font-size:0.9rem; font-weight:800;">${info.nameKr || info.nameEn} <span style="font-size:0.74rem; color:var(--text-muted); font-weight:600;">(${label})</span></div>
+              <div style="font-size:0.78rem; color:var(--text-secondary);">${info.role || ""}</div>
             </div>
-            <p style="font-size:0.85rem; color:#cbd5e1;">${info.role || ""}</p>
           `;
           const iconSrc = info.imgUrl || (info.imgFile ? `https://gunfirereborn.fandom.com/wiki/Special:FilePath/${encodeURIComponent(info.imgFile)}` : "");
           attachSafeImg(el.querySelector("img"), iconSrc, "", makeFallbackSvg(info.nameEn, hero.color));
           dSkills.appendChild(el);
         });
 
-        // 각성
+        // 좌·중·우 3열 각성 배치
         const ascMap = json.ascensions || {};
-        const groups = Object.keys(ascMap);
-        let currentGroup = groups[0] || "";
+        const groupKeys = Object.keys(ascMap);
+        dAscTriGrid.innerHTML = "";
 
-        function drawAscensions() {
-          dAscList.innerHTML = "";
-          (ascMap[currentGroup] || []).forEach(a => {
-            const el = document.createElement("div");
-            el.className = "mini-card";
-            el.innerHTML = `
-              <div class="mini-head">
-                <div class="mini-icon"><img alt="${a.nameEn}" /></div>
-                <div>
-                  <div style="font-weight:800;">${a.nameEn}</div>
-                  <div style="font-size:0.75rem; color:var(--text-muted);">${currentGroup}</div>
-                </div>
-              </div>
-              <p style="font-size:0.84rem; color:#cbd5e1;">${a.descEn || ""}</p>
-            `;
-            const iconSrc = a.imgUrl || (a.imgFile ? `https://gunfirereborn.fandom.com/wiki/Special:FilePath/${encodeURIComponent(a.imgFile)}` : "");
-            attachSafeImg(el.querySelector("img"), iconSrc, "", makeFallbackSvg(a.nameEn, "#f59e0b"));
-            dAscList.appendChild(el);
-          });
-        }
+        groupKeys.forEach(groupName => {
+          const col = document.createElement("div");
+          col.className = "asc-column";
+          const items = ascMap[groupName] || [];
 
-        dAscTabs.innerHTML = "";
-        groups.forEach(g => {
-          const btn = document.createElement("button");
-          btn.type = "button";
-          btn.className = `chip ${g === currentGroup ? "active" : ""}`;
-          btn.textContent = `${g} (${ascMap[g].length})`;
-          btn.addEventListener("click", () => {
-            currentGroup = g;
-            dAscTabs.querySelectorAll(".chip").forEach(c => c.classList.remove("active"));
-            btn.classList.add("active");
-            drawAscensions();
-          });
-          dAscTabs.appendChild(btn);
-        });
-        drawAscensions();
-
-        // 영혼의 축복
-        dBlessings.innerHTML = "";
-        (json.spiritualBlessings || []).forEach(b => {
-          const el = document.createElement("div");
-          el.className = "mini-card";
-          el.innerHTML = `
-            <div class="mini-head">
-              <div class="mini-icon"><img alt="${b.nameEn}" /></div>
-              <div style="flex:1;">
-                <div style="font-weight:800;">${b.nameEn}</div>
-                <div style="font-size:0.75rem; color:var(--accent);">영혼 정수 ${b.cost ?? "-"}</div>
-              </div>
+          col.innerHTML = `
+            <div class="asc-col-header">
+              <span class="asc-col-title">${groupName}</span>
+              <span class="asc-col-count">${items.length}개</span>
             </div>
-            <p style="font-size:0.84rem; color:#cbd5e1;">${b.descEn || ""}</p>
-            ${b.notesEn ? `<div style="font-size:0.78rem; color:var(--text-secondary);">${b.notesEn}</div>` : ""}
+            <div class="asc-stack"></div>
           `;
+
+          const stack = col.querySelector(".asc-stack");
+          items.forEach((a, idx) => {
+            const node = document.createElement("div");
+            node.className = "asc-node";
+            node.dataset.buildId = `asc:${groupName}:${a.nameEn || idx}`;
+
+            const summaryText = summarizeAscension(a);
+            node.innerHTML = `
+              <div class="node-top">
+                <div class="node-icon"><img alt="${a.nameEn}" /></div>
+                <div class="node-title-wrap">
+                  <div class="node-name">${a.nameEn}</div>
+                  <div class="node-summary">${summaryText}</div>
+                </div>
+                <span class="detail-toggle-btn">자세히</span>
+              </div>
+              <div class="node-full-desc">${a.descEn || ""}</div>
+            `;
+
+            const iconSrc = a.imgUrl || (a.imgFile ? `https://gunfirereborn.fandom.com/wiki/Special:FilePath/${encodeURIComponent(a.imgFile)}` : "");
+            attachSafeImg(node.querySelector("img"), iconSrc, "", makeFallbackSvg(a.nameEn, "#f59e0b"));
+
+            node.addEventListener("click", () => {
+              const expanded = node.classList.toggle("expanded");
+              node.querySelector(".detail-toggle-btn").textContent = expanded ? "접기" : "자세히";
+            });
+
+            stack.appendChild(node);
+          });
+
+          dAscTriGrid.appendChild(col);
+        });
+
+        // 영혼의 축복 (컴팩트 요약 + 클릭 시 원문 상세)
+        dBlessings.innerHTML = "";
+        (json.spiritualBlessings || []).forEach((b, idx) => {
+          const card = document.createElement("div");
+          card.className = "blessing-compact";
+          card.dataset.buildId = `blessing:${b.nameEn || idx}`;
+
+          card.innerHTML = `
+            <div class="node-top">
+              <div class="node-icon"><img alt="${b.nameEn}" /></div>
+              <div class="node-title-wrap">
+                <div class="node-name">${b.nameEn}</div>
+                <div class="node-summary" style="color:var(--green);">${summarizeBlessing(b)}</div>
+              </div>
+              <span class="cost-tag">${b.cost ?? "-"} 정수</span>
+            </div>
+            <div class="blessing-detail">
+              <div>${b.descEn || ""}</div>
+              ${b.notesEn ? `<div class="blessing-note">${b.notesEn}</div>` : ""}
+            </div>
+          `;
+
           const iconSrc = b.imgUrl || (b.imgFile ? `https://gunfirereborn.fandom.com/wiki/Special:FilePath/${encodeURIComponent(b.imgFile)}` : "");
-          attachSafeImg(el.querySelector("img"), iconSrc, "", makeFallbackSvg(b.nameEn, "#a855f7"));
-          dBlessings.appendChild(el);
+          attachSafeImg(card.querySelector("img"), iconSrc, "", makeFallbackSvg(b.nameEn, "#a855f7"));
+
+          card.addEventListener("click", () => {
+            card.classList.toggle("expanded");
+          });
+
+          dBlessings.appendChild(card);
         });
 
         detailPanel.classList.add("open");
@@ -1210,11 +1094,25 @@
       }
     }
 
+    toggleAllAscDetails.addEventListener("click", () => {
+      state.allAscExpanded = !state.allAscExpanded;
+      document.querySelectorAll(".asc-node").forEach(node => {
+        node.classList.toggle("expanded", state.allAscExpanded);
+        const btn = node.querySelector(".detail-toggle-btn");
+        if (btn) btn.textContent = state.allAscExpanded ? "접기" : "자세히";
+      });
+    });
+
+    toggleBlessingsSection.addEventListener("click", () => {
+      const isCollapsed = blessingsWrap.classList.toggle("collapsed");
+      toggleBlessingsSection.textContent = isCollapsed ? "축복 목록 펼치기 ▾" : "축복 목록 접기 ▴";
+    });
+
     dClose.addEventListener("click", () => detailPanel.classList.remove("open"));
 
     function openModal(hero) {
       mName.textContent = `${hero.nameKr} (${hero.nameEn})`;
-      mSub.textContent = `${hero.type === "base" ? "기본/해금 영웅" : "DLC 영웅"} · ${hero.roleLabel}`;
+      mSub.textContent = `${hero.type === "base" ? "기본/해금" : "DLC"} · ${hero.roleLabel}`;
       mSummary.textContent = hero.summary;
       mBuilds.textContent = hero.builds.join(" · ");
       mTip.textContent = hero.tip;
@@ -1260,15 +1158,11 @@
 
         card.innerHTML = `
           <div class="card-header">
-            <div class="avatar-wrap">
-              <img alt="${hero.nameKr}" />
-            </div>
-            <div class="hero-meta">
+            <div class="avatar-wrap"><img alt="${hero.nameKr}" /></div>
+            <div style="flex:1; min-width:0;">
               <div class="hero-name-row">
                 <h3>${hero.nameKr}</h3>
-                <span class="type-badge ${hero.type === "base" ? "base" : ""}">
-                  ${hero.type === "base" ? "기본" : "DLC"}
-                </span>
+                <span class="type-badge ${hero.type === "base" ? "base" : ""}">${hero.type === "base" ? "기본" : "DLC"}</span>
               </div>
               <span class="hero-en">${hero.nameEn}</span>
               <div class="role-text">${hero.roleLabel}</div>
