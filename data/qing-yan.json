@@ -1,0 +1,391 @@
+{
+  "hero": {
+    "id": "qing-yan",
+    "nameKr": "세이엔",
+    "nameEn": "Qing Yan",
+    "titleKr": "青燕",
+    "role": "무적 도약 · 능동 갑옷 회복 · 참격 스택 · 근접 샷건 폭딜",
+    "unlockReq": "특성 레벨 40 달성",
+    "baseStats": {
+      "health": "70 ~ 115",
+      "shields": "70 ~ 115 (갑옷)",
+      "shieldRate": "자연회복 불가",
+      "shieldDelay": "즉시 회복",
+      "movementSpeed": 5.5
+    },
+    "skills": {
+      "primary": {
+        "nameEn": "Leap",
+        "nameKr": "도약",
+        "role": "비행 중 무적 · 착지 7m 500(+300) 피해 · 적중 적당 갑옷 20% 회복 (쿨 15초, 빗나갈 시 재능 쿨 50% 반환)"
+      },
+      "secondary": {
+        "nameEn": "Cleave",
+        "nameKr": "참격",
+        "role": "전방 부채꼴 500(+300) 일반 피해 (기본 소지량 3개 · 전 영웅 서브스킬 최고 기초딜)"
+      }
+    }
+  },
+  "ascensions": {
+    "날개": [
+      {
+        "nameEn": "Last Breath",
+        "nameKr": "적진 함락",
+        "maxLv": 3,
+        "summaryKr": "도약 기초딜 +200/400/600% · 도약 처치 시 쿨 -1초/-2초/초기화",
+        "descKr": "도약의 기초 대미지가 200/400/600% 증가하고 도약으로 적을 처치 시 남은 쿨타임이 1초 감소 / 2초 감소 / 즉시 초기화됩니다. 최후의 승부(합연산)의 기반이 되는 도약 빌드 1순위 각성입니다.",
+        "descEn": "Leap deals +200% .. +400% .. +600% base DMG. Leap's remaining cooldown -1s .. -2s .. resets for each enemy it kills."
+      },
+      {
+        "nameEn": "Steel Armor",
+        "nameKr": "강철 갑옷",
+        "maxLv": 3,
+        "summaryKr": "도약 적중 시 2/2/3초간 받피감 50/100/100% · 3렙 피해량만큼 갑옷 회복",
+        "descKr": "도약이 적 또는 파괴 가능한 물체에 적중하면 2/2/3초간 받는 피해가 50/100/100% 감소합니다. 3레벨 추가 효과: 지속시간 중 받은 피해의 100%만큼 오히려 갑옷이 회복됩니다.",
+        "descEn": "After hitting an enemy or breakable object with Leap, -50% .. -100% DMG taken for 2s .. 2s .. 3s. DMG taken instead recovers Armor during this duration."
+      },
+      {
+        "nameEn": "Regen Hit",
+        "nameKr": "충전 일격",
+        "maxLv": 3,
+        "summaryKr": "도약 적중 시 갑옷 40/100/100% · 빗나감 시 20/25/100% 회복",
+        "descKr": "도약 적중 시 갑옷 회복량이 40%/100%/100%로 증가하며, 적중하지 못해도 20%/25%/100% 회복합니다. 2레벨만 찍어도 '최후의 승부'의 갑옷 전량 소모 페널티가 사실상 사라집니다.",
+        "descEn": "After a Leap, restore 40% .. 100% .. 100% Armor if it hits and 20% .. 25% .. 100% if it misses."
+      },
+      {
+        "nameEn": "Gigantic Explosion",
+        "nameKr": "거대 폭발",
+        "maxLv": 3,
+        "summaryKr": "도약 이동거리·범위 +2/4/6m · 3렙 범위 내 적당 도약딜 +20%",
+        "descKr": "도약의 이동 거리와 피해 범위가 2/4/6m 증가합니다. 3레벨 추가 효과: 도약에 피격된 적 1명당 해당 도약 피해량이 20%씩 증가합니다(거센 기세 비거리 증폭과 시너지).",
+        "descEn": "Leap has +2m .. +4m .. +6m AoE and moves you +2m .. +4m .. +6m further. +20% Leap DMG for every enemy hit by Leap."
+      },
+      {
+        "nameEn": "Iron Scud",
+        "nameKr": "갑옷 추격",
+        "maxLv": 3,
+        "summaryKr": "도약 쿨 -20/40/60% · 시전 시 7초간 최대 갑옷 +30/60/100 · 3렙 30% 쿨초기화",
+        "descKr": "도약 쿨타임이 20/40/60% 감소하고 도약 시전 시 7초간 최대 갑옷이 30/60/100 증가합니다. 3레벨 추가 효과: 30% 확률로 쿨타임이 즉시 초기화됩니다(최후의 승부 소모 갑옷량 증폭).",
+        "descEn": "-20% .. -40% .. -60% Leap cooldown, with a 30% chance to reset the cooldown. Upon using Leap, +30 .. +60 .. +100 Max Armor for 7s."
+      },
+      {
+        "nameEn": "Unstoppable Momentum",
+        "nameKr": "거센 기세",
+        "maxLv": 1,
+        "summaryKr": "도약 이동 거리 1m당 해당 도약의 최종 피해량 +5% (곱연산)",
+        "descKr": "도약으로 이동한 거리 1m당 해당 도약의 최종 피해량이 5%씩 곱연산으로 증가합니다. 거대 폭발 3렙(13m) 기준 +65%, 고지대 점프 시 더 크게 증폭됩니다. (최대 1레벨)",
+        "descEn": "After using Leap, +5% Total Leap DMG for every 1m traveled."
+      }
+    ],
+    "무력 준비": [
+      {
+        "nameEn": "Close Combat",
+        "nameKr": "신의 영역",
+        "maxLv": 3,
+        "summaryKr": "반경 7/7/12m 이내의 적에게 주는 모든 피해 +40/80/150%",
+        "descKr": "반경 7/7/12m 이내의 적에게 주는 무기·스킬 모든 대미지가 40/80/150% 증가합니다. 근접전 특화인 세이엔의 모든 빌드에서 최우선으로 챙기는 만능 화력 각성입니다.",
+        "descEn": "+40% .. +80% .. +150% DMG against enemies within 7 .. 7 .. 12 meters."
+      },
+      {
+        "nameEn": "Hail of Bullets",
+        "nameKr": "탄환 폭풍",
+        "maxLv": 3,
+        "summaryKr": "재장전 후 3/4/5발 탄약 미소모 · 풀탄창 시 무기딜 +30/60/100% & 럭키샷 +20/30/40%",
+        "descKr": "재장전 후 처음 3/4/5발의 사격은 탄약을 소모하지 않으며, 탄창이 가득 찬 동안 무기 대미지 +30/60/100%, 럭키샷 +20/30/40%가 적용됩니다. 와일드 헌터·청란·지옥 등 저탄창 샷건의 핵심 각성입니다.",
+        "descEn": "The first 3 .. 4 .. 5 shots after reloading don't consume ammo. Gain +30% .. +60% .. +100% weapon DMG and +20% .. +30% .. +40% Lucky Shot Chance when the magazine is full."
+      },
+      {
+        "nameEn": "Fully Equipped",
+        "nameKr": "갑옷 무장",
+        "maxLv": 3,
+        "summaryKr": "도약 후 6/6/10초간 무·스킬딜 +75/100/150% · 무기 명중당 갑옷 +1/2/3",
+        "descKr": "도약 종료 직후 6/6/10초간 무기 및 스킬 대미지가 75/100/150% 증가하고 무기 명중당 갑옷을 1/2/3 회복합니다(초당 최대 12/18/24). 적중 여부와 무관하게 발동해 전 빌드 공통 0티어입니다.",
+        "descEn": "After a Leap, deal +75% .. +100% .. +150% weapon and skill DMG. Regain 1 .. 2 .. 3 Armor for every weapon hit (up to 12 .. 18 .. 24 per second). This lasts 6s .. 6s .. 10s."
+      },
+      {
+        "nameEn": "Last Stand",
+        "nameKr": "배수의 진",
+        "maxLv": 3,
+        "summaryKr": "갑옷 파괴 시 6/6/10초간 무·스킬딜 +30/60/100% · 공속 +20/35/50% · 받피감 · 감속면역",
+        "descKr": "갑옷이 파괴되면 6/6/10초간 무·스킬딜 +30/60/100%, 공속 +20/35/50%, 받피감 +10/15/20%(나무위키 20/30/40%) 및 감속 면역. '최후의 승부'로 자발적 발동이 가능하며, 스크롤 '강인한 육체' 보유 시 조건 없이 상시 유지됩니다.",
+        "descEn": "When your Armor breaks, +30% .. +60% .. +100% weapon and skill DMG, +20% .. +35% .. +50% RoF, +10% .. +15% .. +20% DMG Resistance and become immune to slow effects for 6s .. 6s .. 10s."
+      },
+      {
+        "nameEn": "Victory Rush",
+        "nameKr": "기세 추격",
+        "maxLv": 3,
+        "summaryKr": "1회 사격 (1/4/8)→(1/2/4)회 명중 시 5/5/10초간 무기딜 최대 +60/120/180%",
+        "descKr": "한 번의 무기 사격으로 적에게 (1/4/8) / (1/3/6) / (1/2/4)회 이상 피해를 입히면 5/5/10초간 무기 대미지가 (20/40/60) / (40/80/120) / (60/120/180)% 증가합니다. 다탄환 샷건 전용 초고효율 각성입니다.",
+        "descEn": "After hitting an enemy at least 1/4/8 .. 1/3/6 .. 1/2/4 times in one shot, +20%/40%/60% .. +40%/80%/120% .. +60%/120%/180% weapon DMG for 5s .. 5s .. 10s."
+      },
+      {
+        "nameEn": "Nova Shockwave",
+        "nameKr": "신성 방패",
+        "maxLv": 1,
+        "summaryKr": "명중당 9초간 최대 갑옷 +1(최대 100) · 100스택 참격 시 갑옷 파괴 & 최대갑옷×50 광역딜",
+        "descKr": "사격 명중당 9초간 최대 갑옷 +1(최대 100스택). 갑옷 파괴 시 주변 적에게 최대 갑옷×50의 광역 피해를 주며, 100스택에서 참격 사용 시 스스로 갑옷을 터뜨려 발동할 수 있습니다. (최대 1레벨)",
+        "descEn": "Gain 1 stack for hitting an enemy with a shot. +1 Max Armor per stack for 9s (Up to 100 stacks). When your Armor breaks, DMG is dealt to nearby enemies equal to 50 times your Max Armor."
+      }
+    ],
+    "엣지 샷": [
+      {
+        "nameEn": "Absolute Advantage",
+        "nameKr": "절대 우위",
+        "maxLv": 3,
+        "summaryKr": "참격 범위 +2/3/5m · 범위 내 적 1명당 해당 참격 피해 +20/30/40%",
+        "descKr": "참격의 피해 범위가 2/3/5m 증가하고 범위 내 적 1명당 참격 대미지가 20/30/40%씩 증가합니다. 참격 빌드의 잡몹 웨이브 정리력을 크게 올려줍니다.",
+        "descEn": "Cleave has +2m .. +3m .. +5m AoE and deals +20% .. +30% .. +40% DMG for every enemy within range."
+      },
+      {
+        "nameEn": "Fierce Wings",
+        "nameKr": "병기 품기",
+        "maxLv": 3,
+        "summaryKr": "참격 기초딜 +100/200/300% · 참격 후 다음 1회 무기 공격 딜 +50/100/150%",
+        "descKr": "참격 기초 대미지가 100/200/300% 증가하고, 참격 시전 후 다음 1회의 무기 대미지가 50/100/150% 증가합니다.",
+        "descEn": "Cleave deals +100% .. +200% .. +300% base DMG. After a Cleave, the next shot/slash deals +50% .. +100% .. +150% weapon DMG."
+      },
+      {
+        "nameEn": "Easy Kill",
+        "nameKr": "성대한 연회",
+        "maxLv": 1,
+        "summaryKr": "적 잃은 체력 비례 참격딜 최대 +100% · 참격 처치당 영구 기초딜 +5 (소급 적용)",
+        "descKr": "적의 잃은 체력에 비례해 참격 대미지가 최대 100% 증가하고, 참격으로 적을 처치할 때마다(이전 처치 포함) 참격 기초 대미지가 영구적으로 +5씩 무한 누적됩니다. (최대 1레벨, 참격 빌드 필수)",
+        "descEn": "Cleave deals up to +100% DMG to enemies at low Health. After killing an enemy with Cleave, permanent +5 Cleave base DMG (including enemies slain previously)."
+      },
+      {
+        "nameEn": "Cleave Carnival",
+        "nameKr": "환희의 비상",
+        "maxLv": 3,
+        "summaryKr": "참격 최대 소지량 +3/6/10 · 참격 처치당 참격 1/2/3개 회복",
+        "descKr": "참격 최대 소지량이 3/6/10개 증가하고 참격으로 적을 처치할 때마다 참격을 1/2/3개 즉시 회복합니다. '낙오의 검'의 잔량 비례 기초딜(+30%/개)을 폭증시키는 핵심 각성입니다.",
+        "descEn": "+3 .. +6 .. +10 Cleave capacity. Restore 1 .. 2 .. 3 uses upon killing an enemy with Cleave."
+      },
+      {
+        "nameEn": "Death Mark",
+        "nameKr": "사망 각인",
+        "maxLv": 3,
+        "summaryKr": "참격 적중 적 4/5/6초간 받피증 +20/40/60%(곱연산) · 표식 처치 시 기초딜 +300/400/500",
+        "descKr": "참격 피격 적에게 4/5/6초간 받는 피해 +20/40/60%(최초 참격 포함 · 곱연산) 표식을 남기고, 표식 적 처치 시 6/6/10초간 참격 기초딜이 +300/400/500 증가합니다. 샷건·도약 빌드에서도 곱연산 디버프로 고효율입니다.",
+        "descEn": "Cleave applies a death mark to enemies for 4s .. 5s .. 6s. Marked enemies take +20% .. +40% .. +60% DMG from you, and killing a marked enemy grants +300 .. +400 .. +500 Base Cleave DMG for 6s .. 6s .. 10s."
+      },
+      {
+        "nameEn": "Defensive Cleave",
+        "nameKr": "에너지 비축",
+        "maxLv": 3,
+        "summaryKr": "참격 적중 적 1명당 갑옷 10/20/30% 회복 & 도약 쿨 -1/1.5/2초",
+        "descKr": "참격이 적에게 적중할 때마다 갑옷을 10/20/30% 회복하고 도약의 남은 쿨타임을 1/1.5/2초 감소시킵니다. 참격 빌드에서 근접 난투 생존력을 책임지는 각성입니다.",
+        "descEn": "Cleave recovers 10% .. 20% .. 30% Armor and decreases Leap's cooldown by -1s .. -1.5s .. -2s per enemy hit."
+      }
+    ]
+  },
+  "spiritualBlessings": [
+    {
+      "nameEn": "All or Nothing",
+      "nameKr": "최후의 승부",
+      "cost": 150,
+      "summaryKr": "도약 적중 시 모든 갑옷 소모 · 갑옷 1당 도약딜 +4% · 갑옷 10당 쿨 -1초",
+      "descKr": "도약이 적에게 적중하면 보유 갑옷을 전부 소모해 1포인트당 도약 피해량 +4%(합연산), 10포인트당 도약 쿨타임 -1초가 적용됩니다. '충전 일격' 2렙 이상 확보 시 갑옷 소모 페널티 없이 무한 도약이 가능합니다.",
+      "descEn": "Consume all of Armor when hitting an enemy with Leap. +4% Leap DMG for each point of consumed Armor. -1s remaining Cooldown of Leap for every 10 points of consumed Armor."
+    },
+    {
+      "nameEn": "Bladed Cleave",
+      "nameKr": "낙오의 검",
+      "cost": 120,
+      "summaryKr": "참격이 체력 25%(일반/엘리트)·15%(보스) 이하 즉사 · 남은 참격당 기초딜 +30%",
+      "descKr": "참격이 현재 체력 25% 이하 일반·엘리트, 15% 이하 보스를 고정 피해로 즉사시키며, 현재 남은 참격 소지량 1개당 참격 기초 대미지가 +30% 증가합니다(두배의 환희·환희의 비상과 시너지 극대화).",
+      "descEn": "Cleave instantly kills normal/elite monsters with 25% HP or less, and bosses with 15% HP or less. +30% Cleave DMG for every remaining charge of Cleave."
+    },
+    {
+      "nameEn": "Oppressor",
+      "nameKr": "압제자",
+      "cost": 150,
+      "summaryKr": "10초 내 체력 증감만큼 최대 갑옷 증가 · 갑옷 증감(%)만큼 무·스킬딜 증가",
+      "descKr": "최근 10초 내 체력 회복·감소량만큼 최대 갑옷이 증가하고(상한: 최대 체력), 갑옷 회복·감소량만큼 동일 비율로 무기·스킬 대미지가 증가합니다(상한: 최대 갑옷). 최후의 승부·에어백과 궁합이 최상입니다.",
+      "descEn": "Restoring or losing HP within the last 10s increases Max Armor by the same amount. Restoring or losing Armor within the last 10s increases Weapon & Skill DMG by the same percentage."
+    },
+    {
+      "nameEn": "Double Tap",
+      "nameKr": "요피부득",
+      "cost": 150,
+      "summaryKr": "무기 명중 시 해당 무기 1발 총합 피해(기초딜×탄도수) 추가 타격 (쿨 0.3초)",
+      "descKr": "무기로 적을 맞히면 0.3초 쿨타임으로 '무기 기초 대미지 × 탄도 수'에 해당하는 추가 피해를 1회 입힙니다(치명타·럭키샷 그대로 적용). 펠릿이 1발만 스쳐도 전탄 명중 딜이 한 번 더 들어가 샷건 효율이 압도적입니다.",
+      "descEn": "Upon hitting an enemy with a weapon, deal DMG based on the weapon's Base DMG and Projectile count, including all bonuses applied to the triggering hit. (CD: 0.3s)"
+    }
+  ],
+  "builds": [
+    {
+      "id": "leap",
+      "name": "1. 최후의 승부 · 무한 도약 (올라운더 1티어)",
+      "tagline": "최후의 승부(갑옷 전량 소모 쿨감·딜증) + 충전 일격(갑옷 100% 즉시 복구)으로 무적 도약을 무한 난사하는 최강 안정성 빌드",
+      "blessingsPriority": [
+        { "rank": 1, "nameEn": "All or Nothing", "reason": "갑옷 10당 쿨 -1초(갑옷 150 이상이면 쿨 0초) + 갑옷 1당 도약딜 +4% — 무한 도약 빌드의 핵심" },
+        { "rank": 2, "nameEn": "Oppressor", "reason": "도약마다 갑옷이 0→100%로 요동치므로 매 도약마다 무기·스킬딜 최대치 보너스 상시 발동" },
+        { "rank": 3, "nameEn": "Bladed Cleave", "reason": "보스전 마지막 15% 체력 즉사 마무리 및 도약 빗나감 구간 보조" }
+      ],
+      "ascensionPriority": [
+        { "rank": 1, "nameEn": "Last Breath", "target": "3렙 필수", "reason": "최후의 승부가 합연산이므로 기초딜 +600% 필수 + 처치 시 쿨 초기화로 필드 무한 발차기" },
+        { "rank": 1, "nameEn": "Regen Hit", "target": "2~3렙 필수", "reason": "적중 시 갑옷 100% 즉시 복구 — 최후의 승부 갑옷 증발 페널티를 완전히 상쇄해 불사신 등극" },
+        { "rank": 1, "nameEn": "Gigantic Explosion", "target": "3렙 핵심", "reason": "범위·이동거리 +6m(거센 기세 비거리 증폭) & 3렙 범위 내 적당 +20%" },
+        { "rank": 2, "nameEn": "Fully Equipped", "target": "3렙 핵심", "reason": "도약 종료 후 10초간 무·스킬딜 +150% 상시 유지" },
+        { "rank": 2, "nameEn": "Close Combat", "target": "3렙 핵심", "reason": "12m 내 모든 피해 +150% — 도약 착지 시 무조건 근거리 적용" },
+        { "rank": 2, "nameEn": "Unstoppable Momentum", "target": "1렙 핵심", "reason": "이동 거리 1m당 최종 피해 +5%(곱연산) — 거대 폭발 3렙 기준 +65% 곱연산 증폭" },
+        { "rank": 3, "nameEn": "Iron Scud", "target": "3렙 시너지", "reason": "도약 시 7초간 최대 갑옷 +100(최후의 승부 +400% 증폭) + 쿨감 60% & 30% 초기화" },
+        { "rank": 3, "nameEn": "Last Stand", "target": "1~3렙 시너지", "reason": "최후의 승부로 갑옷이 깨질 때마다 10초간 스킬딜 +100% · 받피감 상시 발동" }
+      ],
+      "weaponLoadouts": [
+        {
+          "tier": "S",
+          "gemini": "무기 스킬 자원 공유",
+          "mainWeapons": ["봉황 울음소리", "혼천의", "플로잉 라이트"],
+          "subWeapons": ["짐새의 망령", "두루미 주문"],
+          "why": "도약 스킬 딜 비중이 90% 이상이므로 각인 칸이 많은 지팡이로 '신성한 에너지'를 극대화하고 근접 무기(+30% 이속)로 포지셔닝 확보"
+        },
+        {
+          "tier": "A",
+          "gemini": "포자",
+          "mainWeapons": ["일루전", "레인보우", "썬더 건틀릿"],
+          "subWeapons": ["청란", "지옥", "와일드 헌터"],
+          "why": "도약이 닿지 않는 2막 비룡·3막 규룡·4막 UFO 및 고지대 저격수를 처리할 필수 사격 보조 세팅"
+        },
+        {
+          "tier": "B",
+          "gemini": "다중 폭발",
+          "mainWeapons": ["타이거 캐넌", "본 드래곤"],
+          "subWeapons": ["저스티스", "지진"],
+          "why": "솔로 플레이 시 원거리 고지대 적과 공중 보스를 빠르게 정리하는 폭발 보조 세팅"
+        }
+      ],
+      "weaponTiers": {
+        "S": ["봉황 울음소리", "혼천의", "플로잉 라이트", "일루전", "짐새의 망령"],
+        "A": ["두루미 주문", "청란", "와일드 헌터", "레인보우", "타이거 캐넌"],
+        "B": ["본 드래곤", "지옥", "썬더 건틀릿", "저스티스"]
+      },
+      "scrollTiers": {
+        "S": ["불굴의 육체", "영혼 성서", "탱크 마법사", "아홉 고양이", "서프라이즈 보너스", "신성한 에너지", "마법 시계", "에너지 저장"],
+        "A": ["해묵은 모래시계", "흐르는 시간", "에어백", "불멸의 갑옷", "기습 공격", "천둥 보호벽", "원망한 성질", "추진장치", "타조 기사"],
+        "B": ["결사의 각오", "껍질 강화", "저장 짚신", "골드 메달", "광란의 시간", "합리적인 소비"]
+      },
+      "steps": [
+        "1. 충전 일격 먼저 확보: '충전 일격' 2~3렙 없이 1막 초반부터 '최후의 승부'·'불굴의 육체'를 집으면 착지 직후 갑옷 0으로 폭사할 수 있으니 생존 각성부터 챙기세요.",
+        "2. 거리 벌려 도약: '거센 기세'(1m당 최종딜 +5%)를 찍었다면 코앞에서 연타하기보다 살짝 뒤로 대쉬한 뒤 거리를 벌려 차야 딜이 크게 뜁니다.",
+        "3. 압제자+에어백 콤보: 압제자 축복 + 에어백 스크롤이 모이면 체력 감소분이 최대 갑옷으로 넘어가 도약 딜과 쿨감이 폭발적으로 뜁니다."
+      ]
+    },
+    {
+      "id": "cleave",
+      "name": "2. 낙오의 검 · 성대한 연회 참격 (Q 스택 빌드)",
+      "tagline": "초반부터 참격으로 처치 스택(+5 영구 기초딜)을 쌓고 최대 소지량×낙오의 검(+30%/개)으로 전방을 찢는 솔플 특화 빌드",
+      "blessingsPriority": [
+        { "rank": 1, "nameEn": "Bladed Cleave", "reason": "남은 참격 1개당 기초딜 +30%(최대 소지량 늘릴수록 폭증) + 체력 25%(보스 15%) 이하 고정 즉사" },
+        { "rank": 2, "nameEn": "Oppressor", "reason": "갑옷 회복·감소량만큼 참격 스킬 대미지 대폭 증폭" },
+        { "rank": 3, "nameEn": "All or Nothing", "reason": "도약으로 갑옷을 터뜨려 배수의 진(+100%)·압제자 스택을 능동적으로 유지" }
+      ],
+      "ascensionPriority": [
+        { "rank": 1, "nameEn": "Easy Kill", "target": "1렙 필수", "reason": "참격 처치당 영구 기초딜 +5 — 초중반에 안 뜨면 반드시 도약/샷건 빌드로 선회할 것" },
+        { "rank": 1, "nameEn": "Cleave Carnival", "target": "3렙 필수", "reason": "최대 소지량 +10(낙오의 검 기초딜 +300%) + 처치당 3개 회복으로 무한 참격" },
+        { "rank": 1, "nameEn": "Death Mark", "target": "3렙 필수", "reason": "받피증 +60% 곱연산(최초 참격 포함) + 표식 처치 시 10초간 기초딜 +500" },
+        { "rank": 2, "nameEn": "Absolute Advantage", "target": "3렙 핵심", "reason": "범위 +5m · 범위 내 적당 참격딜 +40%로 다수 잡몹 한 방 정리" },
+        { "rank": 2, "nameEn": "Fierce Wings", "target": "3렙 주력", "reason": "참격 기초 대미지 +300% 증가" },
+        { "rank": 2, "nameEn": "Close Combat", "target": "3렙 핵심", "reason": "12m 내 적에게 참격 피해 +150% 증가" },
+        { "rank": 3, "nameEn": "Defensive Cleave", "target": "1~3렙 생존", "reason": "참격 적중당 갑옷 30% 회복 & 도약 쿨 -2초(근접 난투 생존기)" },
+        { "rank": 3, "nameEn": "Fully Equipped", "target": "1~3렙", "reason": "도약 후 10초간 참격 대미지 +150% 증가" }
+      ],
+      "weaponLoadouts": [
+        {
+          "tier": "S",
+          "gemini": "무기 스킬 자원 공유",
+          "mainWeapons": ["봉황 울음소리", "혼천의", "플로잉 라이트"],
+          "subWeapons": ["짐새의 망령", "두루미 주문"],
+          "why": "근접 무기(+30% 이속)로 빠르게 붙어 참격을 꽂고 각인 꽉 찬 지팡이로 '신성한 에너지' 스킬 딜 극대화"
+        },
+        {
+          "tier": "A",
+          "gemini": "포자",
+          "mainWeapons": ["일루전", "레인보우"],
+          "subWeapons": ["청란", "지옥"],
+          "why": "참격이 안 닿는 공중·해상 보스(2막 비룡·3막 규룡·4막 UFO) 및 원거리 저격수 처리용"
+        },
+        {
+          "tier": "B",
+          "gemini": "다중 폭발",
+          "mainWeapons": ["본 드래곤", "타이거 캐넌"],
+          "subWeapons": ["저스티스", "크레이지 샤크"],
+          "why": "본 드래곤으로 잡몹을 한 곳에 끌어모은 뒤 참격 한 방으로 성대한 연회 스택을 쓸어담는 세팅"
+        }
+      ],
+      "weaponTiers": {
+        "S": ["봉황 울음소리", "혼천의", "플로잉 라이트", "짐새의 망령", "일루전"],
+        "A": ["두루미 주문", "본 드래곤", "청란", "레인보우", "와일드 헌터"],
+        "B": ["타이거 캐넌", "지옥", "저스티스", "썬더 건틀릿"]
+      },
+      "scrollTiers": {
+        "S": ["두배의 환희", "영혼 성서", "제비 뽑기", "역량고갈", "불굴의 육체", "아홉 고양이", "서프라이즈 보너스", "신성한 에너지"],
+        "A": ["효율적 사격", "탱크 마법사", "기습 공격", "마법차단 총알", "추진장치", "타조 기사", "흐르는 바람", "신의 걸음"],
+        "B": ["저장 짚신", "서프라이즈", "합리적인 소비", "발 빠른 여행자", "고급 런닝화", "교차화력"]
+      },
+      "steps": [
+        "1. 1막 스택 작업(솔플 추천): 초반부터 잡몹을 최대한 참격(Q) 막타로 잡아 '성대한 연회' 스택을 쌓으세요(소급 적용). 2막까지 안 뜨면 과감히 손절하세요.",
+        "2. 소지량 뻥튀기: '낙오의 검'은 남은 참격 1개당 기초딜 +30%이므로 두배의 환희 + 환희의 비상 3렙으로 소지량을 최대로 유지하는 게 핵심입니다.",
+        "3. 보스·원거리 대응: 참격은 근접 전용이므로 도약(E)으로 붙어 사망 각인+참격을 꽂고, 공중 보스는 보조 샷건·런처로 체력을 깎아 15% 이하 즉사로 마무리하세요."
+      ]
+    },
+    {
+      "id": "shotgun",
+      "name": "3. 요피부득 · 탄환 폭풍 샷건 (근접 폭딜)",
+      "tagline": "요피부득(1발당 전탄 명중급 추가타 · 0.3초 쿨) + 탄환 폭풍(재장전 후 5발 무소모·풀탄창 버프) + 기세 추격으로 영거리 삭제하는 무기 빌드",
+      "blessingsPriority": [
+        { "rank": 1, "nameEn": "Double Tap", "reason": "샷건 펠릿 1발만 스쳐도 전탄 명중(기초딜×탄도수) 추가타 1회(치명·럭키 적용) — 실질 무기딜 2배 이상" },
+        { "rank": 2, "nameEn": "Oppressor", "reason": "사격·도약으로 갑옷이 오르내릴 때마다 무기 대미지 대폭 증폭" },
+        { "rank": 3, "nameEn": "All or Nothing", "reason": "도약으로 갑옷을 소모해 배수의 진(공속 +50%·무기딜 +100%)을 능동 발동" }
+      ],
+      "ascensionPriority": [
+        { "rank": 1, "nameEn": "Hail of Bullets", "target": "3렙 필수", "reason": "재장전 후 5발 탄 미소모 + 풀탄창 유지로 무기딜 +100% · 럭키샷 +40%(와일드 헌터·청란 종결)" },
+        { "rank": 1, "nameEn": "Victory Rush", "target": "3렙 필수", "reason": "1발에 4펠릿만 맞춰도 10초간 무기 대미지 +180%(샷건 상시 발동)" },
+        { "rank": 1, "nameEn": "Close Combat", "target": "3렙 필수", "reason": "12m 내 적에게 무기 대미지 +150%(샷건 교전 거리와 100% 일치)" },
+        { "rank": 2, "nameEn": "Fully Equipped", "target": "3렙 핵심", "reason": "도약 후 10초간 무기딜 +150% & 펠릿 명중당 갑옷 초당 최대 24 회복" },
+        { "rank": 2, "nameEn": "Death Mark", "target": "3렙 핵심", "reason": "도약 착지 후 참격 1번 긁어주면 6초간 무기 피해 +60% 곱연산 증폭" },
+        { "rank": 2, "nameEn": "Last Stand", "target": "1~3렙 시너지", "reason": "갑옷 파괴 시 무기딜 +100%·공속 +50% — '강인한 육체' 습득 시 조건 없이 상시 발동!" },
+        { "rank": 3, "nameEn": "Regen Hit", "target": "2~3렙 생존", "reason": "도약만으로 갑옷 100% 즉시 복구해 근접 난투 안정성 확보" },
+        { "rank": 3, "nameEn": "Steel Armor", "target": "2~3렙 생존", "reason": "도약 적중 후 3초간 피해 100% 무효화 및 갑옷 전환" }
+      ],
+      "weaponLoadouts": [
+        {
+          "tier": "S",
+          "gemini": "치명타 배율 공유",
+          "mainWeapons": ["와일드 헌터", "청란", "지옥", "일루전"],
+          "subWeapons": ["스트라이크 윙", "뇌찰"],
+          "why": "요피부득 추가타에도 치명타 배율이 그대로 곱해지므로 스트라이크 윙(5.0x)·뇌찰(4.5x) 공유 시 보스 영거리 원샷"
+        },
+        {
+          "tier": "A",
+          "gemini": "포자",
+          "mainWeapons": ["일루전", "헤지호그", "톱바퀴"],
+          "subWeapons": ["청란", "지옥", "와일드 헌터"],
+          "why": "일루전·헤지호그의 연사와 다탄환으로 요피부득(0.3초 쿨)과 포자 30스택 추가타를 쉴 새 없이 폭격"
+        },
+        {
+          "tier": "B",
+          "gemini": "단발 탄창",
+          "mainWeapons": ["와일드 헌터", "청란", "천기총"],
+          "subWeapons": ["스트라이크 윙", "지옥"],
+          "why": "탄창을 1발로 고정해 재장전 후 탄환 폭풍 3렙(5발 무소모·풀탄창 +100%)과 단발 탄창(+150%)을 동시에 터뜨리는 특화 세팅"
+        }
+      ],
+      "weaponTiers": {
+        "S": ["와일드 헌터", "청란", "지옥", "일루전", "헤지호그"],
+        "A": ["톱바퀴", "아이리스", "천기총", "스트라이크 윙", "뇌찰"],
+        "B": ["무너지는 신선", "플로잉 라이트", "타이거 캐넌", "본 드래곤"]
+      },
+      "scrollTiers": {
+        "S": ["불굴의 육체", "강인한 육체", "아홉 고양이", "호크아이", "무자비한 일격", "퍼스트 샷", "어장과 웅장", "양날의 검"],
+        "A": ["총알 은행", "마법 탄창", "신속 장전", "스케이트 보더", "전술 재장전", "무자비한 콤보", "거인 학살자", "최후의 심판", "소진 보너스", "추진장치"],
+        "B": ["제네시스", "개량 탄창", "탄창 벨트", "난폭한 장갑", "신의 걸음", "타조 기사"]
+      },
+      "steps": [
+        "1. 도약 → 참격 → 영거리 샷건: 도약(갑옷 무장+150%)으로 붙고 참격(사망 각인+60% 곱연산) 1방 긁은 뒤 와일드 헌터·청란으로 약점을 쏘세요.",
+        "2. 핵심 스크롤 시너지: '탄환 폭풍' 사용 시 '퍼스트 샷'(풀탄창 +50%)이 5발 내내 유지되며, '강인한 육체'를 먹으면 '배수의 진'이 상시 발동합니다(고급 탄약고는 재장전이 막혀 탄환 폭풍과 비추천).",
+        "3. 추천 무기 옵션: 샷건의 중원거리 약점을 보완해 주는 '유효 사거리·명중률 +100%' 및 '탄도 계수 +1' 각인이 0티어입니다."
+      ]
+    }
+  ]
+}
