@@ -12,8 +12,8 @@
       --bg-base: #090d16;
       --bg-surface: #111827;
       --bg-elevated: #1a2335;
-      --bg-glass: rgba(9, 13, 22, 0.86);
-      --border: rgba(148, 163, 184, 0.14);
+      --bg-glass: rgba(9, 13, 22, 0.88);
+      --border: rgba(148, 163, 184, 0.16);
       --text-primary: #f8fafc;
       --text-secondary: #94a3b8;
       --text-muted: #64748b;
@@ -26,7 +26,7 @@
       --lightning: #38bdf8;
       --radius-lg: 14px;
       --radius-md: 10px;
-      --max-w: 1280px;
+      --max-w: 1320px;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -36,7 +36,7 @@
       font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
       background-color: var(--bg-base);
       color: var(--text-primary);
-      line-height: 1.5;
+      line-height: 1.45;
       min-height: 100vh;
       background-image:
         radial-gradient(circle at 18% 0%, rgba(245, 158, 11, 0.1), transparent 42%),
@@ -58,7 +58,7 @@
       max-width: var(--max-w);
       margin: 0 auto;
       padding: 0 20px;
-      height: 60px;
+      height: 58px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -70,7 +70,7 @@
       align-items: center;
       gap: 9px;
       font-weight: 800;
-      font-size: 1.1rem;
+      font-size: 1.08rem;
       flex-shrink: 0;
     }
 
@@ -98,7 +98,7 @@
 
     .nav-links { display: flex; align-items: center; gap: 4px; }
     .nav-link {
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       font-weight: 600;
       color: var(--text-secondary);
       padding: 6px 11px;
@@ -114,11 +114,11 @@
       color: var(--text-primary);
       padding: 6px 32px 6px 11px;
       border-radius: 8px;
-      font-size: 0.85rem;
-      width: 195px;
+      font-size: 0.84rem;
+      width: 190px;
       outline: none;
     }
-    .nav-search input:focus { border-color: var(--accent); width: 230px; }
+    .nav-search input:focus { border-color: var(--accent); width: 225px; }
     .nav-search kbd {
       position: absolute;
       right: 8px;
@@ -146,7 +146,7 @@
 
     .section {
       max-width: var(--max-w);
-      margin: 28px auto 0;
+      margin: 24px auto 0;
       padding: 0 20px;
     }
 
@@ -154,7 +154,7 @@
       background: linear-gradient(135deg, #131c2e 0%, #0d1322 70%, #181524 100%);
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 20px 24px;
+      padding: 18px 22px;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -162,20 +162,20 @@
       gap: 16px;
     }
 
-    .compact-hero h1 { font-size: 1.45rem; font-weight: 800; letter-spacing: -0.02em; }
+    .compact-hero h1 { font-size: 1.4rem; font-weight: 800; letter-spacing: -0.02em; }
     .compact-hero h1 span { color: var(--accent); }
-    .compact-hero p { font-size: 0.86rem; color: var(--text-secondary); margin-top: 3px; }
+    .compact-hero p { font-size: 0.84rem; color: var(--text-secondary); margin-top: 3px; }
 
     .mini-stats { display: flex; gap: 10px; flex-wrap: wrap; }
     .mini-stat {
-      background: rgba(9, 13, 22, 0.7);
+      background: rgba(9, 13, 22, 0.72);
       border: 1px solid var(--border);
       border-radius: 10px;
       padding: 8px 14px;
       text-align: center;
-      min-width: 92px;
+      min-width: 90px;
     }
-    .mini-stat strong { display: block; font-size: 1.05rem; font-weight: 800; }
+    .mini-stat strong { display: block; font-size: 1.02rem; font-weight: 800; }
     .mini-stat span { font-size: 0.72rem; color: var(--text-muted); }
 
     .section-head {
@@ -187,7 +187,7 @@
       margin-bottom: 12px;
     }
 
-    .section-head h2 { font-size: 1.2rem; font-weight: 800; }
+    .section-head h2 { font-size: 1.18rem; font-weight: 800; }
     .section-head p { font-size: 0.82rem; color: var(--text-secondary); }
 
     .filter-bar {
@@ -220,7 +220,7 @@
 
     .hero-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(245px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
       gap: 12px;
     }
 
@@ -228,10 +228,10 @@
       background: var(--bg-surface);
       border: 1px solid var(--border);
       border-radius: var(--radius-md);
-      padding: 14px;
+      padding: 13px;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 9px;
       position: relative;
       overflow: hidden;
       transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
@@ -251,9 +251,9 @@
       border-color: rgba(245, 158, 11, 0.4);
     }
 
-    .card-header { display: flex; align-items: center; gap: 11px; }
+    .card-header { display: flex; align-items: center; gap: 10px; }
     .avatar-wrap {
-      width: 48px; height: 48px;
+      width: 46px; height: 46px;
       border-radius: 10px;
       background: #090d16;
       border: 1px solid var(--border);
@@ -263,10 +263,10 @@
     .avatar-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
     .hero-name-row { display: flex; align-items: center; gap: 6px; }
-    .hero-name-row h3 { font-size: 1rem; font-weight: 800; }
+    .hero-name-row h3 { font-size: 0.98rem; font-weight: 800; }
 
     .type-badge {
-      font-size: 0.66rem;
+      font-size: 0.65rem;
       font-weight: 700;
       padding: 1px 6px;
       border-radius: 5px;
@@ -275,8 +275,8 @@
     }
     .type-badge.base { background: rgba(245, 158, 11, 0.14); color: var(--accent); }
 
-    .hero-en { font-size: 0.74rem; color: var(--text-muted); display: block; }
-    .role-text { font-size: 0.75rem; color: var(--text-secondary); margin-top: 2px; }
+    .hero-en { font-size: 0.73rem; color: var(--text-muted); display: block; }
+    .role-text { font-size: 0.74rem; color: var(--text-secondary); margin-top: 2px; }
 
     .build-list { display: flex; flex-wrap: wrap; gap: 5px; }
     .build-pill {
@@ -322,13 +322,16 @@
     }
     .btn-card.ready:hover { background: var(--green); color: #090d16; }
 
+    /* =========================================================
+       상세 패널: 3칼럼 각성 보드 (각 칼럼 내부는 2열 x 3행 = 2x3 배열)
+       ========================================================= */
     .detail-panel {
       display: none;
-      margin-top: 20px;
+      margin-top: 18px;
       background: var(--bg-surface);
       border: 1px solid rgba(74, 222, 128, 0.35);
       border-radius: 16px;
-      padding: 20px;
+      padding: 18px;
     }
     .detail-panel.open { display: block; }
 
@@ -338,31 +341,31 @@
       align-items: center;
       flex-wrap: wrap;
       gap: 12px;
-      padding-bottom: 14px;
+      padding-bottom: 12px;
       border-bottom: 1px solid var(--border);
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .skills-strip {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
       gap: 10px;
-      margin-bottom: 18px;
+      margin-bottom: 14px;
     }
 
     .skill-pill-card {
       background: rgba(9, 13, 22, 0.65);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 10px 12px;
+      padding: 9px 12px;
       display: flex;
       align-items: center;
       gap: 10px;
     }
 
     .skill-icon {
-      width: 38px; height: 38px;
-      border-radius: 9px;
+      width: 34px; height: 34px;
+      border-radius: 8px;
       background: #111827;
       border: 1px solid var(--border);
       overflow: hidden;
@@ -374,70 +377,157 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 10px;
-      margin: 18px 0 10px;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 14px 0 10px;
     }
-    .sub-heading-row h3 { font-size: 1.05rem; font-weight: 800; }
+    .sub-heading-row h3 { font-size: 1.04rem; font-weight: 800; }
 
-    .asc-tri-grid {
+    /* 좌·중·우 3칸 각성 보드 */
+    .asc-board-3col {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 14px;
       align-items: start;
     }
 
-    .asc-column {
-      background: rgba(9, 13, 22, 0.55);
+    .asc-col {
+      background: rgba(9, 13, 22, 0.6);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 12px;
+      padding: 11px;
     }
 
     .asc-col-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding-bottom: 8px;
+      padding: 6px 8px 8px;
       margin-bottom: 10px;
-      border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.16);
     }
 
-    .asc-col-title { font-size: 0.96rem; font-weight: 800; color: var(--accent); }
-    .asc-col-count {
+    .asc-col-title {
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: var(--accent);
+    }
+
+    .asc-col-sub {
       font-size: 0.72rem;
       color: var(--text-muted);
-      background: rgba(255, 255, 255, 0.05);
-      padding: 2px 7px;
-      border-radius: 999px;
     }
 
-    .asc-stack { display: flex; flex-direction: column; gap: 8px; }
+    /* 각 칼럼 안의 2열 x 3행 (2x3) 슬롯 그리드 */
+    .asc-2x3-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-rows: repeat(3, auto);
+      gap: 8px;
+    }
 
-    .asc-node {
+    .asc-slot {
       background: var(--bg-surface);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 10px 11px;
+      padding: 9px;
       cursor: pointer;
-      transition: border-color 0.15s, background 0.15s, box-shadow 0.15s;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-height: 112px;
+      transition: transform 0.12s ease, border-color 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
     }
 
-    .asc-node:hover {
+    .asc-slot:hover {
       background: var(--bg-elevated);
-      border-color: rgba(148, 163, 184, 0.35);
+      border-color: rgba(148, 163, 184, 0.4);
     }
 
-    .asc-node.is-lit, .blessing-compact.is-lit {
+    /* 추후 공략 프리셋에서 불 켤 때 사용하는 클래스 */
+    .asc-slot.is-lit, .blessing-compact.is-lit {
       border-color: #fbbf24;
-      background: rgba(245, 158, 11, 0.14);
-      box-shadow: 0 0 0 1px rgba(251, 191, 36, 0.45), 0 0 18px rgba(245, 158, 11, 0.25);
+      background: rgba(245, 158, 11, 0.15);
+      box-shadow: 0 0 0 1px rgba(251, 191, 36, 0.5), 0 0 18px rgba(245, 158, 11, 0.28);
     }
 
-    .node-top { display: flex; align-items: center; gap: 10px; }
+    .slot-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
 
+    .slot-icon {
+      width: 34px; height: 34px;
+      border-radius: 8px;
+      background: #090d16;
+      border: 1px solid var(--border);
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+    .slot-icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    .slot-title-box { min-width: 0; flex: 1; }
+    .slot-name {
+      font-size: 0.84rem;
+      font-weight: 800;
+      line-height: 1.2;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .slot-badge {
+      display: inline-block;
+      margin-top: 2px;
+      font-size: 0.66rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .slot-summary {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: #e2e8f0;
+      line-height: 1.35;
+    }
+
+    .slot-detail {
+      display: none;
+      margin-top: 4px;
+      padding-top: 6px;
+      border-top: 1px dashed rgba(148, 163, 184, 0.2);
+      font-size: 0.74rem;
+      color: var(--text-secondary);
+      line-height: 1.4;
+    }
+
+    .asc-slot.expanded { grid-column: span 2; }
+    .asc-slot.expanded .slot-name { white-space: normal; }
+    .asc-slot.expanded .slot-detail { display: block; }
+
+    /* 영혼의 축복: 기본 접힘으로 시야 확보 */
+    .blessings-wrap.collapsed .blessings-grid { display: none; }
+
+    .blessings-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 9px;
+    }
+
+    .blessing-compact {
+      background: rgba(9, 13, 22, 0.65);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 11px;
+      cursor: pointer;
+    }
+
+    .blessing-compact:hover { border-color: rgba(148, 163, 184, 0.35); }
+
+    .node-top { display: flex; align-items: center; gap: 9px; }
     .node-icon {
-      width: 38px; height: 38px;
-      border-radius: 9px;
+      width: 34px; height: 34px;
+      border-radius: 8px;
       background: #090d16;
       border: 1px solid var(--border);
       overflow: hidden;
@@ -446,58 +536,13 @@
     .node-icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
     .node-title-wrap { flex: 1; min-width: 0; }
-    .node-name { font-size: 0.88rem; font-weight: 800; line-height: 1.25; }
+    .node-name { font-size: 0.85rem; font-weight: 800; }
     .node-summary {
-      font-size: 0.78rem;
-      color: var(--cyan);
+      font-size: 0.75rem;
+      color: var(--green);
       font-weight: 600;
       margin-top: 2px;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
     }
-
-    .detail-toggle-btn {
-      font-size: 0.7rem;
-      font-weight: 700;
-      color: var(--text-secondary);
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid var(--border);
-      padding: 3px 7px;
-      border-radius: 6px;
-      flex-shrink: 0;
-    }
-
-    .node-full-desc {
-      display: none;
-      margin-top: 8px;
-      padding-top: 8px;
-      border-top: 1px dashed rgba(148, 163, 184, 0.18);
-      font-size: 0.8rem;
-      color: #cbd5e1;
-      line-height: 1.45;
-    }
-
-    .asc-node.expanded .node-summary { white-space: normal; }
-    .asc-node.expanded .node-full-desc { display: block; }
-
-    .blessings-wrap.collapsed .blessings-grid { display: none; }
-
-    .blessings-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-      gap: 10px;
-    }
-
-    .blessing-compact {
-      background: rgba(9, 13, 22, 0.65);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 10px 12px;
-      cursor: pointer;
-    }
-
-    .blessing-compact:hover { border-color: rgba(148, 163, 184, 0.35); }
 
     .cost-tag {
       font-size: 0.7rem;
@@ -511,17 +556,16 @@
 
     .blessing-detail {
       display: none;
-      margin-top: 8px;
-      padding-top: 8px;
+      margin-top: 7px;
+      padding-top: 7px;
       border-top: 1px dashed rgba(148, 163, 184, 0.18);
-      font-size: 0.79rem;
+      font-size: 0.77rem;
       color: #cbd5e1;
     }
-
     .blessing-compact.expanded .blessing-detail { display: block; }
     .blessing-note {
-      margin-top: 6px;
-      font-size: 0.75rem;
+      margin-top: 5px;
+      font-size: 0.73rem;
       color: var(--text-secondary);
       background: rgba(17, 24, 39, 0.8);
       padding: 6px 8px;
@@ -538,14 +582,14 @@
       background: var(--bg-surface);
       border: 1px solid var(--border);
       border-radius: var(--radius-md);
-      padding: 15px;
+      padding: 14px;
     }
 
     .fusion-formula {
       display: flex;
       align-items: center;
       gap: 6px;
-      margin-bottom: 8px;
+      margin-bottom: 7px;
       font-size: 0.76rem;
       font-weight: 700;
     }
@@ -555,10 +599,10 @@
     .el-lightning { background: rgba(56, 189, 248, 0.16); color: var(--lightning); }
     .el-corrosion { background: rgba(74, 222, 128, 0.16); color: var(--corrosion); }
 
-    .fusion-card h3 { font-size: 0.98rem; font-weight: 800; margin-bottom: 4px; }
-    .fusion-card p { font-size: 0.82rem; color: var(--text-secondary); margin-bottom: 8px; }
+    .fusion-card h3 { font-size: 0.96rem; font-weight: 800; margin-bottom: 3px; }
+    .fusion-card p { font-size: 0.81rem; color: var(--text-secondary); margin-bottom: 7px; }
     .fusion-tip {
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       color: #cbd5e1;
       background: rgba(9, 13, 22, 0.6);
       border-left: 3px solid var(--accent);
@@ -607,8 +651,8 @@
 
     footer {
       max-width: var(--max-w);
-      margin: 48px auto 0;
-      padding: 22px 20px 36px;
+      margin: 44px auto 0;
+      padding: 20px 20px 34px;
       border-top: 1px solid var(--border);
       display: flex;
       justify-content: space-between;
@@ -620,13 +664,14 @@
     }
     .footer-links { display: flex; gap: 14px; }
 
-    @media (max-width: 960px) {
-      .asc-tri-grid { grid-template-columns: 1fr; }
+    @media (max-width: 1040px) {
+      .asc-board-3col { grid-template-columns: 1fr; }
     }
 
     @media (max-width: 768px) {
       .nav-links { display: none; }
       .nav-search input { width: 145px; }
+      .asc-2x3-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
   </style>
 </head>
@@ -660,7 +705,7 @@
     <div class="compact-hero">
       <div>
         <h1><span>건파이어 리본</span> 빌드 공략집</h1>
-        <p>각성 3분할 한눈 보기 · 핵심 요약 우선 · 클릭해서 원문 상세 확인</p>
+        <p>각성 3칸 × (2×3) 배열 · 핵심 요약 우선 · 클릭해서 원문 상세 확인</p>
       </div>
       <div class="mini-stats">
         <div class="mini-stat"><strong>14</strong><span>전체 영웅</span></div>
@@ -673,7 +718,7 @@
   <main class="section" id="heroes">
     <div class="section-head">
       <h2>영웅 로스터</h2>
-      <p>JSON 연동 영웅은 <strong>데이터 공략 보기</strong>를 누르면 아래에 3열 각성 보드가 열립니다.</p>
+      <p>JSON 연동 영웅은 <strong>데이터 공략 보기</strong>를 누르면 아래에 3칸(2×3) 각성 보드가 열립니다.</p>
     </div>
 
     <div class="filter-bar">
@@ -697,7 +742,7 @@
           <p id="dSub" style="font-size:0.82rem; color:var(--text-secondary); margin-top:2px;"></p>
         </div>
         <div style="display:flex; gap:8px; flex-wrap:wrap;">
-          <button type="button" class="btn-card" id="toggleAllAscDetails" style="flex:0 0 auto;">각성 전체 펼치기/접기</button>
+          <button type="button" class="btn-card" id="toggleAllAscDetails" style="flex:0 0 auto;">원문 전체 펼치기/접기</button>
           <button type="button" class="btn-card" id="dClose" style="flex:0 0 auto;">닫기 ✕</button>
         </div>
       </div>
@@ -706,10 +751,10 @@
       <div id="dSkills" class="skills-strip"></div>
 
       <div class="sub-heading-row">
-        <h3>✨ 각성 트리 (좌·중·우 3분할 · 요약 보기)</h3>
-        <span style="font-size:0.76rem; color:var(--text-muted);">카드를 누르면 원문 상세가 열립니다</span>
+        <h3>✨ 각성 트리 (3칸 · 각 2×3 배열)</h3>
+        <span style="font-size:0.76rem; color:var(--text-muted);">요약 카드를 누르면 전체 설명이 펼쳐집니다</span>
       </div>
-      <div class="asc-tri-grid" id="dAscTriGrid"></div>
+      <div class="asc-board-3col" id="dAscBoard"></div>
 
       <div class="blessings-wrap collapsed" id="blessingsWrap">
         <div class="sub-heading-row">
@@ -821,7 +866,6 @@
       { id: "yoyo", nameKr: "요요", nameEn: "Yoyo", wikiSlug: "Yoyo", type: "dlc", role: "소환", roleLabel: "자연 소환 · 원소 순환", color: "#86efac", builds: ["자연 소환", "원소 순환", "지팡이 마법"], summary: "자연 정령과 지팡이 마법으로 원소·소환 시너지를 냅니다.", tip: "지팡이 무기군 및 소환수 강화 각성을 조합해 보세요.", hasJson: false }
     ];
 
-    // 외부 위키 차단과 무관하게 항상 선명한 그래픽을 내는 전용 SVG 아이콘 생성기
     function buildArtworkSvg(label, category = "", accent = "#f59e0b") {
       const text = (label || "").toLowerCase();
       const cat = (category || "").toLowerCase();
@@ -866,39 +910,40 @@
       }
     }
 
-    function summarizeAscension(item) {
-      const name = (item.nameEn || "").toLowerCase();
-      if (name.includes("wildfire")) return "원소 상태이상 적 타격/처치 시 연사력 +40~60%";
-      if (name.includes("elemental rage")) return "원소 상태이상 적 대상 피해 +30~120%";
-      if (name.includes("energy echo")) return "에너지 오브 명중 시 무기 원소 100% 부여";
-      if (name.includes("pyrodominance")) return "화염 피해 +40~120% · 연소/폭발 피해 2배";
-      if (name.includes("electrodominance")) return "전격 피해 +40~120% · 감전 적 무기딜 +120%";
-      if (name.includes("acidominance")) return "부식 피해 +40~120% · 치명타 시 독구름 생성";
+    // 무엇을 해주는지 확실히 읽히는 요약 객체 { badge, summary }
+    function getAscensionSummary(item) {
+      const n = (item.nameEn || "").toLowerCase();
+      if (n.includes("wildfire")) return { badge: "연사 +40~60%", summary: "원소 이상 적 타격·처치 시 6초간 연사력 증가" };
+      if (n.includes("elemental rage")) return { badge: "피해 +30~120%", summary: "원소 이상 상태 적에게 주는 피해 증가" };
+      if (n.includes("energy echo")) return { badge: "원소 전이 100%", summary: "오브 적중 적에게 무기 원소 100% 부여" };
+      if (n.includes("pyrodominance")) return { badge: "화염·폭발 2배", summary: "화염 피해 +40~120%, 연소·폭발 피해 2배" };
+      if (n.includes("electrodominance")) return { badge: "감전 특화", summary: "전격 피해 +40~120%, 감전 적 무기딜 +120%" };
+      if (n.includes("acidominance")) return { badge: "독구름 생성", summary: "부식 피해 +40~120%, 치명타 시 독구름 생성" };
 
-      if (name.includes("backpack expansion")) return "연기 수류탄 최대 +4~12 · 2개 투척당 1개 회복";
-      if (name.includes("hex smoke")) return "피격 적 공깎 40~60% · 받는 피해 +20~60%";
-      if (name.includes("elemental shield")) return "수류탄 사용 시 최대 보호막 +30~90 · 원소 면역";
-      if (name.includes("toxic smoke")) return "수류탄 기본딜 +300~500% · 초당 +100% 증가";
-      if (name.includes("acidic explosion")) return "수류탄 맞은 적 처치 시 폭발";
-      if (name.includes("smoke genius")) return "수류탄 지속 +1~3초 · 타격 주기 단축";
+      if (n.includes("backpack expansion")) return { badge: "수류탄 +4~12", summary: "연막 수류탄 최대치 증가 · 2개 던질 때마다 1개 회복" };
+      if (n.includes("hex smoke")) return { badge: "공깎·피증", summary: "피격 적 공격력 -40~60%, 받는 피해 +20~60%" };
+      if (n.includes("elemental shield")) return { badge: "보호막·면역", summary: "수류탄 사용 시 최대 보호막 +30~90, 원소 면역" };
+      if (n.includes("toxic smoke")) return { badge: "연막 극딜", summary: "수류탄 기본딜 +300~500%, 초당 +100%씩 상승" };
+      if (n.includes("acidic explosion")) return { badge: "처치 폭발", summary: "수류탄 맞은 적 처치 시 폭발 피해" };
+      if (n.includes("smoke genius")) return { badge: "지속·주기", summary: "연막 지속 +1~3초, 피해 타격 간격 단축" };
 
-      if (name.includes("chained duration")) return "빙결 지속 +2~6초 · 오브 쿨타임 -30%";
-      if (name.includes("blinding sphere")) return "오브 폭발 반경 +2~6m · 방벽 관통 · 적중당 딜 증가";
-      if (name.includes("power source")) return "에너지 오브 충전 횟수 +1~5회";
-      if (name.includes("energy bolt")) return "오브 딜 +200~600% · 다중 폭발 확률";
-      if (name.includes("energy blade")) return "오브 사용 후 다음 무기 타격 +300~500% 및 광역";
-      if (name.includes("advanced shield")) return "오브 사용 시 보호막 회복속도 +60% · 지연 -60%";
+      if (n.includes("chained duration")) return { badge: "빙결·쿨감", summary: "빙결 지속 +2~6초, 오브 쿨타임 -30%" };
+      if (n.includes("blinding sphere")) return { badge: "범위·방벽관통", summary: "폭발 반경 +2~6m, 방벽 관통, 적중 수당 딜 증가" };
+      if (n.includes("power source")) return { badge: "충전 +1~5회", summary: "에너지 오브 최대 충전 횟수 증가" };
+      if (n.includes("energy bolt")) return { badge: "오브 폭딜", summary: "오브 딜 +200~600%, 다중 폭발 확률 추가" };
+      if (n.includes("energy blade")) return { badge: "평타 +300~500%", summary: "오브 후 다음 무기 타격 +300~500% 및 주변 광역" };
+      if (n.includes("advanced shield")) return { badge: "실드 즉시회복", summary: "오브 사용 시 6초간 실드 회복속도 +60%·지연 -60%" };
 
-      return (item.descEn || "").split(".")[0].slice(0, 48);
+      return { badge: "각성 효과", summary: (item.descEn || "").split(".")[0] };
     }
 
-    function summarizeBlessing(b) {
-      const name = (b.nameEn || "").toLowerCase();
-      if (name.includes("splinter")) return "오브 좌우 추가 발사 · 적중당 오브 쿨 -1초";
-      if (name.includes("smogbound")) return "연막 범위/지속 증가 · 연막 내 피해감소 & 원소확률 +100%";
-      if (name.includes("elemental maestro")) return "원소 상성 불리 완화 · 다중 원소 적 추가딜(최대 +90%)";
-      if (name.includes("elemental orb")) return "공격 시 원소 구슬 생성 · 스택당 원소딜/쿨감 강화";
-      return (b.descEn || "").split(".")[0].slice(0, 52);
+    function getBlessingSummary(b) {
+      const n = (b.nameEn || "").toLowerCase();
+      if (n.includes("splinter")) return "좌우 오브 추가 발사 · 적중당 오브 쿨타임 -1초";
+      if (n.includes("smogbound")) return "연막 범위/지속 증가 · 연막 내 피해감소 & 원소확률 +100%";
+      if (n.includes("elemental maestro")) return "원소 상성 패널티 완화 · 다중 원소 적 추가딜(최대 +90%)";
+      if (n.includes("elemental orb")) return "공격 시 원소 구슬 생성 · 스택당 원소딜/쿨감 강화";
+      return (b.descEn || "").split(".")[0];
     }
 
     const grid = document.getElementById("heroGrid");
@@ -916,7 +961,7 @@
     const dSub = document.getElementById("dSub");
     const dStats = document.getElementById("dStats");
     const dSkills = document.getElementById("dSkills");
-    const dAscTriGrid = document.getElementById("dAscTriGrid");
+    const dAscBoard = document.getElementById("dAscBoard");
     const dBlessings = document.getElementById("dBlessings");
 
     const backdrop = document.getElementById("modalBackdrop");
@@ -948,7 +993,7 @@
         const h = json.hero || {};
         const stats = h.baseStats || {};
         state.allAscExpanded = false;
-        toggleAllAscDetails.textContent = "각성 전체 펼치기/접기";
+        toggleAllAscDetails.textContent = "원문 전체 펼치기/접기";
 
         dTitle.textContent = `${h.nameKr || hero.nameKr} (${h.nameEn || hero.nameEn})`;
         dSub.textContent = `${h.titleKr ? h.titleKr + " · " : ""}${h.unlockReq || ""}`;
@@ -971,63 +1016,64 @@
           el.innerHTML = `
             <div class="skill-icon"><img alt="${info.nameEn}" /></div>
             <div>
-              <div style="font-size:0.9rem; font-weight:800;">${info.nameKr || info.nameEn} <span style="font-size:0.74rem; color:var(--text-muted); font-weight:600;">(${label})</span></div>
-              <div style="font-size:0.78rem; color:var(--text-secondary);">${info.role || ""}</div>
+              <div style="font-size:0.88rem; font-weight:800;">${info.nameKr || info.nameEn} <span style="font-size:0.73rem; color:var(--text-muted); font-weight:600;">(${label})</span></div>
+              <div style="font-size:0.77rem; color:var(--text-secondary);">${info.role || ""}</div>
             </div>
           `;
           attachSafeImg(el.querySelector("img"), info.imgUrl, buildArtworkSvg(info.nameEn, "skill", hero.color));
           dSkills.appendChild(el);
         });
 
+        // 3칼럼 (각 2x3 그리드) 렌더링
         const ascMap = json.ascensions || {};
         const groupKeys = Object.keys(ascMap);
-        dAscTriGrid.innerHTML = "";
+        dAscBoard.innerHTML = "";
 
         groupKeys.forEach(groupName => {
           const col = document.createElement("div");
-          col.className = "asc-column";
+          col.className = "asc-col";
           const items = ascMap[groupName] || [];
 
           col.innerHTML = `
             <div class="asc-col-header">
               <span class="asc-col-title">${groupName}</span>
-              <span class="asc-col-count">${items.length}개</span>
+              <span class="asc-col-sub">2×3 · ${items.length}개</span>
             </div>
-            <div class="asc-stack"></div>
+            <div class="asc-2x3-grid"></div>
           `;
 
-          const stack = col.querySelector(".asc-stack");
+          const grid2x3 = col.querySelector(".asc-2x3-grid");
           items.forEach((a, idx) => {
-            const node = document.createElement("div");
-            node.className = "asc-node";
-            node.dataset.buildId = `asc:${groupName}:${a.nameEn || idx}`;
+            const info = getAscensionSummary(a);
+            const slot = document.createElement("div");
+            slot.className = "asc-slot";
+            slot.dataset.buildId = `asc:${groupName}:${a.nameEn || idx}`;
 
-            const summaryText = summarizeAscension(a);
-            node.innerHTML = `
-              <div class="node-top">
-                <div class="node-icon"><img alt="${a.nameEn}" /></div>
-                <div class="node-title-wrap">
-                  <div class="node-name">${a.nameEn}</div>
-                  <div class="node-summary">${summaryText}</div>
+            slot.innerHTML = `
+              <div class="slot-head">
+                <div class="slot-icon"><img alt="${a.nameEn}" /></div>
+                <div class="slot-title-box">
+                  <div class="slot-name" title="${a.nameEn}">${a.nameEn}</div>
+                  <span class="slot-badge">${info.badge}</span>
                 </div>
-                <span class="detail-toggle-btn">자세히</span>
               </div>
-              <div class="node-full-desc">${a.descEn || ""}</div>
+              <div class="slot-summary">${info.summary}</div>
+              <div class="slot-detail">${a.descEn || ""}</div>
             `;
 
-            attachSafeImg(node.querySelector("img"), a.imgUrl, buildArtworkSvg(a.nameEn, groupName, "#f59e0b"));
+            attachSafeImg(slot.querySelector("img"), a.imgUrl, buildArtworkSvg(a.nameEn, groupName, "#f59e0b"));
 
-            node.addEventListener("click", () => {
-              const expanded = node.classList.toggle("expanded");
-              node.querySelector(".detail-toggle-btn").textContent = expanded ? "접기" : "자세히";
+            slot.addEventListener("click", () => {
+              slot.classList.toggle("expanded");
             });
 
-            stack.appendChild(node);
+            grid2x3.appendChild(slot);
           });
 
-          dAscTriGrid.appendChild(col);
+          dAscBoard.appendChild(col);
         });
 
+        // 영혼의 축복
         dBlessings.innerHTML = "";
         (json.spiritualBlessings || []).forEach((b, idx) => {
           const card = document.createElement("div");
@@ -1039,7 +1085,7 @@
               <div class="node-icon"><img alt="${b.nameEn}" /></div>
               <div class="node-title-wrap">
                 <div class="node-name">${b.nameEn}</div>
-                <div class="node-summary" style="color:var(--green);">${summarizeBlessing(b)}</div>
+                <div class="node-summary">${getBlessingSummary(b)}</div>
               </div>
               <span class="cost-tag">${b.cost ?? "-"} 정수</span>
             </div>
@@ -1050,11 +1096,7 @@
           `;
 
           attachSafeImg(card.querySelector("img"), b.imgUrl, buildArtworkSvg(b.nameEn, "blessing", "#c084fc"));
-
-          card.addEventListener("click", () => {
-            card.classList.toggle("expanded");
-          });
-
+          card.addEventListener("click", () => card.classList.toggle("expanded"));
           dBlessings.appendChild(card);
         });
 
@@ -1067,10 +1109,8 @@
 
     toggleAllAscDetails.addEventListener("click", () => {
       state.allAscExpanded = !state.allAscExpanded;
-      document.querySelectorAll(".asc-node").forEach(node => {
-        node.classList.toggle("expanded", state.allAscExpanded);
-        const btn = node.querySelector(".detail-toggle-btn");
-        if (btn) btn.textContent = state.allAscExpanded ? "접기" : "자세히";
+      document.querySelectorAll(".asc-slot").forEach(slot => {
+        slot.classList.toggle("expanded", state.allAscExpanded);
       });
     });
 
